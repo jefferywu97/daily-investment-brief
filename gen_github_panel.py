@@ -23,21 +23,39 @@ def esc(value):
 def main():
     os.makedirs(REPORTS, exist_ok=True)
     os.makedirs(ARCHIVE, exist_ok=True)
-    files = sorted(glob.glob(os.path.join(BASE, "daily_brief_*.html")), reverse=True)
-    for path in glob.glob(os.path.join(ARCHIVE, "daily_brief_*.html")):
-        shutil.copy2(path, os.path.join(REPORTS, os.path.basename(path)))
+
+    # 历史以仓库中的 site/reports 为准，不再依赖可能失效的 Actions 缓存。
+    candidates = {}
+    for folder in (BASE, REPORTS, ARCHIVE):
+        for path in glob.glob(os.path.join(folder, "daily_brief_*.html")):
+            candidates.setdefault(os.path.basename(path), path)
+    files = [candidates[name] for name in sorted(candidates, reverse=True)]
     if not files:
         print("未找到信息简报，无法生成面板", file=sys.stderr)
         return 1
-    for path in files[:5]:
-        name = os.path.basename(path)
-        shutil.copy2(path, os.path.join(REPORTS, name))
-        shutil.copy2(path, os.path.join(ARCHIVE, name))
-        date = re.search(r"(\d{4}-\d{2}-\d{2})", name)
-        if date:
-            shutil.copy2(path.replace(".html", ".json"), os.path.join(ARCHIVE, name.replace(".html", ".json")))
 
-    latest = files[0]
+    for path in files:
+        name = os.path.basename(path)
+        target = os.path.join(REPORTS, name)
+        if os.path.abspath(path) != os.path.abspath(target):
+            shutil.copy2(path, target)
+        json_path = path.replace(".html", ".json")
+        json_target = os.path.join(REPORTS, name.replace(".html", ".json"))
+        if os.path.exists(json_path) and os.path.abspath(json_path) != os.path.abspath(json_target):
+            shutil.copy2(json_path, json_target)
+
+    # 仅保留最近 5 份，避免仓库无限增长。
+    report_names = sorted(
+        (name for name in os.listdir(REPORTS) if re.fullmatch(r"daily_brief_\d{4}-\d{2}-\d{2}\.html", name)),
+        reverse=True,
+    )
+    for name in report_names[5:]:
+        for suffix in (".html", ".json"):
+            old_path = os.path.join(REPORTS, name.replace(".html", suffix))
+            if os.path.exists(old_path):
+                os.remove(old_path)
+
+    latest = os.path.join(REPORTS, report_names[0])
     latest_name = os.path.basename(latest)
     date = re.search(r"(\d{4}-\d{2}-\d{2})", latest_name).group(1)
     with open(latest.replace(".html", ".json"), encoding="utf-8") as handle:

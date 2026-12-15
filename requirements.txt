@@ -1,2 +1,2 @@
-# This project uses only the Python standard library.
+opencc-python-reimplemented==0.1.7
 # Python 3.13 is configured in the GitHub Actions workflow.

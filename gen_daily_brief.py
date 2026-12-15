@@ -13,6 +13,16 @@ import json, os, sys, re, ssl, time, html, difflib, urllib.request, urllib.parse
 import concurrent.futures
 from datetime import datetime, timedelta
 
+try:
+    from opencc import OpenCC
+    _OPENCC = OpenCC('t2s')
+except Exception:
+    try:
+        from zh_simplify import to_simplified as _builtin_to_simplified
+    except Exception:
+        _builtin_to_simplified = None
+    _OPENCC = None
+
 BASE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(BASE, '.cache')
 os.makedirs(CACHE, exist_ok=True)
@@ -88,8 +98,25 @@ SUMMARY_KW = [
 ]
 
 
+def _to_simplified(text):
+    text = str(text or '')
+    if _OPENCC:
+        return _OPENCC.convert(text)
+    return _builtin_to_simplified(text) if _builtin_to_simplified else text
+
+
+def _simplify_data(value):
+    if isinstance(value, str):
+        return _to_simplified(value)
+    if isinstance(value, list):
+        return [_simplify_data(item) for item in value]
+    if isinstance(value, dict):
+        return {key: _simplify_data(item) for key, item in value.items()}
+    return value
+
+
 def _clean_text(text):
-    text = html.unescape(str(text or ''))
+    text = _to_simplified(html.unescape(str(text or '')))
     text = re.sub(r'<[^>]+>', ' ', text)
     text = text.replace('\r', '\n')
     text = re.sub(r'[ \t\u3000]+', ' ', text)
@@ -114,8 +141,8 @@ def _split_sentences(text):
     return out
 
 
-def summarize_text(text, title='', max_chars=150, max_sentences=2):
-    """轻量抽取式摘要：优先保留金额、比例、时间、结论和风险句。"""
+def summarize_text(text, title='', max_chars=260, max_sentences=2):
+    """轻量抽取式摘要：优先保留完整句子，不硬截断金额、比例或结论。"""
     sentences = _split_sentences(text)
     if not sentences:
         return ''
@@ -181,10 +208,11 @@ def summarize_text(text, title='', max_chars=150, max_sentences=2):
         if len(chosen) >= max_sentences:
             break
     chosen = sorted(chosen, key=lambda item: item[1])
-    summary = ''.join(item[2] for item in chosen)
-    if len(summary) > max_chars:
-        summary = summary[:max_chars - 1].rstrip() + '…'
-    return summary
+    # 只丢弃会超出长度的整句，绝不把句子切成省略号。
+    # 若最重要的一句本身较长，则完整保留，避免关键数字被截掉。
+    while len(chosen) > 1 and sum(len(item[2]) for item in chosen) > max_chars:
+        chosen.pop()
+    return ''.join(item[2] for item in chosen)
 
 
 def fetch_announcement_summary(art_code, title='', code=''):
@@ -195,7 +223,7 @@ def fetch_announcement_summary(art_code, title='', code=''):
             url = ('https://%s/api/content/ann?art_code=%s'
                    '&client_source=web&page_index=1' % (host, art_code))
             data = _get_json(url, timeout=15).get('data') or {}
-            summary = summarize_text(data.get('notice_content', ''), title, 150, 2)
+            summary = summarize_text(data.get('notice_content', ''), title, 280, 2)
             if summary:
                 return summary
         except Exception:
@@ -209,7 +237,7 @@ def fetch_announcement_summary(art_code, title='', code=''):
             if 'Markdown Content:' in text:
                 text = text.split('Markdown Content:', 1)[1]
             text = re.sub(r'(?<=[。！？；])', '\n', text)
-            return summarize_text(text, title, 150, 2)
+            return summarize_text(text, title, 280, 2)
         except Exception:
             pass
     return ''
@@ -225,7 +253,7 @@ def fetch_report_summary(info_code, title=''):
         if not match:
             return ''
         data = json.loads(match.group(1))
-        return summarize_text(data.get('notice_content', ''), title, 170, 2)
+        return summarize_text(data.get('notice_content', ''), title, 300, 2)
     except Exception:
         return ''
 
@@ -553,7 +581,7 @@ def build(end):
     except Exception as e:
         brief['errors'].append('市场要闻: %s' % e)
 
-    return brief
+    return _simplify_data(brief)
 
 
 # ---------------- HTML ----------------
@@ -766,7 +794,7 @@ def main():
     # 同日缓存复用（--force 强制重抓），避免反复联网触发限流
     if not force and os.path.exists(jpath):
         try:
-            brief = json.load(open(jpath, encoding='utf-8'))
+            brief = _simplify_data(json.load(open(jpath, encoding='utf-8')))
             print('复用当日缓存: %s（加 --force 强制刷新）' % jpath)
             with open(os.path.join(BASE, 'daily_brief_%s.html' % end), 'w', encoding='utf-8') as f:
                 f.write(render(brief))
