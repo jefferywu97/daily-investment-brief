@@ -58,6 +58,17 @@ NEWS_KW = ['中国移动', '中国海油', '招商银行', '长江电力', '五�
            '铜价', '稀土', '煤炭', '电价', '电力', '白酒', '银行', '运营商', 'DRAM', '存储',
            'A股', '沪指', '央行', '降准', '降息', '美联储', '证监会', '国常会', 'CPI', 'PMI']
 
+# 简报不展示程式化、程序性信息，避免月报表和法律意见挤占真正的重要事项。
+LOW_VALUE_TITLE_RE = re.compile(
+    r'月报表|翌日披露报表|法律意见书|独立意见|专项报告|会议资料|召开.*通知|'
+    r'管理办法|可行性分析|H股市场公告|英文版|前十名股东|股份变动情况|投资者关系活动记录表'
+)
+MATERIAL_TITLE_RE = re.compile(
+    r'年度报告|半年度报告|季度报告|业绩预告|业绩快报|利润分配|分红|回购|增持|减持|'
+    r'收购|重组|资产注入|股权激励|定增|可转债|重大合同|中标|董事会决议|股东会决议|'
+    r'关联交易|解禁|配售|新股|运营数据|套期保值'
+)
+
 
 def _get(url, timeout=20):
     req = urllib.request.Request(url, headers=_HEADERS)
@@ -141,78 +152,41 @@ def _split_sentences(text):
     return out
 
 
-def summarize_text(text, title='', max_chars=260, max_sentences=2):
-    """轻量抽取式摘要：优先保留完整句子，不硬截断金额、比例或结论。"""
-    sentences = _split_sentences(text)
-    if not sentences:
+def compact_summary(text, title='', max_chars=120):
+    """从既有摘要中选出一句完整、短小的重点；找不到就留空，绝不硬截断。"""
+    candidates = []
+    for sentence in _split_sentences(text):
+        sentence = sentence.strip()
+        if not (8 <= len(sentence) <= max_chars):
+            continue
+        if re.search(r'证券代码|证券简称|公告编号|保证本公告|全体董事|真实性、准确性|完整性|免责声明|郑重声明|会计师事务所|Floor|Plaza|Beijing|地址|电话|传真', sentence):
+            continue
+        candidates.append(sentence)
+    if not candidates:
         return ''
     title_words = set(re.findall(r'[\u4e00-\u9fff]{2,}', title or ''))
-    scored = []
-    for idx, sentence in enumerate(sentences):
-        score = 0
+    def score(sentence):
+        value = 0
         has_number = bool(re.search(r'\d', sentence))
         for keyword in SUMMARY_KW:
             if keyword in sentence:
-                score += 3 if has_number else 2
+                value += 3 if has_number else 2
         if has_number:
-            score += 2
+            value += 2
         if re.search(r'\d+(?:\.\d+)?\s*(?:%|％|亿元|万元|港元|美元|元/股|股|元/吨)', sentence):
-            score += 3
+            value += 3
         if any(word in sentence for word in title_words):
-            score += 3
-        title_rules = {
-            '业绩说明会': ['举行', '召开', '经营成果', '财务状况'],
-            '会计估计': ['会计估计', '变更', '影响'],
-            '董事会决议': ['审议通过', '议案', '同意'],
-            '关联交易': ['关联交易', '关连交易', '上限', '金额'],
-            '月报表': ['已發行股份', '已发行股份', '期末結存', '期末结存', '每股發行', '每股发行'],
-            '翌日披露': ['已發行股份', '已发行股份', '期末結存', '期末结存', '每股發行', '每股发行'],
-        }
-        for title_key, words in title_rules.items():
-            if title_key in (title or '') and any(word in sentence for word in words):
-                score += 5
-        if idx == 0:
-            score += 2
-        if re.search(r'风险提示|免责声明|郑重声明|本报告', sentence):
-            score -= 5
-        if re.search(r'证券代码|证券简称|公告编号', sentence):
-            score -= 15
-        if re.search(r'提交日期|股份分類|股份类别|公告日期', sentence):
-            score -= 10
-        if re.search(r'会计师事务所|Floor|Plaza|Beijing|地址|电话|传真', sentence):
-            score -= 10
-        if re.search(r'保证本公告|全体董事|真实性、准确性、完整性', sentence):
-            score -= 8
-        if re.match(r'^\s*\*|\bBVI\b|香港\(BVI\)', sentence):
-            score -= 10
-        scored.append((score, idx, sentence))
-    chosen = []
-    ranked = sorted(scored, key=lambda value: (-value[0], value[1]))
-    top_score = ranked[0][0] if ranked else 0
-    for item in ranked:
-        if chosen and item[0] < top_score * 0.55:
-            break
-        numbers = set(re.findall(r'\d+(?:\.\d+)?', item[2]))
-        duplicate = False
-        for picked in chosen:
-            picked_numbers = set(re.findall(r'\d+(?:\.\d+)?', picked[2]))
-            if difflib.SequenceMatcher(None, item[2], picked[2]).ratio() > 0.62:
-                duplicate = True
-                break
-            if numbers and picked_numbers and len(numbers & picked_numbers) / len(numbers) >= 0.6:
-                duplicate = True
-                break
-        if duplicate:
-            continue
-        chosen.append(item)
-        if len(chosen) >= max_sentences:
-            break
-    chosen = sorted(chosen, key=lambda item: item[1])
-    # 只丢弃会超出长度的整句，绝不把句子切成省略号。
-    # 若最重要的一句本身较长，则完整保留，避免关键数字被截掉。
-    while len(chosen) > 1 and sum(len(item[2]) for item in chosen) > max_chars:
-        chosen.pop()
-    return ''.join(item[2] for item in chosen)
+            value += 3
+        if re.search(r'风险提示|本报告', sentence):
+            value -= 5
+        return value
+    return sorted(candidates, key=lambda s: (-score(s), len(s)))[0]
+
+
+def summarize_text(text, title='', max_chars=120, max_sentences=1):
+    """简报抽取式摘要：只保留完整短句，避免把表格和长段落堆进页面。"""
+    summary = compact_summary(text, title, max_chars)
+    return summary if summary else ''
 
 
 def fetch_announcement_summary(art_code, title='', code=''):
@@ -223,7 +197,7 @@ def fetch_announcement_summary(art_code, title='', code=''):
             url = ('https://%s/api/content/ann?art_code=%s'
                    '&client_source=web&page_index=1' % (host, art_code))
             data = _get_json(url, timeout=15).get('data') or {}
-            summary = summarize_text(data.get('notice_content', ''), title, 280, 2)
+            summary = summarize_text(data.get('notice_content', ''), title, 120, 1)
             if summary:
                 return summary
         except Exception:
@@ -237,7 +211,7 @@ def fetch_announcement_summary(art_code, title='', code=''):
             if 'Markdown Content:' in text:
                 text = text.split('Markdown Content:', 1)[1]
             text = re.sub(r'(?<=[。！？；])', '\n', text)
-            return summarize_text(text, title, 280, 2)
+            return summarize_text(text, title, 120, 1)
         except Exception:
             pass
     return ''
@@ -253,7 +227,7 @@ def fetch_report_summary(info_code, title=''):
         if not match:
             return ''
         data = json.loads(match.group(1))
-        return summarize_text(data.get('notice_content', ''), title, 300, 2)
+        return summarize_text(data.get('notice_content', ''), title, 140, 1)
     except Exception:
         return ''
 
@@ -509,7 +483,7 @@ def fetch_news(limit=60):
         summary = _clean_text(dige)
         if title and summary.startswith(title):
             summary = summary[len(title):].lstrip(' ：:')
-        summary = summarize_text(summary, title, 140, 1) if summary else ''
+        summary = summarize_text(summary, title, 90, 1) if summary else ''
         out.append({
             'time': (it.get('showtime') or it.get('pubtime') or '')[:16],
             'title': title or dige,
@@ -551,7 +525,8 @@ def build(end):
     cutoff = (datetime.strptime(end, '%Y-%m-%d') - timedelta(days=30)).strftime('%Y-%m-%d')
     summary_jobs = []
     for stock in brief['stocks']:
-        recent = [ann for ann in stock['ann'] if ann.get('date', '') >= cutoff][:6]
+        recent = [ann for ann in stock['ann']
+                  if cutoff <= ann.get('date', '') <= end and not LOW_VALUE_TITLE_RE.search(ann.get('title', ''))][:3]
         for ann in stock['ann']:
             ann['summary'] = ''
         for ann in recent:
@@ -584,56 +559,118 @@ def build(end):
     return _simplify_data(brief)
 
 
+# ---------------- 简报筛选 ----------------
+def select_company_items(brief, limit=5):
+    """每只股票最多保留一条最重要信息，全局再取最重要的若干条。"""
+    end = datetime.strptime(brief['date'], '%Y-%m-%d').date()
+    cutoff = end - timedelta(days=30)
+    candidates = []
+    all_reports = []
+    for stock in brief.get('stocks', []):
+        stock_candidates = []
+        for ann in stock.get('ann', []):
+            try:
+                day = datetime.strptime(ann.get('date', ''), '%Y-%m-%d').date()
+            except Exception:
+                continue
+            title = ann.get('title', '')
+            if day > end or day < cutoff or LOW_VALUE_TITLE_RE.search(title):
+                continue
+            if ann.get('cat') not in ('财报', '重大事项') and not MATERIAL_TITLE_RE.search(title):
+                continue
+            base = 100 if ann.get('cat') == '财报' else (90 if ann.get('cat') == '重大事项' else 75)
+            stock_candidates.append((base + max(0, 30 - (end - day).days), {
+                'kind': '公告', 'stock': stock.get('name', ''), 'date': ann.get('date', ''),
+                'title': title, 'summary': compact_summary(ann.get('summary', ''), title, 120),
+                'url': ann.get('url', ''), 'meta': ann.get('cat', ''),
+            }))
+        reports = []
+        for report in stock.get('reports', []):
+            try:
+                day = datetime.strptime(report.get('date', ''), '%Y-%m-%d').date()
+            except Exception:
+                continue
+            if day > end:
+                continue
+            meta = ' · '.join(x for x in (report.get('org', ''), report.get('rating', ''),
+                                           ('目标价 ' + str(report['aim'])) if report.get('aim') else '') if x)
+            reports.append((65 + max(0, 30 - (end - day).days), {
+                'kind': '研报', 'stock': stock.get('name', ''), 'date': report.get('date', ''),
+                'title': report.get('title', ''), 'summary': compact_summary(report.get('summary', ''), report.get('title', ''), 140),
+                'url': report.get('url', ''), 'meta': meta,
+            }))
+        all_reports.extend(reports)
+        if stock_candidates:
+            candidates.append(max(stock_candidates, key=lambda x: x[0]))
+        elif reports:
+            candidates.append(max(reports, key=lambda x: x[0]))
+    candidates.sort(key=lambda x: (-x[0], x[1].get('date', '')))
+    selected = [item for _, item in candidates[:limit]]
+    # 简报必须保留至少一条机构研报，避免只剩公告。
+    if limit >= 2 and all_reports and not any(item.get('kind') == '研报' for item in selected):
+        chosen_stocks = {item.get('stock') for item in selected}
+        report_choice = max((pair for pair in all_reports if pair[1].get('stock') not in chosen_stocks),
+                            default=None, key=lambda x: x[0]) or max(all_reports, key=lambda x: x[0])
+        selected[-1] = report_choice[1]
+    return selected
+
+
+def select_news(brief, limit=4):
+    items = []
+    for news in brief.get('news', []):
+        title = news.get('title', '')
+        if not title or LOW_VALUE_TITLE_RE.search(title):
+            continue
+        items.append(news)
+    items.sort(key=lambda n: n.get('time', ''), reverse=True)
+    return items[:limit]
+
+
+def market_overview(brief):
+    parts = []
+    for item in brief.get('commodities', []):
+        if not item.get('price'):
+            continue
+        arrow = '涨' if item.get('day', 0) > 0 else ('跌' if item.get('day', 0) < 0 else '平')
+        parts.append('%s%s%.2f%%' % (item.get('name', ''), arrow, abs(item.get('day', 0))))
+    return '；'.join(parts)
+
+
 # ---------------- HTML ----------------
 CSS = """
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#fff;color:#111;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
-.wrap{max-width:820px;margin:0 auto;padding:20px 16px 56px}
-header{border-bottom:2px solid #111;padding-bottom:14px;margin-bottom:20px}
-.kicker{font-size:11px;letter-spacing:.18em;color:#8a8a8a;text-transform:uppercase}
-h1{font-size:22px;font-weight:600;margin:6px 0 4px;letter-spacing:-.01em}
-.sub{font-size:13px;color:#767676}
-h2{font-size:16px;font-weight:600;margin:28px 0 4px;padding-top:10px;border-top:1px solid #ececec}
-h2 .n{font-size:12px;color:#a0a0a0;font-weight:400;margin-right:8px}
-.tip{font-size:12px;color:#8a8a8a;margin:0 0 10px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0 4px}
-.card{background:#f6f6f6;border-radius:10px;padding:13px 15px}
-.card .k{font-size:11.5px;color:#7a7a7a;margin-bottom:4px}
-.card .v{font-size:20px;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-.coal-spot{border:1px solid #dcdcdc;border-radius:10px;padding:14px 15px;margin-top:12px;background:#fafafa}
-.coal-hd{display:flex;justify-content:space-between;gap:12px;align-items:baseline}.coal-hd span{font-size:11px;color:#888}
-.coal-price{font-size:26px;font-weight:600;margin:8px 0 4px;font-variant-numeric:tabular-nums}.coal-price small{font-size:12px;color:#777;font-weight:400}
-.coal-summary{font-size:12.5px;color:#555;margin:6px 0}.coal-spot a{color:#111}
-.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;font-size:13px;min-width:560px}
-th,td{text-align:right;padding:8px 7px;border-bottom:1px solid #ededed;font-variant-numeric:tabular-nums;white-space:nowrap}
-th:first-child,td:first-child{text-align:left}
-th{font-size:11px;color:#8a8a8a;font-weight:600;border-bottom:1.5px solid #dcdcdc}
-.up{font-weight:600}
-.down{color:#9a9a9a}
-.stock{border:1px solid #e8e8e8;border-radius:10px;padding:13px 15px;margin-top:10px}
-.stock .hd{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
-.stock .hd b{font-size:15px}
-.stock .hd .code{font-size:11.5px;color:#a0a0a0;font-weight:400;margin-left:6px}
-.stock .hd .cnt{font-size:11.5px;color:#8a8a8a}
-.item{padding:5px 0;border-top:1px dashed #eee;font-size:13px}
-.item:first-of-type{border-top:none}
-.item .meta{font-size:11px;color:#9a9a9a;margin-right:8px}
-.summary{font-size:12.5px;line-height:1.6;color:#555;margin:4px 0 2px;padding-left:10px;border-left:2px solid #ddd}
-.tag{display:inline-block;font-size:10px;border:1px solid #bbb;border-radius:4px;padding:0 5px;color:#666;margin-right:6px;vertical-align:1px}
-.tag.fin{background:#111;color:#fff;border-color:#111}
-.tag.major{border-color:#555;color:#333}
-.item a{color:#111;text-decoration:none;border-bottom:1px dotted #bbb}
-.item a:hover{border-bottom-style:solid}
-.empty{font-size:12.5px;color:#a0a0a0;padding:4px 0}
-.news{padding:7px 0;border-bottom:1px solid #f0f0f0;font-size:13px}
-.news:last-child{border-bottom:none}
-.news .t{font-size:11px;color:#9a9a9a;margin-right:8px}
-.news a{color:#111;text-decoration:none}
-.news a:hover{text-decoration:underline}
-.kw{font-size:10.5px;color:#888;border:1px solid #ddd;border-radius:3px;padding:0 4px;margin-left:5px}
-footer{margin-top:36px;padding-top:16px;border-top:1px solid #ececec;font-size:11.5px;color:#a0a0a0}
-@media(max-width:520px){h1{font-size:19px}.wrap{padding:16px 12px 44px}}
+body{background:#fff;color:#111;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+header{border-bottom:2px solid #111;padding-bottom:14px;margin-bottom:18px}
+.kicker{font-size:10px;letter-spacing:.18em;color:#8a8a8a;text-transform:uppercase}
+h1{font-size:22px;font-weight:600;margin:5px 0 3px}
+.sub{font-size:12px;color:#777}
+.lead{border:1px solid #111;border-radius:10px;padding:14px 15px;margin:16px 0}
+.lead b{font-size:13px}.lead p{font-size:13px;color:#555;margin-top:5px}
+h2{font-size:16px;font-weight:600;margin:24px 0 10px;padding-top:12px;border-top:1px solid #e5e5e5}
+h2 .n{font-size:11px;color:#aaa;font-weight:400;margin-right:7px}
+.tip{font-size:11.5px;color:#888;margin:-4px 0 10px}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.quote{border:1px solid #ddd;border-radius:9px;padding:10px 11px;background:#fafafa}
+.quote span{display:block;color:#777;font-size:10.5px}
+.quote b{display:block;font-size:18px;margin:3px 0;font-variant-numeric:tabular-nums}
+.quote small{font-size:10px;font-weight:400;color:#888}
+.coal-spot{border:1px solid #ddd;border-radius:9px;padding:12px 13px;margin-top:8px;background:#fafafa}
+.coal-hd{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.coal-hd span{font-size:10.5px;color:#888}
+.coal-price{font-size:22px;font-weight:600;margin:4px 0;font-variant-numeric:tabular-nums}.coal-price small{font-size:11px;color:#777;font-weight:400}
+.coal-summary{font-size:12px;color:#555;margin-top:4px}.coal-spot a{color:#111}
+.brief-item{padding:11px 0;border-bottom:1px solid #eee}
+.brief-item:last-child{border-bottom:none}
+.item-top{display:flex;align-items:center;gap:7px;font-size:11px;color:#888;margin-bottom:4px}
+.item-top b{color:#111;font-size:12px}.item-top time{margin-left:auto}
+.badge{border:1px solid #bbb;border-radius:4px;padding:0 5px;color:#666;font-size:10px}
+.brief-item>a{color:#111;font-size:14px;font-weight:600;text-decoration:none}
+.brief-item>a:hover{text-decoration:underline}
+.brief-item p{font-size:12.5px;color:#555;margin-top:4px}
+.news-title{font-size:13.5px;font-weight:600}.news-title a{color:#111;text-decoration:none}.news-title a:hover{text-decoration:underline}
+.note{margin-top:22px;padding:12px 13px;background:#f6f6f6;border-radius:8px;font-size:11.5px;color:#777}
+footer{margin-top:26px;padding-top:13px;border-top:1px solid #e5e5e5;font-size:10.5px;color:#999}
+@media(max-width:560px){.quotes{grid-template-columns:repeat(2,minmax(0,1fr))}.wrap{padding:16px 12px 40px}h1{font-size:20px}}
 """
 
 
@@ -648,7 +685,7 @@ def _num(v, suffix=''):
     return '%s %.2f%s%s' % (a, abs(v), suffix, '')
 
 
-def render(brief):
+def _render_archive_verbose(brief):
     end = brief['date']
     comm = brief['commodities']
     stocks = brief['stocks']
@@ -784,6 +821,101 @@ def render(brief):
                             cards, ctable, coal_block, '\n'.join(stock_blocks),
                             brief.get('news_total', 0), news_block, err)
     return html
+
+
+def render(brief):
+    """一页式简报：行情 + 5 条公司重点 + 4 条要闻，不堆叠原始公告。"""
+    end = brief['date']
+    overview = market_overview(brief)
+    quotes = []
+    for item in brief.get('commodities', []):
+        if not item.get('price'):
+            continue
+        day = item.get('day', 0) or 0
+        arrow = '▲' if day > 0 else ('▼' if day < 0 else '—')
+        quotes.append(
+            '<div class="quote"><span>%s</span><b>%s <small>%s</small></b>'
+            '<span>%s %.2f%%%s</span></div>'
+            % (esc(item.get('name')), esc(('%.3f' % item['price']).rstrip('0').rstrip('.')),
+               esc(item.get('unit')), arrow, abs(day),
+               (' · ' + esc(item.get('data_date'))) if item.get('data_date') else '')
+        )
+    quote_block = '<div class="quotes">%s</div>' % ''.join(quotes)
+
+    coal = brief.get('qinhuangdao_coal') or {}
+    if coal.get('price'):
+        coal_summary = compact_summary(coal.get('summary', ''), max_chars=110)
+        coal_block = (
+            '<div class="coal-spot"><div class="coal-hd"><b>秦皇岛Q5500动力煤</b>'
+            '<span>%s · 现货报价</span></div><div class="coal-price">%s <small>元/吨</small></div>'
+            '%s<a href="%s" target="_blank">来源</a></div>'
+            % (esc(coal.get('date')), ('%.2f' % coal['price']).rstrip('0').rstrip('.'),
+               ('<div class="coal-summary">%s</div>' % esc(coal_summary)) if coal_summary else '',
+               esc(coal.get('url')))
+        )
+    else:
+        coal_block = ''
+
+    company_items = select_company_items(brief, 4)
+    company_html = []
+    for item in company_items:
+        title = esc(item.get('title', ''))
+        if item.get('url'):
+            title = '<a href="%s" target="_blank">%s</a>' % (esc(item['url']), title)
+        summary = '<p>%s</p>' % esc(item['summary']) if item.get('summary') else ''
+        meta = (' · ' + esc(item['meta'])) if item.get('meta') else ''
+        company_html.append(
+            '<div class="brief-item"><div class="item-top"><span class="badge">%s</span>'
+            '<b>%s</b><time>%s</time></div><div class="news-title">%s</div>%s%s</div>'
+            % (esc(item.get('kind')), esc(item.get('stock')), esc(item.get('date')), title, summary,
+               ('<div class="tip">%s</div>' % meta) if meta else '')
+        )
+    if not company_html:
+        company_html.append('<p class="tip">近 30 日暂无需要提示的重要公司事项。</p>')
+
+    news_items = select_news(brief, 3)
+    news_html = []
+    for news in news_items:
+        title = esc(news.get('title', ''))
+        if news.get('url'):
+            title = '<a href="%s" target="_blank">%s</a>' % (esc(news['url']), title)
+        summary = compact_summary(news.get('summary', ''), news.get('title', ''), 90)
+        news_html.append(
+            '<div class="brief-item"><div class="item-top"><time>%s</time></div>'
+            '<div class="news-title">%s</div>%s</div>'
+            % (esc(news.get('time', '')), title,
+               ('<p>%s</p>' % esc(summary)) if summary else '')
+        )
+    if not news_html:
+        news_html.append('<p class="tip">暂无匹配要闻。</p>')
+
+    scanned = sum(len(stock.get('ann', [])) for stock in brief.get('stocks', []))
+    reports = sum(len(stock.get('reports', [])) for stock in brief.get('stocks', []))
+    err = ('<div class="note">数据提示：%s</div>' % esc('；'.join(brief['errors']))) if brief.get('errors') else ''
+
+    return '''<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>每日投资简报 %s</title><style>%s</style></head>
+<body><main class="wrap">
+<header><div class="kicker">DAILY BRIEF</div><h1>每日投资简报</h1>
+<div class="sub">%s · 生成于 %s · 覆盖 9 只跟踪标的</div></header>
+%s%s
+<h2><span class="n">01</span>公司重点</h2>
+<p class="tip">只保留重要事项；每只股票最多一条，点击标题看原文。</p>
+%s
+<h2><span class="n">02</span>市场要闻</h2>
+<p class="tip">仅保留与跟踪标的、商品或宏观最相关的快讯。</p>
+%s
+<div class="note">本期扫描公告 %d 条、机构研报 %d 篇、市场快讯 %d 条；上面为筛选后的简报。</div>
+%s
+<footer>数据源：东方财富、Yahoo Finance、Mysteel。仅供研究参考，不构成投资建议；不含实盘持仓与交易信号。</footer>
+</main></body></html>''' % (
+        esc(end), CSS, esc(end), esc(brief.get('generated', '')), quote_block, coal_block,
+        ''.join(company_html), ''.join(news_html), scanned, reports, brief.get('news_total', len(brief.get('news', []))), err)
 
 
 def main():

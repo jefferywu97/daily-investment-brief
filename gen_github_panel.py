@@ -15,6 +15,8 @@ SITE = os.path.join(BASE, "site")
 REPORTS = os.path.join(SITE, "reports")
 ARCHIVE = os.path.join(BASE, "brief_archive")
 
+from gen_daily_brief import select_company_items, select_news, compact_summary
+
 
 def esc(value):
     return html.escape(str(value or ""))
@@ -113,6 +115,26 @@ def main():
     warning = ""
     if errors:
         warning = '<p class="warning">部分数据源异常：%s</p>' % esc("；".join(errors))
+
+    highlight_items = []
+    for item in select_company_items(brief, 3):
+        summary = item.get("summary", "")
+        label = "%s · %s" % (item.get("stock", ""), item.get("kind", ""))
+        title = esc(item.get("title", ""))
+        if item.get("url"):
+            title = '<a href="%s" target="_blank">%s</a>' % (esc(item["url"]), title)
+        highlight_items.append('<div class="highlight"><span>%s</span><b>%s</b>%s</div>'
+                               % (esc(label), title, ('<p>%s</p>' % esc(summary)) if summary else ''))
+    for news in select_news(brief, 2):
+        title = esc(news.get("title", ""))
+        if news.get("url"):
+            title = '<a href="%s" target="_blank">%s</a>' % (esc(news["url"]), title)
+        summary = compact_summary(news.get("summary", ""), news.get("title", ""), 90)
+        highlight_items.append('<div class="highlight"><span>市场要闻 · %s</span><b>%s</b>%s</div>'
+                               % (esc(news.get("time", "")), title,
+                                  ('<p>%s</p>' % esc(summary)) if summary else ''))
+    today_block = ('<h2>今日要点</h2><div class="highlights">%s</div>' % "".join(highlight_items)
+                   if highlight_items else "")
     output = """<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -125,16 +147,16 @@ def main():
 <style>
 *{box-sizing:border-box;margin:0;padding:0}body{background:#fff;color:#111;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}.wrap{max-width:760px;margin:auto;padding:24px 16px 56px}header{border-bottom:2px solid #111;padding-bottom:16px}.kicker{font-size:11px;letter-spacing:.16em;color:#888}h1{font-size:24px;margin:6px 0}.sub,.tip{color:#777;font-size:13px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}.card{background:#f6f6f6;border-radius:10px;padding:14px}.card span{display:block;color:#777;font-size:12px}.card b{font-size:24px}.entry{display:block;border:2px solid #111;border-radius:10px;padding:18px;color:#111;text-decoration:none;margin:18px 0}.entry b{display:block;font-size:17px}.entry span{color:#777;font-size:13px}h2{font-size:17px;margin-top:28px;padding-top:14px;border-top:1px solid #ddd}.report{display:flex;justify-content:space-between;gap:12px;padding:13px 14px;border:1px solid #ddd;border-radius:9px;margin-top:9px;color:#111;text-decoration:none}.report span{color:#888;font-size:12px}.warning{border:1px solid #999;padding:10px;margin-top:14px;color:#555;font-size:13px}footer{margin-top:32px;border-top:1px solid #ddd;padding-top:14px;color:#888;font-size:12px}@media(max-width:520px){h1{font-size:21px}.cards{gap:7px}.card{padding:10px}.card b{font-size:20px}}
 .quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}.quote{border:1px solid #ddd;border-radius:10px;padding:13px 14px;background:#fafafa}.quote span{display:block;color:#777;font-size:12px}.quote b{display:block;font-size:21px;margin:3px 0;font-variant-numeric:tabular-nums}.quote small{font-size:11px;font-weight:400;color:#888}.coal{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid #ddd;border-radius:10px;padding:14px;margin-top:10px}.coal span{display:block;color:#777;font-size:12px}.coal b{display:block;font-size:22px;margin-top:3px}.coal small{font-size:12px;font-weight:400}.coal a{color:#111}
+.highlights{border:1px solid #ddd;border-radius:10px;padding:4px 14px}.highlight{padding:11px 0;border-bottom:1px solid #eee}.highlight:last-child{border-bottom:none}.highlight>span{display:block;color:#888;font-size:11px;margin-bottom:3px}.highlight>b{display:block;font-size:14px;line-height:1.5}.highlight a{color:#111;text-decoration:none}.highlight a:hover{text-decoration:underline}.highlight p{font-size:12.5px;color:#555;margin-top:4px}
 </style></head><body><main class="wrap">
-<header><div class="kicker">DAILY INVESTMENT BRIEF</div><h1>每日投资信息简报</h1><div class="sub">最新日期 %s · 覆盖 9 只跟踪标的 · GitHub 自动更新</div></header>
-<div class="cards"><div class="card"><span>公告</span><b>%d</b></div><div class="card"><span>机构研报</span><b>%d</b></div><div class="card"><span>相关要闻</span><b>%d</b></div></div>
-<a class="entry" href="reports/%s?v=%s"><b>查看今日完整简报 →</b><span>公告 / 财报 · 机构评级 · 油金铜气 · 煤炭指数与秦港煤价 · 市场要闻</span></a>
+<header><div class="kicker">DAILY INVESTMENT BRIEF</div><h1>每日投资简报</h1><div class="sub">最新日期 %s · 覆盖 9 只跟踪标的 · GitHub 自动更新</div></header>
+<a class="entry" href="reports/%s?v=%s"><b>查看今日简报 →</b><span>一页看完：行情、公司重点、市场要闻</span></a>
+%s
 %s%s%s
 <h2>历史简报</h2><p class="tip">自动保留最近 5 份日报。</p>%s
 <footer>白底黑白灰 · 数据源：东方财富、Yahoo Finance<br>仅供研究参考，不构成投资建议。本页面不包含实盘持仓与交易信号。</footer>
 </main></body></html>""" % (
-        esc(date), sum(len(stock.get("ann", [])) for stock in stocks), reports,
-        len(brief.get("news", [])), esc(latest_name), esc(version), commodity_block, coal_block, warning, links)
+        esc(date), esc(latest_name), esc(version), today_block, commodity_block, coal_block, warning, links)
     with open(os.path.join(SITE, "index.html"), "w", encoding="utf-8") as handle:
         handle.write(output)
     shutil.copy2(latest.replace(".html", ".json"), os.path.join(SITE, "latest.json"))
