@@ -9,7 +9,8 @@
 配色严格白底 + 黑白灰，不使用任何彩色。
 用法: python3 gen_daily_brief.py [--end YYYY-MM-DD]
 """
-import json, os, sys, re, ssl, time, urllib.request, urllib.parse
+import json, os, sys, re, ssl, time, html, difflib, urllib.request, urllib.parse
+import concurrent.futures
 from datetime import datetime, timedelta
 
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -77,6 +78,158 @@ def _safe_date(s):
     return m.group(1) if m else str(s)[:10]
 
 
+# ---------------- 内容摘要抽取 ----------------
+SUMMARY_KW = [
+    '营收', '营业收入', '归母净利润', '净利润', '同比增长', '同比下降', '环比',
+    '金额', '合同', '中标', '中标价', '回购', '增持', '减持', '分红', '派息',
+    '每股', '目标价', '评级', '盈利预测', '预计', '计划', '完成', '实施', '申请',
+    '批准', '股东大会', '董事会', '收购', '重组', '资产注入', '定增', '可转债',
+    '解禁', '毛利率', '现金流', '风险', '算力', '煤炭', '煤价', '油价', '金价',
+]
+
+
+def _clean_text(text):
+    text = html.unescape(str(text or ''))
+    text = re.sub(r'<[^>]+>', ' ', text)
+    text = text.replace('\r', '\n')
+    text = re.sub(r'[ \t\u3000]+', ' ', text)
+    text = re.sub(r'\n+', '\n', text)
+    return text.strip()
+
+
+def _split_sentences(text):
+    text = _clean_text(text)
+    parts = re.split(r'(?<=[。！？；])|\n+', text)
+    out = []
+    for part in parts:
+        part = part.strip(' \t·-')
+        if len(part) > 140:
+            subparts = re.split(
+                r'(?=(?:就根據|相关计划|相關股份計劃|已發行股份變動|每股發行|期末結存|截至本日|本公司|本報告|我们预计|歸母净利润|归母净利润|营业收入|同比|截止))',
+                part,
+            )
+            out.extend(p.strip(' \t·-') for p in subparts if len(p.strip()) >= 8)
+        elif len(part) >= 8:
+            out.append(part)
+    return out
+
+
+def summarize_text(text, title='', max_chars=150, max_sentences=2):
+    """轻量抽取式摘要：优先保留金额、比例、时间、结论和风险句。"""
+    sentences = _split_sentences(text)
+    if not sentences:
+        return ''
+    title_words = set(re.findall(r'[\u4e00-\u9fff]{2,}', title or ''))
+    scored = []
+    for idx, sentence in enumerate(sentences):
+        score = 0
+        has_number = bool(re.search(r'\d', sentence))
+        for keyword in SUMMARY_KW:
+            if keyword in sentence:
+                score += 3 if has_number else 2
+        if has_number:
+            score += 2
+        if re.search(r'\d+(?:\.\d+)?\s*(?:%|％|亿元|万元|港元|美元|元/股|股|元/吨)', sentence):
+            score += 3
+        if any(word in sentence for word in title_words):
+            score += 3
+        title_rules = {
+            '业绩说明会': ['举行', '召开', '经营成果', '财务状况'],
+            '会计估计': ['会计估计', '变更', '影响'],
+            '董事会决议': ['审议通过', '议案', '同意'],
+            '关联交易': ['关联交易', '关连交易', '上限', '金额'],
+            '月报表': ['已發行股份', '已发行股份', '期末結存', '期末结存', '每股發行', '每股发行'],
+            '翌日披露': ['已發行股份', '已发行股份', '期末結存', '期末结存', '每股發行', '每股发行'],
+        }
+        for title_key, words in title_rules.items():
+            if title_key in (title or '') and any(word in sentence for word in words):
+                score += 5
+        if idx == 0:
+            score += 2
+        if re.search(r'风险提示|免责声明|郑重声明|本报告', sentence):
+            score -= 5
+        if re.search(r'证券代码|证券简称|公告编号', sentence):
+            score -= 15
+        if re.search(r'提交日期|股份分類|股份类别|公告日期', sentence):
+            score -= 10
+        if re.search(r'会计师事务所|Floor|Plaza|Beijing|地址|电话|传真', sentence):
+            score -= 10
+        if re.search(r'保证本公告|全体董事|真实性、准确性、完整性', sentence):
+            score -= 8
+        if re.match(r'^\s*\*|\bBVI\b|香港\(BVI\)', sentence):
+            score -= 10
+        scored.append((score, idx, sentence))
+    chosen = []
+    ranked = sorted(scored, key=lambda value: (-value[0], value[1]))
+    top_score = ranked[0][0] if ranked else 0
+    for item in ranked:
+        if chosen and item[0] < top_score * 0.55:
+            break
+        numbers = set(re.findall(r'\d+(?:\.\d+)?', item[2]))
+        duplicate = False
+        for picked in chosen:
+            picked_numbers = set(re.findall(r'\d+(?:\.\d+)?', picked[2]))
+            if difflib.SequenceMatcher(None, item[2], picked[2]).ratio() > 0.62:
+                duplicate = True
+                break
+            if numbers and picked_numbers and len(numbers & picked_numbers) / len(numbers) >= 0.6:
+                duplicate = True
+                break
+        if duplicate:
+            continue
+        chosen.append(item)
+        if len(chosen) >= max_sentences:
+            break
+    chosen = sorted(chosen, key=lambda item: item[1])
+    summary = ''.join(item[2] for item in chosen)
+    if len(summary) > max_chars:
+        summary = summary[:max_chars - 1].rstrip() + '…'
+    return summary
+
+
+def fetch_announcement_summary(art_code, title='', code=''):
+    if not art_code:
+        return ''
+    for host in ('np-cnotice-stock.eastmoney.com', 'np-anotice-stock.eastmoney.com'):
+        try:
+            url = ('https://%s/api/content/ann?art_code=%s'
+                   '&client_source=web&page_index=1' % (host, art_code))
+            data = _get_json(url, timeout=15).get('data') or {}
+            summary = summarize_text(data.get('notice_content', ''), title, 150, 2)
+            if summary:
+                return summary
+        except Exception:
+            time.sleep(0.5)
+    if code:
+        try:
+            url = 'https://r.jina.ai/http://data.eastmoney.com/notices/detail/%s/%s.html' % (code, art_code)
+            request = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0', 'Accept': 'text/plain'})
+            with urllib.request.urlopen(request, timeout=30, context=_ctx) as response:
+                text = response.read().decode('utf-8', 'ignore')
+            if 'Markdown Content:' in text:
+                text = text.split('Markdown Content:', 1)[1]
+            text = re.sub(r'(?<=[。！？；])', '\n', text)
+            return summarize_text(text, title, 150, 2)
+        except Exception:
+            pass
+    return ''
+
+
+def fetch_report_summary(info_code, title=''):
+    if not info_code:
+        return ''
+    try:
+        url = 'https://data.eastmoney.com/report/info/%s.html' % info_code
+        text = _get(url, timeout=20)
+        match = re.search(r'var\s+zwinfo\s*=\s*(\{.*?\})\s*;\s*</script>', text, re.S)
+        if not match:
+            return ''
+        data = json.loads(match.group(1))
+        return summarize_text(data.get('notice_content', ''), title, 170, 2)
+    except Exception:
+        return ''
+
+
 # ---------------- 公告 ----------------
 def fetch_announcements(code, limit=30):
     url = ('https://np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=%d'
@@ -96,6 +249,8 @@ def fetch_announcements(code, limit=30):
             'title': title,
             'cat': cat,
             'cols': cols,
+            'code': code,
+            'art_code': it.get('art_code', ''),
             'url': 'https://data.eastmoney.com/notices/detail/%s/%s.html' % (code, it.get('art_code', '')),
         })
     return out
@@ -127,6 +282,7 @@ def fetch_reports(code, begin, end, limit=3):
             'pe': pe,
             'aim': aim,
             'industry': it.get('indvInduName', ''),
+            'info_code': it.get('infoCode', ''),
             'url': 'https://data.eastmoney.com/report/info/%s.html' % it.get('infoCode', ''),
         })
     return out
@@ -322,9 +478,14 @@ def fetch_news(limit=60):
         dige = it.get('digetitle') or it.get('digest') or ''
         text = (title + ' ' + dige).strip()
         matched = [k for k in NEWS_KW if k in text]
+        summary = _clean_text(dige)
+        if title and summary.startswith(title):
+            summary = summary[len(title):].lstrip(' ：:')
+        summary = summarize_text(summary, title, 140, 1) if summary else ''
         out.append({
             'time': (it.get('showtime') or it.get('pubtime') or '')[:16],
             'title': title or dige,
+            'summary': summary,
             'matched': matched,
             'url': it.get('url_w') or it.get('url_unique') or '',
         })
@@ -357,6 +518,31 @@ def build(end):
             item['errors'].append('研报: %s' % e)
         brief['stocks'].append(item)
         time.sleep(0.1)
+
+    # 为页面实际展示的近期公告与研报补充内容摘要。
+    cutoff = (datetime.strptime(end, '%Y-%m-%d') - timedelta(days=30)).strftime('%Y-%m-%d')
+    summary_jobs = []
+    for stock in brief['stocks']:
+        recent = [ann for ann in stock['ann'] if ann.get('date', '') >= cutoff][:6]
+        for ann in stock['ann']:
+            ann['summary'] = ''
+        for ann in recent:
+            summary_jobs.append(('ann', ann))
+        for report in stock['reports']:
+            report['summary'] = ''
+            summary_jobs.append(('report', report))
+
+    def enrich_summary(job):
+        kind, item = job
+        if kind == 'ann':
+            item['summary'] = fetch_announcement_summary(item.get('art_code', ''), item.get('title', ''), item.get('code', ''))
+        else:
+            item['summary'] = fetch_report_summary(item.get('info_code', ''), item.get('title', ''))
+        return item
+
+    if summary_jobs:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as executor:
+            list(executor.map(enrich_summary, summary_jobs))
 
     try:
         all_news = fetch_news()
@@ -405,6 +591,7 @@ th{font-size:11px;color:#8a8a8a;font-weight:600;border-bottom:1.5px solid #dcdcd
 .item{padding:5px 0;border-top:1px dashed #eee;font-size:13px}
 .item:first-of-type{border-top:none}
 .item .meta{font-size:11px;color:#9a9a9a;margin-right:8px}
+.summary{font-size:12.5px;line-height:1.6;color:#555;margin:4px 0 2px;padding-left:10px;border-left:2px solid #ddd}
 .tag{display:inline-block;font-size:10px;border:1px solid #bbb;border-radius:4px;padding:0 5px;color:#666;margin-right:6px;vertical-align:1px}
 .tag.fin{background:#111;color:#fff;border-color:#111}
 .tag.major{border-color:#555;color:#333}
@@ -495,8 +682,9 @@ def render(brief):
             for a in anns:
                 cls = 'fin' if a['cat'] == '财报' else ('major' if a['cat'] == '重大事项' else '')
                 tag = '<span class="tag %s">%s</span>' % (cls, a['cat']) if cls else ''
-                parts.append('<div class="item"><span class="meta">%s</span>%s<a href="%s" target="_blank">%s</a></div>'
-                             % (esc(a['date']), tag, esc(a['url']), esc(a['title'])))
+                summary_html = ('<div class="summary">重点：%s</div>' % esc(a.get('summary'))) if a.get('summary') else ''
+                parts.append('<div class="item"><span class="meta">%s</span>%s<a href="%s" target="_blank">%s</a>%s</div>'
+                             % (esc(a['date']), tag, esc(a['url']), esc(a['title']), summary_html))
         else:
             parts.append('<div class="empty">近30日无公告</div>')
         # 研报
@@ -505,10 +693,11 @@ def render(brief):
             for r in s['reports']:
                 eps = ('EPS %s' % r['eps']) if r['eps'] else ''
                 aim = (' 目标价 %s' % r['aim']) if r['aim'] else ''
+                summary_html = ('<div class="summary">要点：%s</div>' % esc(r.get('summary'))) if r.get('summary') else ''
                 parts.append('<div class="item"><span class="meta">%s</span><span class="tag">%s</span>'
-                             '<a href="%s" target="_blank">%s</a><span style="font-size:11px;color:#999"> · %s %s%s</span></div>'
+                             '<a href="%s" target="_blank">%s</a><span style="font-size:11px;color:#999"> · %s %s%s</span>%s</div>'
                              % (esc(r['date']), esc(r['org']), esc(r['url']), esc(r['title']),
-                                esc(r['rating']), esc(eps), esc(aim)))
+                                esc(r['rating']), esc(eps), esc(aim), summary_html))
         n_a = len([a for a in s['ann'] if a['date'] >= (datetime.strptime(end, '%Y-%m-%d') - timedelta(days=30)).strftime('%Y-%m-%d')])
         stock_blocks.append(
             '<div class="stock"><div class="hd"><div><b>%s</b><span class="code">%s</span></div>'
@@ -520,7 +709,8 @@ def render(brief):
     for n in brief.get('news', []):
         kws = ''.join('<span class="kw">%s</span>' % esc(k) for k in n['matched'][:3])
         link = ('<a href="%s" target="_blank">%s</a>' % (esc(n['url']), esc(n['title']))) if n['url'] else esc(n['title'])
-        news_html.append('<div class="news"><span class="t">%s</span>%s%s</div>' % (esc(n['time']), link, kws))
+        summary_html = ('<div class="summary">摘要：%s</div>' % esc(n.get('summary'))) if n.get('summary') else ''
+        news_html.append('<div class="news"><span class="t">%s</span>%s%s%s</div>' % (esc(n['time']), link, kws, summary_html))
     news_block = '\n'.join(news_html) if news_html else '<p class="empty">暂无匹配要闻</p>'
 
     err = ''
@@ -547,7 +737,7 @@ def render(brief):
 %s
 
 <h2><span class="n">02</span>个股公告与机构研报</h2>
-<p class="tip">公告取近 30 日（财报/重大事项优先标注），研报取近 180 日最近 3 篇。点击标题查看原文。</p>
+<p class="tip">公告取近 30 日（财报/重大事项优先标注），研报取近 180 日最近 3 篇；每条自动抽取金额、比例、结论等重要信息。点击标题查看原文。</p>
 %s
 
 <h2><span class="n">03</span>市场要闻</h2>
