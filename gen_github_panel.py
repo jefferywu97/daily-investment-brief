@@ -60,6 +60,7 @@ def main():
     date = re.search(r"(\d{4}-\d{2}-\d{2})", latest_name).group(1)
     with open(latest.replace(".html", ".json"), encoding="utf-8") as handle:
         brief = json.load(handle)
+    version = re.sub(r"\D", "", str(brief.get("generated", ""))) or date.replace("-", "")
     stocks = brief.get("stocks", [])
     reports = sum(len(stock.get("reports", [])) for stock in stocks)
     errors = list(brief.get("errors", []))
@@ -75,8 +76,8 @@ def main():
             archive.append((match.group(1), name))
 
     links = "\n".join(
-        '<a class="report" href="reports/%s"><span>每日投资信息简报%s</span><span>%s</span></a>'
-        % (esc(name), '<b>最新</b>' if name == latest_name else '', esc(day))
+        '<a class="report" href="reports/%s?v=%s"><span>每日投资信息简报%s</span><span>%s</span></a>'
+        % (esc(name), esc(version), '<b>最新</b>' if name == latest_name else '', esc(day))
         for day, name in archive
     )
     coal = brief.get("qinhuangdao_coal") or {}
@@ -93,6 +94,9 @@ def main():
     output = """<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>每日投资信息简报</title>
@@ -102,13 +106,13 @@ def main():
 </style></head><body><main class="wrap">
 <header><div class="kicker">DAILY INVESTMENT BRIEF</div><h1>每日投资信息简报</h1><div class="sub">最新日期 %s · 覆盖 9 只跟踪标的 · GitHub 自动更新</div></header>
 <div class="cards"><div class="card"><span>公告</span><b>%d</b></div><div class="card"><span>机构研报</span><b>%d</b></div><div class="card"><span>相关要闻</span><b>%d</b></div></div>
-<a class="entry" href="reports/%s"><b>查看今日完整简报 →</b><span>公告 / 财报 · 机构评级 · 油金铜气 · 煤炭指数与秦港煤价 · 市场要闻</span></a>
+<a class="entry" href="reports/%s?v=%s"><b>查看今日完整简报 →</b><span>公告 / 财报 · 机构评级 · 油金铜气 · 煤炭指数与秦港煤价 · 市场要闻</span></a>
 %s%s
 <h2>历史简报</h2><p class="tip">自动保留最近 5 份日报。</p>%s
 <footer>白底黑白灰 · 数据源：东方财富、Yahoo Finance<br>仅供研究参考，不构成投资建议。本页面不包含实盘持仓与交易信号。</footer>
 </main></body></html>""" % (
         esc(date), sum(len(stock.get("ann", [])) for stock in stocks), reports,
-        len(brief.get("news", [])), esc(latest_name), coal_block, warning, links)
+        len(brief.get("news", [])), esc(latest_name), esc(version), coal_block, warning, links)
     with open(os.path.join(SITE, "index.html"), "w", encoding="utf-8") as handle:
         handle.write(output)
     shutil.copy2(latest.replace(".html", ".json"), os.path.join(SITE, "latest.json"))
