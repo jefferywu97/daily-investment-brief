@@ -1,0 +1,46 @@
+name: Daily investment brief
+on:
+  schedule:
+    - cron: "30 5 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: daily-brief-pages
+  cancel-in-progress: false
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: Restore brief archive
+        uses: actions/cache/restore@v4
+        with:
+          path: brief_archive
+          key: brief-archive-${{ github.run_id }}
+          restore-keys: brief-archive-
+      - name: Generate daily brief
+        run: python3 gen_daily_brief.py --force
+      - name: Build mobile panel
+        run: python3 gen_github_panel.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Publish to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Save brief archive
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: brief_archive
+          key: brief-archive-${{ github.run_id }}
