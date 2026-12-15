@@ -1,0 +1,2 @@
+# This project uses only the Python standard library.
+# Python 3.13 is configured in the GitHub Actions workflow.

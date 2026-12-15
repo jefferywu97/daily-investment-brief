@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""生成不含实盘持仓的 GitHub Pages 简报面板。"""
+import datetime
+import glob
+import html
+import json
+import os
+import re
+import shutil
+import sys
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+SITE = os.path.join(BASE, "site")
+REPORTS = os.path.join(SITE, "reports")
+ARCHIVE = os.path.join(BASE, "brief_archive")
+
+
+def esc(value):
+    return html.escape(str(value or ""))
+
+
+def main():
+    os.makedirs(REPORTS, exist_ok=True)
+    os.makedirs(ARCHIVE, exist_ok=True)
+    files = sorted(glob.glob(os.path.join(BASE, "daily_brief_*.html")), reverse=True)
+    for path in glob.glob(os.path.join(ARCHIVE, "daily_brief_*.html")):
+        shutil.copy2(path, os.path.join(REPORTS, os.path.basename(path)))
+    if not files:
+        print("未找到信息简报，无法生成面板", file=sys.stderr)
+        return 1
+    for path in files[:5]:
+        name = os.path.basename(path)
+        shutil.copy2(path, os.path.join(REPORTS, name))
+        shutil.copy2(path, os.path.join(ARCHIVE, name))
+        date = re.search(r"(\d{4}-\d{2}-\d{2})", name)
+        if date:
+            shutil.copy2(path.replace(".html", ".json"), os.path.join(ARCHIVE, name.replace(".html", ".json")))
+
+    latest = files[0]
+    latest_name = os.path.basename(latest)
+    date = re.search(r"(\d{4}-\d{2}-\d{2})", latest_name).group(1)
+    with open(latest.replace(".html", ".json"), encoding="utf-8") as handle:
+        brief = json.load(handle)
+    stocks = brief.get("stocks", [])
+    reports = sum(len(stock.get("reports", [])) for stock in stocks)
+    errors = list(brief.get("errors", []))
+    for stock in stocks:
+        errors.extend(stock.get("errors", []))
+    for commodity in brief.get("commodities", []):
+        if commodity.get("error"):
+            errors.append("%s: %s" % (commodity["name"], commodity["error"]))
+    archive = []
+    for name in sorted(os.listdir(REPORTS), reverse=True):
+        match = re.search(r"(\d{4}-\d{2}-\d{2})", name)
+        if match and name.endswith(".html"):
+            archive.append((match.group(1), name))
+
+    links = "\n".join(
+        '<a class="report" href="reports/%s"><span>每日投资信息简报%s</span><span>%s</span></a>'
+        % (esc(name), '<b>最新</b>' if name == latest_name else '', esc(day))
+        for day, name in archive
+    )
+    warning = ""
+    if errors:
+        warning = '<p class="warning">部分数据源异常：%s</p>' % esc("；".join(errors))
+    output = """<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>每日投资信息简报</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{background:#fff;color:#111;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}.wrap{max-width:760px;margin:auto;padding:24px 16px 56px}header{border-bottom:2px solid #111;padding-bottom:16px}.kicker{font-size:11px;letter-spacing:.16em;color:#888}h1{font-size:24px;margin:6px 0}.sub,.tip{color:#777;font-size:13px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}.card{background:#f6f6f6;border-radius:10px;padding:14px}.card span{display:block;color:#777;font-size:12px}.card b{font-size:24px}.entry{display:block;border:2px solid #111;border-radius:10px;padding:18px;color:#111;text-decoration:none;margin:18px 0}.entry b{display:block;font-size:17px}.entry span{color:#777;font-size:13px}h2{font-size:17px;margin-top:28px;padding-top:14px;border-top:1px solid #ddd}.report{display:flex;justify-content:space-between;gap:12px;padding:13px 14px;border:1px solid #ddd;border-radius:9px;margin-top:9px;color:#111;text-decoration:none}.report span{color:#888;font-size:12px}.warning{border:1px solid #999;padding:10px;margin-top:14px;color:#555;font-size:13px}footer{margin-top:32px;border-top:1px solid #ddd;padding-top:14px;color:#888;font-size:12px}@media(max-width:520px){h1{font-size:21px}.cards{gap:7px}.card{padding:10px}.card b{font-size:20px}}
+</style></head><body><main class="wrap">
+<header><div class="kicker">DAILY INVESTMENT BRIEF</div><h1>每日投资信息简报</h1><div class="sub">最新日期 %s · 覆盖 9 只跟踪标的 · GitHub 自动更新</div></header>
+<div class="cards"><div class="card"><span>公告</span><b>%d</b></div><div class="card"><span>机构研报</span><b>%d</b></div><div class="card"><span>相关要闻</span><b>%d</b></div></div>
+<a class="entry" href="reports/%s"><b>查看今日完整简报 →</b><span>公告 / 财报 · 机构评级 · 油金铜气 · 市场要闻</span></a>
+%s
+<h2>历史简报</h2><p class="tip">自动保留最近 5 份日报。</p>%s
+<footer>白底黑白灰 · 数据源：东方财富、Yahoo Finance<br>仅供研究参考，不构成投资建议。本页面不包含实盘持仓与交易信号。</footer>
+</main></body></html>""" % (
+        esc(date), sum(len(stock.get("ann", [])) for stock in stocks), reports,
+        len(brief.get("news", [])), esc(latest_name), warning, links)
+    with open(os.path.join(SITE, "index.html"), "w", encoding="utf-8") as handle:
+        handle.write(output)
+    shutil.copy2(latest.replace(".html", ".json"), os.path.join(SITE, "latest.json"))
+    print("GitHub 面板已生成：%s（日期 %s，归档 %d 份，警告 %d 条）" % (SITE, date, len(archive), len(errors)))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
