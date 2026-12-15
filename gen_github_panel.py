@@ -61,6 +61,14 @@ def main():
         % (esc(name), '<b>最新</b>' if name == latest_name else '', esc(day))
         for day, name in archive
     )
+    coal = brief.get("qinhuangdao_coal") or {}
+    coal_block = ""
+    if coal.get("price"):
+        coal_block = (
+            '<div class="coal"><div><span>秦皇岛Q5500动力煤</span><b>%s <small>元/吨</small></b></div>'
+            '<span>%s · <a href="%s" target="_blank">Mysteel</a></span></div>'
+            % (esc(("%.2f" % coal["price"]).rstrip("0").rstrip(".")), esc(coal.get("date")), esc(coal.get("url")))
+        )
     warning = ""
     if errors:
         warning = '<p class="warning">部分数据源异常：%s</p>' % esc("；".join(errors))
@@ -72,16 +80,17 @@ def main():
 <title>每日投资信息简报</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}body{background:#fff;color:#111;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}.wrap{max-width:760px;margin:auto;padding:24px 16px 56px}header{border-bottom:2px solid #111;padding-bottom:16px}.kicker{font-size:11px;letter-spacing:.16em;color:#888}h1{font-size:24px;margin:6px 0}.sub,.tip{color:#777;font-size:13px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}.card{background:#f6f6f6;border-radius:10px;padding:14px}.card span{display:block;color:#777;font-size:12px}.card b{font-size:24px}.entry{display:block;border:2px solid #111;border-radius:10px;padding:18px;color:#111;text-decoration:none;margin:18px 0}.entry b{display:block;font-size:17px}.entry span{color:#777;font-size:13px}h2{font-size:17px;margin-top:28px;padding-top:14px;border-top:1px solid #ddd}.report{display:flex;justify-content:space-between;gap:12px;padding:13px 14px;border:1px solid #ddd;border-radius:9px;margin-top:9px;color:#111;text-decoration:none}.report span{color:#888;font-size:12px}.warning{border:1px solid #999;padding:10px;margin-top:14px;color:#555;font-size:13px}footer{margin-top:32px;border-top:1px solid #ddd;padding-top:14px;color:#888;font-size:12px}@media(max-width:520px){h1{font-size:21px}.cards{gap:7px}.card{padding:10px}.card b{font-size:20px}}
+.coal{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid #ddd;border-radius:10px;padding:14px;margin-top:10px}.coal span{display:block;color:#777;font-size:12px}.coal b{display:block;font-size:22px;margin-top:3px}.coal small{font-size:12px;font-weight:400}.coal a{color:#111}
 </style></head><body><main class="wrap">
 <header><div class="kicker">DAILY INVESTMENT BRIEF</div><h1>每日投资信息简报</h1><div class="sub">最新日期 %s · 覆盖 9 只跟踪标的 · GitHub 自动更新</div></header>
 <div class="cards"><div class="card"><span>公告</span><b>%d</b></div><div class="card"><span>机构研报</span><b>%d</b></div><div class="card"><span>相关要闻</span><b>%d</b></div></div>
-<a class="entry" href="reports/%s"><b>查看今日完整简报 →</b><span>公告 / 财报 · 机构评级 · 油金铜气 · 市场要闻</span></a>
-%s
+<a class="entry" href="reports/%s"><b>查看今日完整简报 →</b><span>公告 / 财报 · 机构评级 · 油金铜气 · 煤炭指数与秦港煤价 · 市场要闻</span></a>
+%s%s
 <h2>历史简报</h2><p class="tip">自动保留最近 5 份日报。</p>%s
 <footer>白底黑白灰 · 数据源：东方财富、Yahoo Finance<br>仅供研究参考，不构成投资建议。本页面不包含实盘持仓与交易信号。</footer>
 </main></body></html>""" % (
         esc(date), sum(len(stock.get("ann", [])) for stock in stocks), reports,
-        len(brief.get("news", [])), esc(latest_name), warning, links)
+        len(brief.get("news", [])), esc(latest_name), coal_block, warning, links)
     with open(os.path.join(SITE, "index.html"), "w", encoding="utf-8") as handle:
         handle.write(output)
     shutil.copy2(latest.replace(".html", ".json"), os.path.join(SITE, "latest.json"))

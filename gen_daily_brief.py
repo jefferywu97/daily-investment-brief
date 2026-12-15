@@ -132,13 +132,77 @@ def fetch_reports(code, begin, end, limit=3):
     return out
 
 
-# ---------------- 大宗商品 ----------------
+# ---------------- 大宗商品与煤炭 ----------------
 COMMODITIES = [
     ('BZ=F', 'Brent原油', 'USD/桶', '600938'),
     ('GC=F', 'COMEX黄金', 'USD/盎司', '601899'),
     ('HG=F', 'COMEX铜', 'USD/磅', '601899'),
     ('NG=F', 'NYMEX天然气', 'USD/MMBtu', '600900'),
+    ('CSI-COAL', '中证煤炭指数', '点', '601088'),
 ]
+
+
+def fetch_coal_index(end):
+    """中证煤炭指数（399998），东方财富日线，收盘价计算日/周/月变动。"""
+    url = ('https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.399998'
+           '&klt=101&fqt=0&lmt=70&end=20500101&iscca=1'
+           '&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61')
+    # 新浪备用源：避免单一节点握手超时导致指数整项缺失
+    try:
+        sina_url = ('https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/'
+                    'CN_MarketData.getKLineData?symbol=sz399998&scale=240&ma=no&datalen=70')
+        headers = {'User-Agent': _HEADERS['User-Agent'], 'Referer': 'https://finance.sina.com.cn/'}
+        request = urllib.request.Request(sina_url, headers=headers)
+        with urllib.request.urlopen(request, timeout=20, context=_ctx) as response:
+            rows = json.loads(response.read().decode('utf-8', 'ignore'))
+        closes = [float(row['close']) for row in rows if float(row['close']) > 0]
+        if not closes:
+            raise ValueError('新浪未返回中证煤炭指数行情')
+        return {'price': round(closes[-1], 2), 'prev': round(closes[-2], 2),
+                'closes': closes, 'source': '新浪财经', 'data_date': rows[-1].get('day', '')}
+    except Exception:
+        pass
+    last_err = None
+    for attempt in range(4):
+        try:
+            request_url = url.replace('push2his.eastmoney.com', 'query2.eastmoney.com') if attempt % 2 else url
+            headers = {'User-Agent': _HEADERS['User-Agent'], 'Referer': 'https://quote.eastmoney.com/'}
+            request = urllib.request.Request(request_url, headers=headers)
+            with urllib.request.urlopen(request, timeout=20, context=_ctx) as response:
+                payload = json.loads(response.read().decode('utf-8', 'ignore'))
+            data = payload.get('data') or {}
+            rows = data.get('klines') or []
+            closes = [float(row.split(',')[2]) for row in rows if float(row.split(',')[2]) > 0]
+            if not closes:
+                raise ValueError('东方财富未返回中证煤炭指数行情')
+            return {'price': round(closes[-1], 2), 'prev': round(closes[-2], 2),
+                    'closes': closes, 'source': '东方财富'}
+        except Exception as e:
+            last_err = e
+            time.sleep(2 * (attempt + 1))
+    raise last_err
+
+
+def fetch_qinhuangdao_coal(end):
+    """秦皇岛Q5500公开快讯摘要；非实时行情，不计算3个月分位或MA20。"""
+    url = 'https://list1.mysteel.com/zhishi/dlmQ5500scj.html'
+    text = _get(url)
+    match = re.search(r'<meta name="ai-summary" content="([^"]+)"', text)
+    if not match:
+        raise ValueError('Mysteel未返回动力煤公开摘要')
+    summary = match.group(1).replace('&quot;', '"')
+    price = re.search(r'秦皇岛\s*Q5500[^，。；]{0,30}?(\d+(?:\.\d+)?)\s*元/吨', summary)
+    day = re.search(r'(\d{1,2})月(\d{1,2})日', summary)
+    if not price or not day:
+        raise ValueError('公开摘要中未找到秦皇岛Q5500价格')
+    month, date_num = map(int, day.groups())
+    report_date = datetime.strptime(end, '%Y-%m-%d')
+    quote_date = report_date.replace(month=month, day=date_num).date()
+    if quote_date > report_date.date():
+        quote_date = quote_date.replace(year=quote_date.year - 1)
+    return {'name': '秦皇岛Q5500动力煤', 'price': float(price.group(1)),
+            'unit': '元/吨', 'date': quote_date.isoformat(), 'summary': summary,
+            'source': 'Mysteel公开智能摘要', 'url': url}
 
 
 # 本地缓存文件映射（由 oil.py / metal.py 每日信号脚本更新，数据新鲜完整）
@@ -171,6 +235,8 @@ def _load_local_cache(sym, end):
 
 def fetch_commodity(sym, end):
     """返回近60日日线收盘序列 + prev。优先本地缓存，过期联网重试"""
+    if sym == 'CSI-COAL':
+        return fetch_coal_index(end)
     rows = _load_local_cache(sym, end)
     if rows:
         closes = [float(r[2]) for r in rows if float(r[2]) > 0]
@@ -233,7 +299,7 @@ def build_commodities(end):
             out.append({'sym': sym, 'name': name, 'unit': unit, 'rel': rel,
                         'price': cur, 'day': round(day, 2), 'week': round(week, 2),
                         'month': round(month, 2), 'rank': round(rank, 1), 'trend': trend,
-                        'source': d.get('source', '')})
+                        'source': d.get('source', ''), 'data_date': d.get('data_date', '')})
         except Exception as e:
             out.append({'sym': sym, 'name': name, 'unit': unit, 'rel': rel,
                         'price': 0, 'day': 0, 'week': 0, 'month': 0, 'rank': 0,
@@ -273,6 +339,11 @@ def build(end):
 
     commodities = build_commodities(end)
     brief['commodities'] = commodities
+    try:
+        brief['qinhuangdao_coal'] = fetch_qinhuangdao_coal(end)
+    except Exception as e:
+        brief['qinhuangdao_coal'] = {'error': str(e)}
+        brief['errors'].append('秦皇岛煤价: %s' % e)
 
     for s in STOCKS:
         item = {'code': s['code'], 'name': s['name'], 'ann': [], 'reports': [], 'errors': []}
@@ -315,6 +386,10 @@ h2 .n{font-size:12px;color:#a0a0a0;font-weight:400;margin-right:8px}
 .card{background:#f6f6f6;border-radius:10px;padding:13px 15px}
 .card .k{font-size:11.5px;color:#7a7a7a;margin-bottom:4px}
 .card .v{font-size:20px;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.coal-spot{border:1px solid #dcdcdc;border-radius:10px;padding:14px 15px;margin-top:12px;background:#fafafa}
+.coal-hd{display:flex;justify-content:space-between;gap:12px;align-items:baseline}.coal-hd span{font-size:11px;color:#888}
+.coal-price{font-size:26px;font-weight:600;margin:8px 0 4px;font-variant-numeric:tabular-nums}.coal-price small{font-size:12px;color:#777;font-weight:400}
+.coal-summary{font-size:12.5px;color:#555;margin:6px 0}.coal-spot a{color:#111}
 .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
 table{width:100%;border-collapse:collapse;font-size:13px;min-width:560px}
 th,td{text-align:right;padding:8px 7px;border-bottom:1px solid #ededed;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -386,7 +461,7 @@ def render(brief):
                 '<tr><td>%s <span style="color:#a0a0a0;font-size:11px">%s</span></td>'
                 '<td>%.3f</td><td class="%s">%s</td><td class="%s">%s</td>'
                 '<td class="%s">%s</td><td>%.0f%%</td><td>%s</td></tr>'
-                % (esc(c['name']), esc(c['sym']), c['price'],
+                % (esc(c['name']), esc(c['sym']) + (' · ' + esc(c['data_date']) if c.get('data_date') else ''), c['price'],
                    'up' if c['day'] > 0 else 'down', _num(c['day'], '%'),
                    'up' if c['week'] > 0 else 'down', _num(c['week'], '%'),
                    'up' if c['month'] > 0 else 'down', _num(c['month'], '%'),
@@ -394,6 +469,21 @@ def render(brief):
     ctable = ('<div class="tbl-wrap"><table><thead><tr><th>品种</th><th>现价</th><th>日涨跌</th>'
               '<th>周涨跌</th><th>月涨跌</th><th>3月分位</th><th>趋势</th></tr></thead><tbody>%s</tbody></table></div>'
               % '\n'.join(crows)) if crows else '<p class="empty">商品数据暂不可用</p>'
+
+    # 秦皇岛动力煤现货基准（公开摘要，不冒充实时或期货行情）
+    coal = brief.get('qinhuangdao_coal') or {}
+    if coal.get('price'):
+        coal_block = (
+            '<div class="coal-spot"><div class="coal-hd"><b>秦皇岛Q5500动力煤</b>'
+            '<span>%s · %s</span></div><div class="coal-price">%s <small>元/吨</small></div>'
+            '<p class="coal-summary">%s</p><p class="tip">现货报价非实时行情，不同机构口径可能略有差异；'
+            '此处不计算3月分位和MA20。<a href="%s" target="_blank">查看来源</a></p></div>'
+            % (esc(coal.get('date')), esc(coal.get('source')), ('%.2f' % coal['price']).rstrip('0').rstrip('.'),
+               esc(coal.get('summary')), esc(coal.get('url'))))
+    elif coal.get('error'):
+        coal_block = '<p class="empty">秦皇岛Q5500煤价暂不可用：%s</p>' % esc(coal['error'])
+    else:
+        coal_block = ''
 
     # 个股公告 + 研报
     stock_blocks = []
@@ -451,8 +541,9 @@ def render(brief):
 
 %s
 
-<h2><span class="n">01</span>大宗商品快照</h2>
-<p class="tip">涨跌用符号表示（▲涨 / ▼跌）。分位为近 3 个月价格分位，趋势基于 MA20。天然气为电力/能源价格参考。</p>
+<h2><span class="n">01</span>大宗商品与煤炭行情</h2>
+<p class="tip">涨跌用符号表示（▲涨 / ▼跌）。分位为近 3 个月价格分位，趋势基于 MA20。煤炭板块指数为股票指数，秦皇岛Q5500为现货煤价基准。</p>
+%s
 %s
 
 <h2><span class="n">02</span>个股公告与机构研报</h2>
@@ -465,11 +556,11 @@ def render(brief):
 %s
 
 <footer>
-白底黑白灰配色 · 公告/研报/快讯：东方财富 · 商品：Yahoo Finance<br>
+白底黑白灰配色 · 公告/研报/快讯：东方财富 · 商品：Yahoo Finance · 煤炭指数：东方财富 · 煤价：Mysteel<br>
 研报仅含公开摘要（标题/机构/评级/目标价/EPS），非完整正文；本简报仅供研究参考，不构成投资建议
 </footer>
 </div></body></html>''' % (esc(end), CSS, esc(end), esc(brief['generated']),
-                            cards, ctable, '\n'.join(stock_blocks),
+                            cards, ctable, coal_block, '\n'.join(stock_blocks),
                             brief.get('news_total', 0), news_block, err)
     return html
 
