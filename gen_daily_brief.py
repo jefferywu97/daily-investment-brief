@@ -159,9 +159,15 @@ def compact_summary(text, title='', max_chars=120):
         sentence = sentence.strip()
         if not (8 <= len(sentence) <= max_chars):
             continue
+        if not re.search(r'[。！？；]$', sentence):
+            continue
+        if sentence.count('（') != sentence.count('）') or sentence.count('(') != sentence.count(')'):
+            continue
+        if re.match(r'^[度年月日末项次第,\uff0c;；、]', sentence):
+            continue
         if re.search(r'证券代码|证券简称|公告编号|保证本公告|全体董事|真实性、准确性|完整性|免责声明|郑重声明|会计师事务所|Floor|Plaza|Beijing|地址|电话|传真', sentence):
             continue
-        candidates.append(sentence)
+        candidates.append(sentence[:-1] + '。' if sentence.endswith('；') else sentence)
     if not candidates:
         return ''
     title_words = set(re.findall(r'[\u4e00-\u9fff]{2,}', title or ''))
