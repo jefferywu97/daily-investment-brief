@@ -165,7 +165,7 @@ def compact_summary(text, title='', max_chars=120):
             continue
         if re.match(r'^[度年月日末项次第,\uff0c;；、]', sentence):
             continue
-        if re.search(r'证券代码|证券简称|公告编号|保证本公告|全体董事|真实性、准确性|完整性|免责声明|郑重声明|会计师事务所|Floor|Plaza|Beijing|地址|电话|传真', sentence):
+        if re.search(r'证券代码|证券简称|公告编号|保证本公告|全体董事|真实性、准确性|完整性|免责声明|郑重声明|会计师事务所|Floor|Plaza|Beijing|地址|电话|传真|出席会议|董事会秘书|公司律师|会议召开|召开方式', sentence):
             continue
         candidates.append(sentence[:-1] + '。' if sentence.endswith('；') else sentence)
     if not candidates:
