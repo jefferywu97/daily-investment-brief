@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16 08:21",
+  "generated": "2026-12-16 00:44",
   "stocks": [
     {
       "code": "600941",
@@ -3770,10 +3770,10 @@
       "name": "Brent原油",
       "unit": "USD/桶",
       "rel": "600938",
-      "price": 81.74,
-      "day": -3.59,
-      "week": -9.93,
-      "month": -14.71,
+      "price": 81.75,
+      "day": -3.57,
+      "week": -9.92,
+      "month": -14.7,
       "rank": 1.7,
       "trend": "下行",
       "source": "network",
@@ -3784,10 +3784,10 @@
       "name": "COMEX黄金",
       "unit": "USD/盎司",
       "rel": "601899",
-      "price": 3708.7,
-      "day": 0.52,
-      "week": -2.33,
-      "month": -4.57,
+      "price": 3719.6,
+      "day": 0.81,
+      "week": -2.04,
+      "month": -4.29,
       "rank": 18.3,
       "trend": "上行",
       "source": "network",
@@ -3798,11 +3798,11 @@
       "name": "COMEX铜",
       "unit": "USD/磅",
       "rel": "601899",
-      "price": 5.295,
-      "day": 1.15,
-      "week": -3.78,
-      "month": -12.91,
-      "rank": 3.3,
+      "price": 5.303,
+      "day": 1.3,
+      "week": -3.63,
+      "month": -12.78,
+      "rank": 1.7,
       "trend": "下行",
       "source": "network",
       "data_date": ""
@@ -3812,10 +3812,10 @@
       "name": "NYMEX天然气",
       "unit": "USD/MMBtu",
       "rel": "600900",
-      "price": 3.868,
-      "day": -1.8,
-      "week": 7.24,
-      "month": 19.75,
+      "price": 3.87,
+      "day": -1.75,
+      "week": 7.29,
+      "month": 19.81,
       "rank": 95.0,
       "trend": "上行",
       "source": "network",
@@ -3837,6 +3837,33 @@
     }
   ],
   "news": [
+    {
+      "time": "2026-12-16 08:34",
+      "title": "12月16日股市避雷针",
+      "summary": "【12月16日股市避雷针】昨日公告的A股拟减持的公司数量较之前有所增多，湖北广电股东国安股份拟出售不超3%公司股份。",
+      "matched": [
+        "A股"
+      ],
+      "url": "https://finance.eastmoney.com/a/202612163956421645.html"
+    },
+    {
+      "time": "2026-12-16 08:30",
+      "title": "日本12月制造业PMI初值 54.8，前值53.6",
+      "summary": "",
+      "matched": [
+        "PMI"
+      ],
+      "url": "https://finance.eastmoney.com/a/202612163956420856.html"
+    },
+    {
+      "time": "2026-12-16 08:19",
+      "title": "北京商报侃股：打板策略性价比会越来越低",
+      "summary": "【北京商报侃股：打板策略性价比会越来越低】在当下的A股市场，对普通投资者来说，打板策略的性价比已经越来越低。",
+      "matched": [
+        "A股"
+      ],
+      "url": "https://finance.eastmoney.com/a/202612153955930240.html"
+    },
     {
       "time": "2026-12-16 08:14",
       "title": "北京商报：央行持续购金 普通人别急着抄作业",
@@ -3874,51 +3901,6 @@
         "A股"
       ],
       "url": "https://finance.eastmoney.com/a/202612163956208684.html"
-    },
-    {
-      "time": "2026-12-16 07:40",
-      "title": "政策红利叠加订单落地 智算中心储能配套需求释放",
-      "summary": "",
-      "matched": [
-        "A股"
-      ],
-      "url": "https://finance.eastmoney.com/a/202612163956161292.html"
-    },
-    {
-      "time": "2026-12-16 07:33",
-      "title": "A股限售股解禁一览：74.02亿元市值限售股今日解禁",
-      "summary": "从解禁市值来看，昂瑞微-UW、恒勃股份、武汉蓝电解禁市值居前，解禁市值分别为34.94亿元、29.72亿元、3.64亿元。",
-      "matched": [
-        "A股"
-      ],
-      "url": "https://finance.eastmoney.com/a/202612163956228882.html"
-    },
-    {
-      "time": "2026-12-16 07:28",
-      "title": "A股稳市 稳的到底是啥？",
-      "summary": "【A股稳市 稳的到底是啥？",
-      "matched": [
-        "A股"
-      ],
-      "url": "https://finance.eastmoney.com/a/202612163956190933.html"
-    },
-    {
-      "time": "2026-12-16 07:26",
-      "title": "业绩高增、股价抗跌的40只个股看过来",
-      "summary": "数据宝统计，今年股价上涨，且2026年前三季度净利润同比增长20%以上（含扭亏为盈）的股票有40只。",
-      "matched": [
-        "A股"
-      ],
-      "url": "https://finance.eastmoney.com/a/202612163956193113.html"
-    },
-    {
-      "time": "2026-12-16 07:24",
-      "title": "寒潮提振取暖及发电用煤需求 12只煤炭概念股月内获得融资加仓",
-      "summary": "【寒潮提振取暖及发电用煤需求 12只煤炭概念股月内获得融资加仓】兴业证券称，低库存低供给高需求，反弹有望延续。",
-      "matched": [
-        "煤炭"
-      ],
-      "url": "https://finance.eastmoney.com/a/202612163956227467.html"
     }
   ],
   "errors": [],
