@@ -611,14 +611,35 @@ def select_company_items(brief, limit=5):
         elif reports:
             candidates.append(max(reports, key=lambda x: x[0]))
     candidates.sort(key=lambda x: (-x[0], x[1].get('date', '')))
-    selected = [item for _, item in candidates[:limit]]
-    # 简报必须保留至少一条机构研报，避免只剩公告。
-    if limit >= 2 and all_reports and not any(item.get('kind') == '研报' for item in selected):
-        chosen_stocks = {item.get('stock') for item in selected}
-        report_choice = max((pair for pair in all_reports if pair[1].get('stock') not in chosen_stocks),
-                            default=None, key=lambda x: x[0]) or max(all_reports, key=lambda x: x[0])
-        selected[-1] = report_choice[1]
-    return selected
+    # 公司重点优先展示公告；研报统一放在“个股研报速览”，避免重复占位。
+    return [item for _, item in candidates[:limit]]
+
+
+def select_reports(brief, limit=9):
+    """每只股票取最新一篇研报，形成一页式研报速览。"""
+    end = datetime.strptime(brief['date'], '%Y-%m-%d').date()
+    result = []
+    for stock in brief.get('stocks', []):
+        rows = []
+        for report in stock.get('reports', []):
+            try:
+                day = datetime.strptime(report.get('date', ''), '%Y-%m-%d').date()
+            except Exception:
+                continue
+            if day > end:
+                continue
+            meta = ' · '.join(x for x in (report.get('org', ''), report.get('rating', ''),
+                                           ('目标价 ' + str(report['aim'])) if report.get('aim') else '') if x)
+            rows.append({
+                'stock': stock.get('name', ''), 'date': report.get('date', ''),
+                'title': report.get('title', ''), 'summary': compact_summary(report.get('summary', ''), report.get('title', ''), 110),
+                'url': report.get('url', ''), 'meta': meta,
+            })
+        if rows:
+            result.append(max(rows, key=lambda item: item.get('date', '')))
+        if len(result) >= limit:
+            break
+    return result
 
 
 def select_news(brief, limit=4):
@@ -674,6 +695,10 @@ h2 .n{font-size:11px;color:#aaa;font-weight:400;margin-right:7px}
 .brief-item>a:hover{text-decoration:underline}
 .brief-item p{font-size:12.5px;color:#555;margin-top:4px}
 .news-title{font-size:13.5px;font-weight:600}.news-title a{color:#111;text-decoration:none}.news-title a:hover{text-decoration:underline}
+.reports{border:1px solid #ddd;border-radius:9px;padding:2px 13px}.report-row{padding:9px 0;border-bottom:1px solid #eee}.report-row:last-child{border-bottom:none}
+.report-top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.report-top b{font-size:13px}.report-top span{font-size:10.5px;color:#999}
+.report-row a{display:block;font-size:12.5px;color:#111;text-decoration:none;margin-top:2px}.report-row a:hover{text-decoration:underline}
+.report-row .meta{font-size:10.5px;color:#888;margin-top:2px}.report-row p{font-size:11.5px;color:#555;margin-top:3px}
 .note{margin-top:22px;padding:12px 13px;background:#f6f6f6;border-radius:8px;font-size:11.5px;color:#777}
 footer{margin-top:26px;padding-top:13px;border-top:1px solid #e5e5e5;font-size:10.5px;color:#999}
 @media(max-width:560px){.quotes{grid-template-columns:repeat(2,minmax(0,1fr))}.wrap{padding:16px 12px 40px}h1{font-size:20px}}
@@ -862,7 +887,7 @@ def render(brief):
     else:
         coal_block = ''
 
-    company_items = select_company_items(brief, 4)
+    company_items = select_company_items(brief, 6)
     company_html = []
     for item in company_items:
         title = esc(item.get('title', ''))
@@ -878,6 +903,21 @@ def render(brief):
         )
     if not company_html:
         company_html.append('<p class="tip">近 30 日暂无需要提示的重要公司事项。</p>')
+
+    report_items = select_reports(brief, 9)
+    report_html = []
+    for item in report_items:
+        title = esc(item.get('title', ''))
+        if item.get('url'):
+            title = '<a href="%s" target="_blank">%s</a>' % (esc(item['url']), title)
+        report_html.append(
+            '<div class="report-row"><div class="report-top"><b>%s</b><span>%s</span></div>%s'
+            '<div class="meta">%s</div>%s</div>'
+            % (esc(item.get('stock', '')), esc(item.get('date', '')), title,
+               esc(item.get('meta', '')),
+               ('<p>%s</p>' % esc(item['summary'])) if item.get('summary') else '')
+        )
+    report_block = ('<div class="reports">%s</div>' % ''.join(report_html)) if report_html else '<p class="tip">暂无机构研报。</p>'
 
     news_items = select_news(brief, 3)
     news_html = []
@@ -913,7 +953,10 @@ def render(brief):
 <h2><span class="n">01</span>公司重点</h2>
 <p class="tip">只保留重要事项；每只股票最多一条，点击标题看原文。</p>
 %s
-<h2><span class="n">02</span>市场要闻</h2>
+<h2><span class="n">02</span>个股研报速览</h2>
+<p class="tip">每只股票最新一篇公开研报，保留机构、评级、目标价与一句核心结论。</p>
+%s
+<h2><span class="n">03</span>市场要闻</h2>
 <p class="tip">仅保留与跟踪标的、商品或宏观最相关的快讯。</p>
 %s
 <div class="note">本期扫描公告 %d 条、机构研报 %d 篇、市场快讯 %d 条；上面为筛选后的简报。</div>
@@ -921,7 +964,8 @@ def render(brief):
 <footer>数据源：东方财富、Yahoo Finance、Mysteel。仅供研究参考，不构成投资建议；不含实盘持仓与交易信号。</footer>
 </main></body></html>''' % (
         esc(end), CSS, esc(end), esc(brief.get('generated', '')), quote_block, coal_block,
-        ''.join(company_html), ''.join(news_html), scanned, reports, brief.get('news_total', len(brief.get('news', []))), err)
+        ''.join(company_html), report_block, ''.join(news_html), scanned, reports,
+        brief.get('news_total', len(brief.get('news', []))), err)
 
 
 def main():

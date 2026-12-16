@@ -15,7 +15,7 @@ SITE = os.path.join(BASE, "site")
 REPORTS = os.path.join(SITE, "reports")
 ARCHIVE = os.path.join(BASE, "brief_archive")
 
-from gen_daily_brief import select_company_items, select_news, compact_summary
+from gen_daily_brief import select_company_items, select_news, select_reports, compact_summary
 
 
 def esc(value):
@@ -117,7 +117,7 @@ def main():
         warning = '<p class="warning">部分数据源异常：%s</p>' % esc("；".join(errors))
 
     highlight_items = []
-    for item in select_company_items(brief, 3):
+    for item in select_company_items(brief, 5):
         summary = item.get("summary", "")
         label = "%s · %s" % (item.get("stock", ""), item.get("kind", ""))
         title = esc(item.get("title", ""))
@@ -132,6 +132,15 @@ def main():
         summary = compact_summary(news.get("summary", ""), news.get("title", ""), 90)
         highlight_items.append('<div class="highlight"><span>市场要闻 · %s</span><b>%s</b>%s</div>'
                                % (esc(news.get("time", "")), title,
+                                  ('<p>%s</p>' % esc(summary)) if summary else ''))
+    for report in select_reports(brief, 2):
+        title = esc(report.get("title", ""))
+        if report.get("url"):
+            title = '<a href="%s" target="_blank">%s</a>' % (esc(report["url"]), title)
+        summary = report.get("summary", "")
+        meta = report.get("meta", "")
+        highlight_items.append('<div class="highlight"><span>研报 · %s · %s</span><b>%s</b>%s</div>'
+                               % (esc(report.get("stock", "")), esc(meta), title,
                                   ('<p>%s</p>' % esc(summary)) if summary else ''))
     today_block = ('<h2>今日要点</h2><div class="highlights">%s</div>' % "".join(highlight_items)
                    if highlight_items else "")
