@@ -690,6 +690,77 @@ def select_company_items(brief, limit=5):
     return [item for _, item in candidates[:limit]]
 
 
+def build_stock_cards(brief):
+    """为每只股票生成一张卡片：财务数据 + 最新重要公告 + 最新研报观点。"""
+    end = datetime.strptime(brief['date'], '%Y-%m-%d').date()
+    cutoff = end - timedelta(days=120)
+    cards = []
+    for stock in brief.get('stocks', []):
+        name = stock.get('name', '')
+        code = stock.get('code', '')
+        anns = sorted(stock.get('ann', []), key=lambda a: a.get('date', ''), reverse=True)
+        reports = sorted(stock.get('reports', []), key=lambda r: r.get('date', ''), reverse=True)
+
+        # 1) 财务数据句：优先财报公告摘要，抓不到则用研报财务句。
+        financial = ''
+        for ann in anns:
+            try:
+                day = datetime.strptime(ann.get('date', ''), '%Y-%m-%d').date()
+            except Exception:
+                continue
+            title = ann.get('title', '')
+            is_fin = ann.get('cat') == '财报' or bool(re.search(r'(季度|半年度|年度)报告|业绩(预告|快报)', title))
+            if not is_fin or day > end or day < cutoff or LOW_VALUE_TITLE_RE.search(title):
+                continue
+            financial = compact_summary(ann.get('summary', ''), title, 150)
+            if financial:
+                break
+        if not financial:
+            financial = _financial_snippet_from_reports(stock)
+
+        # 2) 最新重要公告（排除程序性/低价值），作为可点击标题。
+        ann_item = None
+        for ann in anns:
+            try:
+                day = datetime.strptime(ann.get('date', ''), '%Y-%m-%d').date()
+            except Exception:
+                continue
+            title = ann.get('title', '')
+            if day > end or day < cutoff or LOW_VALUE_TITLE_RE.search(title):
+                continue
+            if PROCEDURAL_RE.search(title):
+                continue
+            ann_item = {
+                'title': title, 'date': ann.get('date', ''), 'url': ann.get('url', ''),
+                'cat': ann.get('cat', ''), 'summary': compact_summary(ann.get('summary', ''), title, 110),
+            }
+            break
+
+        # 3) 最新研报观点：机构 · 评级 · 目标价 + 一句结论。
+        report_item = None
+        for report in reports:
+            try:
+                day = datetime.strptime(report.get('date', ''), '%Y-%m-%d').date()
+            except Exception:
+                continue
+            if day > end:
+                continue
+            meta = ' · '.join(x for x in (report.get('org', ''), report.get('rating', ''),
+                                          ('目标价 ' + str(report['aim'])) if report.get('aim') else '') if x)
+            report_item = {
+                'title': report.get('title', ''), 'date': report.get('date', ''),
+                'url': report.get('url', ''), 'meta': meta,
+                'summary': compact_summary(report.get('summary', ''), report.get('title', ''), 110),
+            }
+            break
+
+        cards.append({
+            'name': name, 'code': code, 'financial': financial,
+            'ann': ann_item, 'report': report_item,
+        })
+    return cards
+
+
 def select_reports(brief, limit=9):
     """每只股票取最新一篇研报，形成一页式研报速览。"""
     end = datetime.strptime(brief['date'], '%Y-%m-%d').date()
