@@ -118,29 +118,32 @@ def main():
         warning = '<p class="warning">部分数据源异常：%s</p>' % esc("；".join(errors))
 
     # 个股速览：每只标的一张卡片，含财务数据、最新公告、最新研报三部分。
-    def _line(label, text, url='', meta=''):
+    def _line(label, text, url='', meta='', point=''):
         if not text:
             return ''
         body = esc(text)
         if url:
             body = '<a href="%s" target="_blank">%s</a>' % (esc(url), body)
         extra = ('<span class="sc-meta">%s</span>' % esc(meta)) if meta else ''
-        return '<div class="sc-line"><span class="sc-label">%s</span><div class="sc-text">%s%s</div></div>' % (label, body, extra)
+        detail = ('<div class="sc-point">%s</div>' % esc(point)) if point else ''
+        return '<div class="sc-line"><span class="sc-label">%s</span><div class="sc-text">%s%s%s</div></div>' % (label, body, extra, detail)
 
     stock_cards = []
     for card in build_stock_cards(brief):
         rows = [_line('财务', card.get('financial', ''))]
         ann = card.get('ann') or {}
         rows.append(_line('公告', ann.get('title', ''), ann.get('url', ''),
-                          ('%s%s' % (ann.get('date', ''), ' · ' + ann['cat'] if ann.get('cat') else ''))))
+                          ('%s%s' % (ann.get('date', ''), ' · ' + ann['cat'] if ann.get('cat') else '')),
+                          ann.get('summary', '')))
         rep = card.get('report') or {}
         rows.append(_line('研报', rep.get('title', ''), rep.get('url', ''),
-                          ('%s%s' % (rep.get('meta', ''), ' · ' + rep['date'] if rep.get('date') else ''))))
+                          ('%s%s' % (rep.get('meta', ''), ' · ' + rep['date'] if rep.get('date') else '')),
+                          rep.get('summary', '')))
         stock_cards.append(
             '<div class="stock-card"><div class="sc-head"><b>%s</b><span>%s</span></div>%s</div>'
             % (esc(card.get('name', '')), esc(card.get('code', '')), ''.join(r for r in rows if r))
         )
-    today_block = ('<h2>个股速览</h2><p class="tip">每只标的一张卡片：财务数据、最新公告、机构研报。</p><div class="stock-grid">%s</div>'
+    today_block = ('<h2>个股速览</h2><p class="tip">每只标的一张卡片：财务数据、公告要点、研报要点。</p><div class="stock-grid">%s</div>'
                    % "".join(stock_cards) if stock_cards else "")
     output = """<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8">
@@ -154,7 +157,7 @@ def main():
 <style>
 *{box-sizing:border-box;margin:0;padding:0}body{background:#fff;color:#111;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}.wrap{max-width:760px;margin:auto;padding:24px 16px 56px}header{border-bottom:2px solid #111;padding-bottom:16px}.kicker{font-size:11px;letter-spacing:.16em;color:#888}h1{font-size:24px;margin:6px 0}.sub,.tip{color:#777;font-size:13px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}.card{background:#f6f6f6;border-radius:10px;padding:14px}.card span{display:block;color:#777;font-size:12px}.card b{font-size:24px}.entry{display:block;border:2px solid #111;border-radius:10px;padding:18px;color:#111;text-decoration:none;margin:18px 0}.entry b{display:block;font-size:17px}.entry span{color:#777;font-size:13px}h2{font-size:17px;margin-top:28px;padding-top:14px;border-top:1px solid #ddd}.report{display:flex;justify-content:space-between;gap:12px;padding:13px 14px;border:1px solid #ddd;border-radius:9px;margin-top:9px;color:#111;text-decoration:none}.report span{color:#888;font-size:12px}.warning{border:1px solid #999;padding:10px;margin-top:14px;color:#555;font-size:13px}footer{margin-top:32px;border-top:1px solid #ddd;padding-top:14px;color:#888;font-size:12px}@media(max-width:520px){h1{font-size:21px}.cards{gap:7px}.card{padding:10px}.card b{font-size:20px}}
 .quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}.quote{border:1px solid #ddd;border-radius:10px;padding:13px 14px;background:#fafafa}.quote span{display:block;color:#777;font-size:12px}.quote b{display:block;font-size:21px;margin:3px 0;font-variant-numeric:tabular-nums}.quote small{font-size:11px;font-weight:400;color:#888}.coal{border:1px solid #ddd;border-radius:10px;padding:14px;margin-top:10px}.coal-row{display:flex;justify-content:space-between;align-items:center;gap:12px}.coal span{display:block;color:#777;font-size:12px}.coal b{display:block;font-size:22px;margin-top:3px}.coal small{font-size:12px;font-weight:400}.coal a{color:#111}.coal-chart{display:block;width:100%%;height:82px;margin-top:8px}
-.stock-grid{display:grid;grid-template-columns:1fr;gap:10px}.stock-card{border:1px solid #ddd;border-radius:10px;padding:13px 14px;background:#fff}.sc-head{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:8px;margin-bottom:4px;border-bottom:1px solid #eee}.sc-head b{font-size:15px}.sc-head span{color:#999;font-size:12px;font-variant-numeric:tabular-nums}.sc-line{display:flex;gap:10px;padding:6px 0;border-bottom:1px dashed #f0f0f0}.sc-line:last-child{border-bottom:none}.sc-label{flex:0 0 30px;font-size:11px;color:#999;padding-top:2px}.sc-text{flex:1;font-size:13px;line-height:1.55;color:#222}.sc-text a{color:#111;text-decoration:none;border-bottom:1px dotted #bbb}.sc-text a:hover{border-bottom-style:solid}.sc-meta{display:block;font-size:11px;color:#999;margin-top:2px}
+.stock-grid{display:grid;grid-template-columns:1fr;gap:10px}.stock-card{border:1px solid #ddd;border-radius:10px;padding:13px 14px;background:#fff}.sc-head{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:8px;margin-bottom:4px;border-bottom:1px solid #eee}.sc-head b{font-size:15px}.sc-head span{color:#999;font-size:12px;font-variant-numeric:tabular-nums}.sc-line{display:flex;gap:10px;padding:6px 0;border-bottom:1px dashed #f0f0f0}.sc-line:last-child{border-bottom:none}.sc-label{flex:0 0 30px;font-size:11px;color:#999;padding-top:2px}.sc-text{flex:1;font-size:13px;line-height:1.55;color:#222}.sc-text a{color:#111;text-decoration:none;border-bottom:1px dotted #bbb}.sc-text a:hover{border-bottom-style:solid}.sc-meta{display:block;font-size:11px;color:#999;margin-top:2px}.sc-point{font-size:12px;color:#555;line-height:1.55;margin-top:4px;padding-left:8px;border-left:2px solid #e2e2e2}
 @media(min-width:560px){.stock-grid{grid-template-columns:1fr 1fr}}
 </style></head><body><main class="wrap">
 <header><div class="kicker">DAILY INVESTMENT BRIEF</div><h1>每日投资简报</h1><div class="sub">最新日期 %s · 覆盖 9 只跟踪标的 · GitHub 自动更新</div></header>

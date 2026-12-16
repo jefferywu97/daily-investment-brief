@@ -690,6 +690,71 @@ def select_company_items(brief, limit=5):
     return [item for _, item in candidates[:limit]]
 
 
+def key_point(text, max_chars=100):
+    """提炼一句简单而重要的要点：只保留完整、有实质信息的句子。
+
+    过滤掉从正文中间切断的残句（如“过计划募集资金金额的部分。”）、
+    纯标题复述（如“公司 2026 年第三季度报告。”）和各类套话，
+    并优先选择含财务数据、金额、比例或经营结论的句子。
+    """
+    junk_re = re.compile(
+        r'详见|登载|网站|www\.|http|sse\.com\.cn|用户应|独立判断|'
+        r'是否存在减持计划|减持计划：|具体内容|公告编号|证券代码|证券简称|'
+        r'保证本|全体董事|真实性、准确性|免责声明|郑重声明|会计师事务所|'
+        r'法律意见书|律师事务所|备查文件|召集|召开程序符合|募集说明书相关条款'
+    )
+    # 被从中间切断后常见的残句开头（保留“其中”这类正常句首）
+    frag_re = re.compile(r'^(过[计超]?划|品、|期权益|元/股|股，|者|并|但|而|则|又|更|最)')
+    best = None
+    for sentence in _split_sentences(text or ''):
+        s = sentence.strip()
+        if not (12 <= len(s) <= max_chars):
+            continue
+        if not re.search(r'[。！？]$', s):
+            continue
+        if s.count('（') != s.count('）') or s.count('(') != s.count(')'):
+            continue
+        if junk_re.search(s) or frag_re.match(s):
+            continue
+        # 纯标题复述：去掉公司名、年份、报告字样后，中文字符太少
+        core = re.sub(r'^[\u4e00-\u9fff]{2,10}?(集团)?(股份)?(有限)?公司', '', s)
+        core = re.sub(r'20\d{2}\s*年?', '', core)
+        core = re.sub(r'(第[一二三四]季度|年度|半年度|季度)?报告', '', core)
+        if len(re.findall(r'[\u4e00-\u9fff]', core)) < 8:
+            continue
+        score = 0
+        if re.search(r'\d', s):
+            score += 2
+        if FIN_DATA_RE.search(s):
+            score += 4
+        if re.search(r'增持|减持|回购|分红|派息|中标|合同|收购|重组|预计|'
+                     r'盈利预测|评级|目标价|毛利率|现金流|完成|实施', s):
+            score += 3
+        if score < 2:
+            continue
+        if best is None or score > best[0] or (score == best[0] and len(s) < len(best[1])):
+            best = (score, s)
+    if best:
+        return best[1]
+    # 补救：正文常被从中间截断（如“股，回购最低价格 22.58 元/股…”），
+    # 按逗号/分号切出含财务数据的完整片段，拼回句号。
+    for sentence in _split_sentences(text or ''):
+        for part in re.split(r'[，,；;]', sentence):
+            s = part.strip(' 　·-')
+            if not (12 <= len(s) <= max_chars):
+                continue
+            if s.count('（') != s.count('）') or s.count('(') != s.count(')'):
+                continue
+            if junk_re.search(s):
+                continue
+            if not re.search(r'\d', s) or not FIN_DATA_RE.search(s):
+                continue
+            if len(re.findall(r'[\u4e00-\u9fff]', s)) < 8:
+                continue
+            return s.rstrip('。，,；; ') + '。'
+    return ''
+
+
 def build_stock_cards(brief):
     """为每只股票生成一张卡片：财务数据 + 最新重要公告 + 最新研报观点。"""
     end = datetime.strptime(brief['date'], '%Y-%m-%d').date()
@@ -718,8 +783,9 @@ def build_stock_cards(brief):
         if not financial:
             financial = _financial_snippet_from_reports(stock)
 
-        # 2) 最新重要公告（排除程序性/低价值），作为可点击标题。
+        # 2) 重要公告：在多篇里挑“有重要内容要点”的一条，避免只给出程序性标题。
         ann_item = None
+        ann_fallback = None
         for ann in anns:
             try:
                 day = datetime.strptime(ann.get('date', ''), '%Y-%m-%d').date()
@@ -730,14 +796,24 @@ def build_stock_cards(brief):
                 continue
             if PROCEDURAL_RE.search(title):
                 continue
-            ann_item = {
+            point = key_point(ann.get('summary', ''))
+            item = {
                 'title': title, 'date': ann.get('date', ''), 'url': ann.get('url', ''),
-                'cat': ann.get('cat', ''), 'summary': compact_summary(ann.get('summary', ''), title, 110),
+                'cat': ann.get('cat', ''), 'summary': point,
             }
-            break
+            if ann_fallback is None:
+                ann_fallback = item
+            if point:
+                ann_item = item
+                break
+        if ann_item is None:
+            ann_item = ann_fallback
 
-        # 3) 最新研报观点：机构 · 评级 · 目标价 + 一句结论。
+        # 3) 最新研报观点：机构 · 评级 · 目标价 + 一句重要结论。
+        # 优先挑与“财务行”不同的句子，避免同一只卡片里两行重复。
         report_item = None
+        report_fallback = None
+        report_candidates = []
         for report in reports:
             try:
                 day = datetime.strptime(report.get('date', ''), '%Y-%m-%d').date()
@@ -747,12 +823,22 @@ def build_stock_cards(brief):
                 continue
             meta = ' · '.join(x for x in (report.get('org', ''), report.get('rating', ''),
                                           ('目标价 ' + str(report['aim'])) if report.get('aim') else '') if x)
-            report_item = {
+            item = {
                 'title': report.get('title', ''), 'date': report.get('date', ''),
                 'url': report.get('url', ''), 'meta': meta,
-                'summary': compact_summary(report.get('summary', ''), report.get('title', ''), 110),
+                'summary': key_point(report.get('summary', '')),
             }
-            break
+            if report_fallback is None:
+                report_fallback = item
+            if item['summary']:
+                report_candidates.append(item)
+        fin_text = (financial or '').strip()
+        for item in report_candidates:
+            if item['summary'].strip() != fin_text:
+                report_item = item
+                break
+        if report_item is None:
+            report_item = report_candidates[0] if report_candidates else report_fallback
 
         cards.append({
             'name': name, 'code': code, 'financial': financial,
