@@ -118,7 +118,9 @@ def main():
         warning = '<p class="warning">部分数据源异常：%s</p>' % esc("；".join(errors))
 
     highlight_items = []
-    for item in select_company_items(brief, 5):
+    # 首页要点覆盖全部跟踪标的：每只一条最新消息（重要公告优先，无则研报）。
+    # 不再放入泛宏观媒体要闻，避免“北京商报”这类无分析价值的快讯占位。
+    for item in select_company_items(brief, 9):
         summary = item.get("summary", "")
         label = "%s · %s" % (item.get("stock", ""), item.get("kind", ""))
         title = esc(item.get("title", ""))
@@ -126,24 +128,7 @@ def main():
             title = '<a href="%s" target="_blank">%s</a>' % (esc(item["url"]), title)
         highlight_items.append('<div class="highlight"><span>%s</span><b>%s</b>%s</div>'
                                % (esc(label), title, ('<p>%s</p>' % esc(summary)) if summary else ''))
-    for news in select_news(brief, 2):
-        title = esc(news.get("title", ""))
-        if news.get("url"):
-            title = '<a href="%s" target="_blank">%s</a>' % (esc(news["url"]), title)
-        summary = compact_summary(news.get("summary", ""), news.get("title", ""), 90)
-        highlight_items.append('<div class="highlight"><span>市场要闻 · %s</span><b>%s</b>%s</div>'
-                               % (esc(news.get("time", "")), title,
-                                  ('<p>%s</p>' % esc(summary)) if summary else ''))
-    for report in select_reports(brief, 2):
-        title = esc(report.get("title", ""))
-        if report.get("url"):
-            title = '<a href="%s" target="_blank">%s</a>' % (esc(report["url"]), title)
-        summary = report.get("summary", "")
-        meta = report.get("meta", "")
-        highlight_items.append('<div class="highlight"><span>研报 · %s · %s</span><b>%s</b>%s</div>'
-                               % (esc(report.get("stock", "")), esc(meta), title,
-                                  ('<p>%s</p>' % esc(summary)) if summary else ''))
-    today_block = ('<h2>今日要点</h2><div class="highlights">%s</div>' % "".join(highlight_items)
+    today_block = ('<h2>每只标的一条</h2><div class="highlights">%s</div>' % "".join(highlight_items)
                    if highlight_items else "")
     output = """<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8">
@@ -160,7 +145,7 @@ def main():
 .highlights{border:1px solid #ddd;border-radius:10px;padding:4px 14px}.highlight{padding:11px 0;border-bottom:1px solid #eee}.highlight:last-child{border-bottom:none}.highlight>span{display:block;color:#888;font-size:11px;margin-bottom:3px}.highlight>b{display:block;font-size:14px;line-height:1.5}.highlight a{color:#111;text-decoration:none}.highlight a:hover{text-decoration:underline}.highlight p{font-size:12.5px;color:#555;margin-top:4px}
 </style></head><body><main class="wrap">
 <header><div class="kicker">DAILY INVESTMENT BRIEF</div><h1>每日投资简报</h1><div class="sub">最新日期 %s · 覆盖 9 只跟踪标的 · GitHub 自动更新</div></header>
-<a class="entry" href="reports/%s?v=%s"><b>查看今日简报 →</b><span>一页看完：行情、公司重点、市场要闻</span></a>
+<a class="entry" href="reports/%s?v=%s"><b>查看今日简报 →</b><span>一页看完：行情、每只标的一条、个股研报</span></a>
 %s
 %s%s%s
 <h2>历史简报</h2><p class="tip">自动保留最近 5 份日报。</p>%s

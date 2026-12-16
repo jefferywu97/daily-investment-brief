@@ -68,6 +68,11 @@ MATERIAL_TITLE_RE = re.compile(
     r'收购|重组|资产注入|股权激励|定增|可转债|重大合同|中标|董事会决议|股东会决议|'
     r'关联交易|解禁|配售|新股|运营数据|套期保值'
 )
+# 媒体评论/科普软文类快讯：常被“黄金”“央行”等弱词误命中，但对持仓无直接信息价值。
+NOISE_NEWS_RE = re.compile(
+    r'北京商报|别急着|抄作业|看过来|到底是啥|稳的到底|普通人|该怎么看|如何看|'
+    r'年度展望|年度策略|十大预测|看这里|一文看懂|深度解读'
+)
 
 
 def _get(url, timeout=20):
@@ -674,6 +679,8 @@ def select_news(brief, limit=4):
     for news in brief.get('news', []):
         title = news.get('title', '')
         if not title or LOW_VALUE_TITLE_RE.search(title):
+            continue
+        if NOISE_NEWS_RE.search(title):
             continue
         items.append(news)
     items.sort(key=lambda n: n.get('time', ''), reverse=True)
