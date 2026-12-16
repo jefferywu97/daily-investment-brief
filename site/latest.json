@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16 00:49",
+  "generated": "2026-12-16 00:59",
   "stocks": [
     {
       "code": "600941",
@@ -1280,7 +1280,7 @@
           "code": "600900",
           "art_code": "AN202612091832527756",
           "url": "https://data.eastmoney.com/notices/detail/600900/AN202612091832527756.html",
-          "summary": ""
+          "summary": "用户应基于自己的独立判断，自行决定证券投资并承担相应风险。"
         },
         {
           "date": "2026-11-24",
@@ -3770,10 +3770,10 @@
       "name": "Brent原油",
       "unit": "USD/桶",
       "rel": "600938",
-      "price": 81.75,
-      "day": -3.57,
-      "week": -9.92,
-      "month": -14.7,
+      "price": 81.81,
+      "day": -3.5,
+      "week": -9.85,
+      "month": -14.64,
       "rank": 1.7,
       "trend": "下行",
       "source": "network",
@@ -3784,10 +3784,10 @@
       "name": "COMEX黄金",
       "unit": "USD/盎司",
       "rel": "601899",
-      "price": 3717.1,
-      "day": 0.75,
-      "week": -2.11,
-      "month": -4.35,
+      "price": 3715.4,
+      "day": 0.7,
+      "week": -2.15,
+      "month": -4.4,
       "rank": 18.3,
       "trend": "上行",
       "source": "network",
@@ -3798,11 +3798,11 @@
       "name": "COMEX铜",
       "unit": "USD/磅",
       "rel": "601899",
-      "price": 5.306,
-      "day": 1.36,
-      "week": -3.58,
-      "month": -12.73,
-      "rank": 3.3,
+      "price": 5.304,
+      "day": 1.32,
+      "week": -3.62,
+      "month": -12.76,
+      "rank": 1.7,
       "trend": "下行",
       "source": "network",
       "data_date": ""
@@ -3812,10 +3812,10 @@
       "name": "NYMEX天然气",
       "unit": "USD/MMBtu",
       "rel": "600900",
-      "price": 3.869,
-      "day": -1.78,
-      "week": 7.26,
-      "month": 19.78,
+      "price": 3.887,
+      "day": -1.32,
+      "week": 7.76,
+      "month": 20.34,
       "rank": 95.0,
       "trend": "上行",
       "source": "network",
@@ -3837,6 +3837,15 @@
     }
   ],
   "news": [
+    {
+      "time": "2026-12-16 08:49",
+      "title": "得克萨斯州数据中心建设前景存疑 曝约三分之二拟建项目尚无签约客户",
+      "summary": "规划用电容量中，仍有数千兆瓦缺乏明确的商业承诺支撑。",
+      "matched": [
+        "电力"
+      ],
+      "url": "https://stock.eastmoney.com/a/202612163956434991.html"
+    },
     {
       "time": "2026-12-16 08:43",
       "title": "深交所：推动上市公司规范治理，从严打击查处财务造假、内幕交易等违法违规行为",
@@ -3900,16 +3909,6 @@
         "央行"
       ],
       "url": "https://finance.eastmoney.com/a/202612163956371183.html"
-    },
-    {
-      "time": "2026-12-16 07:53",
-      "title": "煤炭板块“七连涨” 机构看好红利资产配置价值",
-      "summary": "数据显示，截至12月15日收盘，12月以来A股主要指数普遍下跌，而中证煤炭指数累计上涨4.61%，走势强于大盘，其间中证煤炭指数连续7个交易日上涨。",
-      "matched": [
-        "煤炭",
-        "A股"
-      ],
-      "url": "https://finance.eastmoney.com/a/202612163956208684.html"
     }
   ],
   "errors": [],
