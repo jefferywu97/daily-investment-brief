@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16 00:29",
+  "generated": "2026-12-16 08:21",
   "stocks": [
     {
       "code": "600941",
@@ -3770,10 +3770,10 @@
       "name": "Brent原油",
       "unit": "USD/桶",
       "rel": "600938",
-      "price": 81.68,
-      "day": -3.66,
-      "week": -9.99,
-      "month": -14.77,
+      "price": 81.74,
+      "day": -3.59,
+      "week": -9.93,
+      "month": -14.71,
       "rank": 1.7,
       "trend": "下行",
       "source": "network",
@@ -3784,10 +3784,10 @@
       "name": "COMEX黄金",
       "unit": "USD/盎司",
       "rel": "601899",
-      "price": 3707.6,
-      "day": 0.49,
-      "week": -2.36,
-      "month": -4.6,
+      "price": 3708.7,
+      "day": 0.52,
+      "week": -2.33,
+      "month": -4.57,
       "rank": 18.3,
       "trend": "上行",
       "source": "network",
@@ -3798,10 +3798,10 @@
       "name": "COMEX铜",
       "unit": "USD/磅",
       "rel": "601899",
-      "price": 5.293,
-      "day": 1.11,
-      "week": -3.82,
-      "month": -12.94,
+      "price": 5.295,
+      "day": 1.15,
+      "week": -3.78,
+      "month": -12.91,
       "rank": 3.3,
       "trend": "下行",
       "source": "network",
@@ -3812,10 +3812,10 @@
       "name": "NYMEX天然气",
       "unit": "USD/MMBtu",
       "rel": "600900",
-      "price": 3.871,
-      "day": -1.73,
-      "week": 7.32,
-      "month": 19.85,
+      "price": 3.868,
+      "day": -1.8,
+      "week": 7.24,
+      "month": 19.75,
       "rank": 95.0,
       "trend": "上行",
       "source": "network",
@@ -3837,15 +3837,6 @@
     }
   ],
   "news": [
-    {
-      "time": "2026-12-16 08:19",
-      "title": "北京商报侃股：打板策略性价比会越来越低",
-      "summary": "【北京商报侃股：打板策略性价比会越来越低】在当下的A股市场，对普通投资者来说，打板策略的性价比已经越来越低。",
-      "matched": [
-        "A股"
-      ],
-      "url": "https://finance.eastmoney.com/a/202612153955930240.html"
-    },
     {
       "time": "2026-12-16 08:14",
       "title": "北京商报：央行持续购金 普通人别急着抄作业",
@@ -3901,6 +3892,33 @@
         "A股"
       ],
       "url": "https://finance.eastmoney.com/a/202612163956228882.html"
+    },
+    {
+      "time": "2026-12-16 07:28",
+      "title": "A股稳市 稳的到底是啥？",
+      "summary": "【A股稳市 稳的到底是啥？",
+      "matched": [
+        "A股"
+      ],
+      "url": "https://finance.eastmoney.com/a/202612163956190933.html"
+    },
+    {
+      "time": "2026-12-16 07:26",
+      "title": "业绩高增、股价抗跌的40只个股看过来",
+      "summary": "数据宝统计，今年股价上涨，且2026年前三季度净利润同比增长20%以上（含扭亏为盈）的股票有40只。",
+      "matched": [
+        "A股"
+      ],
+      "url": "https://finance.eastmoney.com/a/202612163956193113.html"
+    },
+    {
+      "time": "2026-12-16 07:24",
+      "title": "寒潮提振取暖及发电用煤需求 12只煤炭概念股月内获得融资加仓",
+      "summary": "【寒潮提振取暖及发电用煤需求 12只煤炭概念股月内获得融资加仓】兴业证券称，低库存低供给高需求，反弹有望延续。",
+      "matched": [
+        "煤炭"
+      ],
+      "url": "https://finance.eastmoney.com/a/202612163956227467.html"
     }
   ],
   "errors": [],

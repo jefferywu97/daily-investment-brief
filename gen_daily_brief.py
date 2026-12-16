@@ -73,6 +73,17 @@ NOISE_NEWS_RE = re.compile(
     r'北京商报|别急着|抄作业|看过来|到底是啥|稳的到底|普通人|该怎么看|如何看|'
     r'年度展望|年度策略|十大预测|看这里|一文看懂|深度解读'
 )
+# 财务数据信号：营收、利润、同比等硬数据，用于优先选取有实质内容的条目。
+FIN_DATA_RE = re.compile(
+    r'营业收入|营收|净利润|归母净利润|利润总额|毛利率|每股收益|'
+    r'同比|环比|亿元|万元|元/股|PE|营收'
+)
+# 程序性/事务性公告：无经营数据，优先级最低。
+PROCEDURAL_RE = re.compile(
+    r'董事会决议|股东会决议|股东大会决议|监事会决议|召开.*通知|法律意见|'
+    r'独立意见|专项报告|风险持续评估|会计估计变更|董事名单|辞任|委任|聘任|'
+    r'人事|总法律顾问|管理制度|考核办法|募集资金'
+)
 
 
 def _get(url, timeout=20):
@@ -598,12 +609,33 @@ def build(end):
 
 
 # ---------------- 简报筛选 ----------------
+def _financial_snippet_from_reports(stock):
+    """财报公告正文抓不到时，从该股研报里取一句含财务数据的完整句补充。"""
+    for report in stock.get('reports', []):
+        for sentence in _split_sentences(report.get('summary', '')):
+            sentence = sentence.strip()
+            if not (10 <= len(sentence) <= 150):
+                continue
+            if not re.search(r'[。！？]$', sentence):
+                continue
+            if len(FIN_DATA_RE.findall(sentence)) >= 2:
+                return sentence
+    return ''
+
+
+def _value_score(summary, meta=''):
+    """摘要含财务数据越多分越高，作为选条的首要依据。"""
+    score = 2 * len(set(FIN_DATA_RE.findall(summary or '')))
+    if meta in ('财报', '重大事项'):
+        score += 2
+    return score
+
+
 def select_company_items(brief, limit=5):
-    """每只股票最多保留一条最重要信息，全局再取最重要的若干条。"""
+    """每只股票保留一条信息量最大的消息：财务数据优先，程序性公告降权。"""
     end = datetime.strptime(brief['date'], '%Y-%m-%d').date()
-    cutoff = end - timedelta(days=30)
+    cutoff_ann = end - timedelta(days=120)  # 财报按季发布，放宽时间窗
     candidates = []
-    all_reports = []
     for stock in brief.get('stocks', []):
         stock_candidates = []
         for ann in stock.get('ann', []):
@@ -612,38 +644,49 @@ def select_company_items(brief, limit=5):
             except Exception:
                 continue
             title = ann.get('title', '')
-            if day > end or day < cutoff or LOW_VALUE_TITLE_RE.search(title):
+            if day > end or day < cutoff_ann or LOW_VALUE_TITLE_RE.search(title):
                 continue
-            if ann.get('cat') not in ('财报', '重大事项') and not MATERIAL_TITLE_RE.search(title):
+            is_fin = ann.get('cat') == '财报' or bool(re.search(r'(季度|半年度|年度)报告|业绩(预告|快报)', title))
+            is_major = ann.get('cat') == '重大事项' or MATERIAL_TITLE_RE.search(title)
+            if not is_fin and not is_major:
                 continue
-            base = 100 if ann.get('cat') == '财报' else (90 if ann.get('cat') == '重大事项' else 75)
-            stock_candidates.append((base + max(0, 30 - (end - day).days), {
+            summary = compact_summary(ann.get('summary', ''), title, 140)
+            # 财报类若抓不到正文，用研报财务数据补齐，保证“出数据”。
+            if is_fin and not summary:
+                summary = _financial_snippet_from_reports(stock)
+            if not summary:
+                summary = compact_summary(ann.get('summary', ''), title, 200)
+            meta = ann.get('cat', '')
+            procedural = bool(PROCEDURAL_RE.search(title)) and not is_fin
+            fresh = max(0, 60 - (end - day).days)
+            # 数据价值为主，新鲜度为辅；程序性公告大幅降权。
+            score = _value_score(summary, meta) * 10 + fresh + (12 if is_fin else 0) - (40 if procedural else 0)
+            stock_candidates.append((score, {
                 'kind': '公告', 'stock': stock.get('name', ''), 'date': ann.get('date', ''),
-                'title': title, 'summary': compact_summary(ann.get('summary', ''), title, 120),
-                'url': ann.get('url', ''), 'meta': ann.get('cat', ''),
+                'title': title, 'summary': summary,
+                'url': ann.get('url', ''), 'meta': meta,
             }))
-        reports = []
+        # 研报也纳入候选，按财务数据打分；无公告或数据更丰富时可胜出。
         for report in stock.get('reports', []):
             try:
                 day = datetime.strptime(report.get('date', ''), '%Y-%m-%d').date()
             except Exception:
                 continue
-            if day > end:
+            if day > end or day < cutoff_ann:
                 continue
+            summary = compact_summary(report.get('summary', ''), report.get('title', ''), 140)
             meta = ' · '.join(x for x in (report.get('org', ''), report.get('rating', ''),
                                            ('目标价 ' + str(report['aim'])) if report.get('aim') else '') if x)
-            reports.append((65 + max(0, 30 - (end - day).days), {
+            fresh = max(0, 60 - (end - day).days)
+            score = _value_score(summary) * 10 + fresh
+            stock_candidates.append((score, {
                 'kind': '研报', 'stock': stock.get('name', ''), 'date': report.get('date', ''),
-                'title': report.get('title', ''), 'summary': compact_summary(report.get('summary', ''), report.get('title', ''), 140),
+                'title': report.get('title', ''), 'summary': summary,
                 'url': report.get('url', ''), 'meta': meta,
             }))
-        all_reports.extend(reports)
         if stock_candidates:
             candidates.append(max(stock_candidates, key=lambda x: x[0]))
-        elif reports:
-            candidates.append(max(reports, key=lambda x: x[0]))
     candidates.sort(key=lambda x: (-x[0], x[1].get('date', '')))
-    # 公司重点优先展示公告；研报统一放在“个股研报速览”，避免重复占位。
     return [item for _, item in candidates[:limit]]
 
 
