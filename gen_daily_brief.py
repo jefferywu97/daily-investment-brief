@@ -347,26 +347,53 @@ def fetch_coal_index(end):
     raise last_err
 
 
+COAL_SUMMARY_URLS = [
+    'https://list1.m.mysteel.com/zhishi/qhd5500dlmjgzxxqyd.html',
+    'https://list1.mysteel.com/zhishi/qhdgQ5500dlmjg.html',
+    'https://list1.mysteel.com/zhishi/dlmQ5500scj.html',
+]
+
+
+def _parse_coal_summary_points(summary, end):
+    """从 Mysteel 智能摘要抽取“日期-价格”点，用于简报内的轻量走势图。"""
+    report_date = datetime.strptime(end, '%Y-%m-%d').date()
+    points = {}
+    pattern = r'(\d{1,2})月(\d{1,2})日(?:至(\d{1,2})日)?[^。；]{0,40}?(\d{3,4}(?:\.\d+)?)\s*元/吨'
+    for match in re.finditer(pattern, summary):
+        month, start_day, end_day, price = match.groups()
+        try:
+            for day in range(int(start_day), int(end_day or start_day) + 1):
+                day_date = report_date.replace(month=int(month), day=day)
+                if day_date > report_date:
+                    day_date = day_date.replace(year=day_date.year - 1)
+                points[day_date.isoformat()] = float(price)
+        except ValueError:
+            continue
+    return points
+
+
 def fetch_qinhuangdao_coal(end):
-    """秦皇岛Q5500公开快讯摘要；非实时行情，不计算3个月分位或MA20。"""
-    url = 'https://list1.mysteel.com/zhishi/dlmQ5500scj.html'
-    text = _get(url)
-    match = re.search(r'<meta name="ai-summary" content="([^"]+)"', text)
-    if not match:
-        raise ValueError('Mysteel未返回动力煤公开摘要')
-    summary = match.group(1).replace('&quot;', '"')
-    price = re.search(r'秦皇岛\s*Q5500[^，。；]{0,30}?(\d+(?:\.\d+)?)\s*元/吨', summary)
-    day = re.search(r'(\d{1,2})月(\d{1,2})日', summary)
-    if not price or not day:
-        raise ValueError('公开摘要中未找到秦皇岛Q5500价格')
-    month, date_num = map(int, day.groups())
-    report_date = datetime.strptime(end, '%Y-%m-%d')
-    quote_date = report_date.replace(month=month, day=date_num).date()
-    if quote_date > report_date.date():
-        quote_date = quote_date.replace(year=quote_date.year - 1)
-    return {'name': '秦皇岛Q5500动力煤', 'price': float(price.group(1)),
-            'unit': '元/吨', 'date': quote_date.isoformat(), 'summary': summary,
-            'source': 'Mysteel公开智能摘要', 'url': url}
+    """秦皇岛Q5500公开摘要与日期价格点；非实时行情。"""
+    records = []
+    for url in COAL_SUMMARY_URLS:
+        try:
+            text = _get(url)
+            match = re.search(r'<meta name="ai-summary" content="([^"]+)"', text)
+            if not match:
+                continue
+            summary = html.unescape(match.group(1).replace('&quot;', '"'))
+            points = _parse_coal_summary_points(summary, end)
+            if points:
+                records.append((max(points), url, summary, points))
+        except Exception:
+            continue
+    if not records:
+        raise ValueError('Mysteel未返回秦皇岛Q5500价格摘要')
+    quote_date, url, summary, points = max(records, key=lambda item: (item[0], len(item[3])))
+    history = [{'date': day, 'price': price} for day, price in sorted(points.items())]
+    return {'name': '秦皇岛Q5500动力煤', 'price': points[quote_date],
+            'unit': '元/吨', 'date': quote_date, 'summary': summary,
+            'source': 'Mysteel公开智能摘要', 'url': url, 'history': history}
 
 
 # 本地缓存文件映射（由 oil.py / metal.py 每日信号脚本更新，数据新鲜完整）
@@ -685,7 +712,7 @@ h2 .n{font-size:11px;color:#aaa;font-weight:400;margin-right:7px}
 .coal-spot{border:1px solid #ddd;border-radius:9px;padding:12px 13px;margin-top:8px;background:#fafafa}
 .coal-hd{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.coal-hd span{font-size:10.5px;color:#888}
 .coal-price{font-size:22px;font-weight:600;margin:4px 0;font-variant-numeric:tabular-nums}.coal-price small{font-size:11px;color:#777;font-weight:400}
-.coal-summary{font-size:12px;color:#555;margin-top:4px}.coal-spot a{color:#111}
+.coal-summary{font-size:12px;color:#555;margin-top:4px}.coal-chart{display:block;width:100%;height:82px;margin-top:8px}.coal-spot a{color:#111}
 .brief-item{padding:11px 0;border-bottom:1px solid #eee}
 .brief-item:last-child{border-bottom:none}
 .item-top{display:flex;align-items:center;gap:7px;font-size:11px;color:#888;margin-bottom:4px}
@@ -714,6 +741,43 @@ def _num(v, suffix=''):
         return '—'
     a = '▲' if v > 0 else ('▼' if v < 0 else '—')
     return '%s %.2f%s%s' % (a, abs(v), suffix, '')
+
+
+def render_coal_chart(history):
+    """用公开摘要中的日期价格点生成无依赖的黑白 SVG 走势图。"""
+    rows = []
+    for item in history or []:
+        try:
+            rows.append((str(item.get('date', '')), float(item['price'])))
+        except Exception:
+            continue
+    if len(rows) < 2:
+        return ''
+    rows.sort(key=lambda item: item[0])
+    values = [item[1] for item in rows]
+    low, high = min(values), max(values)
+    span = high - low or 1
+    coords = []
+    for index, (_, value) in enumerate(rows):
+        x = 18 + index * 284 / (len(rows) - 1)
+        y = 62 - (value - low) / span * 44
+        coords.append((x, y))
+    line = ' '.join('%.1f,%.1f' % point for point in coords)
+    first, last = rows[0], rows[-1]
+    dots = ''.join('<circle cx="%.1f" cy="%.1f" r="2.5" fill="#fff" stroke="#111" stroke-width="1.6"/>'
+                   % coords[index] for index in (0, -1))
+    return (
+        '<svg class="coal-chart" viewBox="0 0 320 82" preserveAspectRatio="none" role="img" '
+        'aria-label="秦皇岛Q5500动力煤近期走势"><title>秦皇岛Q5500动力煤近期走势</title>'
+        '<line x1="18" y1="18" x2="302" y2="18" stroke="#eee"/>'
+        '<line x1="18" y1="40" x2="302" y2="40" stroke="#eee"/>'
+        '<line x1="18" y1="62" x2="302" y2="62" stroke="#eee"/>'
+        '<polyline points="%s" fill="none" stroke="#111" stroke-width="2" stroke-linejoin="round"/>%s'
+        '<text x="18" y="78" font-size="9" fill="#888">%s</text>'
+        '<text x="302" y="78" font-size="9" fill="#888" text-anchor="end">%s</text>'
+        '<text x="302" y="15" font-size="9" fill="#888" text-anchor="end">%.0f / %.0f 元/吨</text></svg>'
+        % (line, dots, esc(first[0][5:]), esc(last[0][5:]), low, high)
+    )
 
 
 def _render_archive_verbose(brief):
@@ -879,10 +943,10 @@ def render(brief):
         coal_block = (
             '<div class="coal-spot"><div class="coal-hd"><b>秦皇岛Q5500动力煤</b>'
             '<span>%s · 现货报价</span></div><div class="coal-price">%s <small>元/吨</small></div>'
-            '%s<a href="%s" target="_blank">来源</a></div>'
+            '%s%s<a href="%s" target="_blank">来源</a></div>'
             % (esc(coal.get('date')), ('%.2f' % coal['price']).rstrip('0').rstrip('.'),
                ('<div class="coal-summary">%s</div>' % esc(coal_summary)) if coal_summary else '',
-               esc(coal.get('url')))
+               render_coal_chart(coal.get('history')), esc(coal.get('url')))
         )
     else:
         coal_block = ''

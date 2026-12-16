@@ -15,7 +15,7 @@ SITE = os.path.join(BASE, "site")
 REPORTS = os.path.join(SITE, "reports")
 ARCHIVE = os.path.join(BASE, "brief_archive")
 
-from gen_daily_brief import select_company_items, select_news, select_reports, compact_summary
+from gen_daily_brief import select_company_items, select_news, select_reports, compact_summary, render_coal_chart
 
 
 def esc(value):
@@ -108,9 +108,10 @@ def main():
     coal_block = ""
     if coal.get("price"):
         coal_block = (
-            '<div class="coal"><div><span>秦皇岛Q5500动力煤</span><b>%s <small>元/吨</small></b></div>'
-            '<span>%s · <a href="%s" target="_blank">Mysteel</a></span></div>'
-            % (esc(("%.2f" % coal["price"]).rstrip("0").rstrip(".")), esc(coal.get("date")), esc(coal.get("url")))
+            '<div class="coal"><div class="coal-row"><div><span>秦皇岛Q5500动力煤</span><b>%s <small>元/吨</small></b></div>'
+            '<span>%s · <a href="%s" target="_blank">Mysteel</a></span></div>%s</div>'
+            % (esc(("%.2f" % coal["price"]).rstrip("0").rstrip(".")), esc(coal.get("date")), esc(coal.get("url")),
+               render_coal_chart(coal.get("history")))
         )
     warning = ""
     if errors:
@@ -155,7 +156,7 @@ def main():
 <title>每日投资信息简报</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}body{background:#fff;color:#111;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}.wrap{max-width:760px;margin:auto;padding:24px 16px 56px}header{border-bottom:2px solid #111;padding-bottom:16px}.kicker{font-size:11px;letter-spacing:.16em;color:#888}h1{font-size:24px;margin:6px 0}.sub,.tip{color:#777;font-size:13px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}.card{background:#f6f6f6;border-radius:10px;padding:14px}.card span{display:block;color:#777;font-size:12px}.card b{font-size:24px}.entry{display:block;border:2px solid #111;border-radius:10px;padding:18px;color:#111;text-decoration:none;margin:18px 0}.entry b{display:block;font-size:17px}.entry span{color:#777;font-size:13px}h2{font-size:17px;margin-top:28px;padding-top:14px;border-top:1px solid #ddd}.report{display:flex;justify-content:space-between;gap:12px;padding:13px 14px;border:1px solid #ddd;border-radius:9px;margin-top:9px;color:#111;text-decoration:none}.report span{color:#888;font-size:12px}.warning{border:1px solid #999;padding:10px;margin-top:14px;color:#555;font-size:13px}footer{margin-top:32px;border-top:1px solid #ddd;padding-top:14px;color:#888;font-size:12px}@media(max-width:520px){h1{font-size:21px}.cards{gap:7px}.card{padding:10px}.card b{font-size:20px}}
-.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}.quote{border:1px solid #ddd;border-radius:10px;padding:13px 14px;background:#fafafa}.quote span{display:block;color:#777;font-size:12px}.quote b{display:block;font-size:21px;margin:3px 0;font-variant-numeric:tabular-nums}.quote small{font-size:11px;font-weight:400;color:#888}.coal{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid #ddd;border-radius:10px;padding:14px;margin-top:10px}.coal span{display:block;color:#777;font-size:12px}.coal b{display:block;font-size:22px;margin-top:3px}.coal small{font-size:12px;font-weight:400}.coal a{color:#111}
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}.quote{border:1px solid #ddd;border-radius:10px;padding:13px 14px;background:#fafafa}.quote span{display:block;color:#777;font-size:12px}.quote b{display:block;font-size:21px;margin:3px 0;font-variant-numeric:tabular-nums}.quote small{font-size:11px;font-weight:400;color:#888}.coal{border:1px solid #ddd;border-radius:10px;padding:14px;margin-top:10px}.coal-row{display:flex;justify-content:space-between;align-items:center;gap:12px}.coal span{display:block;color:#777;font-size:12px}.coal b{display:block;font-size:22px;margin-top:3px}.coal small{font-size:12px;font-weight:400}.coal a{color:#111}.coal-chart{display:block;width:100%%;height:82px;margin-top:8px}
 .highlights{border:1px solid #ddd;border-radius:10px;padding:4px 14px}.highlight{padding:11px 0;border-bottom:1px solid #eee}.highlight:last-child{border-bottom:none}.highlight>span{display:block;color:#888;font-size:11px;margin-bottom:3px}.highlight>b{display:block;font-size:14px;line-height:1.5}.highlight a{color:#111;text-decoration:none}.highlight a:hover{text-decoration:underline}.highlight p{font-size:12.5px;color:#555;margin-top:4px}
 </style></head><body><main class="wrap">
 <header><div class="kicker">DAILY INVESTMENT BRIEF</div><h1>每日投资简报</h1><div class="sub">最新日期 %s · 覆盖 9 只跟踪标的 · GitHub 自动更新</div></header>
