@@ -1,0 +1,3977 @@
+{
+  "date": "2026-12-18",
+  "generated": "2026-12-18 06:00",
+  "stocks": [
+    {
+      "code": "600941",
+      "name": "中国移动",
+      "ann": [
+        {
+          "date": "2026-12-05",
+          "title": "中国移动:翌日披露报表",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600941",
+          "art_code": "AN202612041832386498",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202612041832386498.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-12-05",
+          "title": "中国移动:月报表",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600941",
+          "art_code": "AN202612041832386499",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202612041832386499.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-12-05",
+          "title": "中国移动:关于召开2026年第三季度业绩说明会的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600941",
+          "art_code": "AN202612041832386492",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202612041832386492.html",
+          "summary": "公司 2026 年第三季度报告。"
+        },
+        {
+          "date": "2026-11-21",
+          "title": "中国移动:关于中国移动有限公司会计估计变更事项的专项报告",
+          "cat": "其他",
+          "cols": [
+            "专项说明/独立意见"
+          ],
+          "code": "600941",
+          "art_code": "AN202611201831902679",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902679.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-21",
+          "title": "中国移动:2026年第七次董事会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "董事会决议公告"
+          ],
+          "code": "600941",
+          "art_code": "AN202611201831902677",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902677.html",
+          "summary": "具体内容详见公司同日于上海证券交易所网站（www.sse.com.cn）披露的《中国移动有限公司关于调整日常关联交易预计金额上限并预计 2027 年度日常关联交易上限的公告》。"
+        },
+        {
+          "date": "2026-11-21",
+          "title": "中国移动:关于调整日常关联交易预计金额上限并预计2027年度日常关联交易上限的公告",
+          "cat": "重大事项",
+          "cols": [
+            "关联交易"
+          ],
+          "code": "600941",
+          "art_code": "AN202611201831902680",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902680.html",
+          "summary": "租赁的日常关联交易预计金额上限占公司最近一期经审计总资产的 0.1%以上，占公司最近一期经审计净资产绝对值 5%以下，需经公司董事会审议，无需提交公司股东大会审议。"
+        },
+        {
+          "date": "2026-11-21",
+          "title": "中国移动:独立非执行董事的独立意见",
+          "cat": "其他",
+          "cols": [
+            "专项说明/独立意见"
+          ],
+          "code": "600941",
+          "art_code": "AN202611201831902678",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902678.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-21",
+          "title": "中国移动:关于会计估计变更的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600941",
+          "art_code": "AN202611201831902676",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902676.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-06",
+          "title": "中国移动:月报表",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600941",
+          "art_code": "AN202611051831454359",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202611051831454359.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-21",
+          "title": "中国移动:2026年第三季度报告",
+          "cat": "财报",
+          "cols": [
+            "三季度报告全文"
+          ],
+          "code": "600941",
+          "art_code": "AN202610201830723567",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202610201830723567.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-21",
+          "title": "中国移动:2026年第三季度客户数据公告",
+          "cat": "其他",
+          "cols": [
+            "月度经营情况"
+          ],
+          "code": "600941",
+          "art_code": "AN202610201830723568",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202610201830723568.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-08",
+          "title": "中国移动:月报表",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600941",
+          "art_code": "AN202610071830186438",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202610071830186438.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-21",
+          "title": "中国移动:2026年中期利润分派A股实施公告",
+          "cat": "其他",
+          "cols": [
+            "分配方案实施"
+          ],
+          "code": "600941",
+          "art_code": "AN202609201829667502",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202609201829667502.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-03",
+          "title": "中国移动:月报表",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600941",
+          "art_code": "AN202609021828927611",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202609021828927611.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-14",
+          "title": "中国移动:2026年中期利润分配方案的公告",
+          "cat": "财报",
+          "cols": [
+            "分配预案"
+          ],
+          "code": "600941",
+          "art_code": "AN202608131827943228",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608131827943228.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-14",
+          "title": "中国移动:2026年半年度报告",
+          "cat": "财报",
+          "cols": [
+            "半年度报告全文"
+          ],
+          "code": "600941",
+          "art_code": "AN202608131827943229",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608131827943229.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-14",
+          "title": "中国移动:关于中国移动通信集团财务有限公司的风险持续评估报告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600941",
+          "art_code": "AN202608131827943227",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608131827943227.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-14",
+          "title": "中国移动:2026年半年度报告摘要",
+          "cat": "财报",
+          "cols": [
+            "半年度报告摘要"
+          ],
+          "code": "600941",
+          "art_code": "AN202608131827943232",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608131827943232.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-14",
+          "title": "中国移动:2026年第五次董事会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "分配预案",
+            "董事会决议公告"
+          ],
+          "code": "600941",
+          "art_code": "AN202608131827943231",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608131827943231.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-14",
+          "title": "中国移动:2026年第二季度客户数据公告",
+          "cat": "其他",
+          "cols": [
+            "月度经营情况"
+          ],
+          "code": "600941",
+          "art_code": "AN202608131827943230",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608131827943230.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-05",
+          "title": "中国移动:月报表",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600941",
+          "art_code": "AN202608041827623034",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608041827623034.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-04",
+          "title": "中国移动:港股公告:董事会会议召开日期",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600941",
+          "art_code": "AN202608031827586188",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608031827586188.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-04",
+          "title": "中国移动:关于召开2026年半年度业绩说明会的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600941",
+          "art_code": "AN202608031827585715",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608031827585715.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-04",
+          "title": "中国移动:月报表",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600941",
+          "art_code": "AN202607031826699552",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202607031826699552.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-06-25",
+          "title": "中国移动:港股公告:董事名单与其角色和职能",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600941",
+          "art_code": "AN202606241823813986",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202606241823813986.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-06-25",
+          "title": "中国移动:关于执行董事辞任的公告",
+          "cat": "其他",
+          "cols": [
+            "高管人员任职变动"
+          ],
+          "code": "600941",
+          "art_code": "AN202606241823810696",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202606241823810696.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-06-17",
+          "title": "中国移动:关于委任执行董事兼首席执行官的公告",
+          "cat": "其他",
+          "cols": [
+            "高管人员任职变动"
+          ],
+          "code": "600941",
+          "art_code": "AN202606161823604643",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202606161823604643.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-06-17",
+          "title": "中国移动:港股公告:董事名单与其角色和职能",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600941",
+          "art_code": "AN202606161823604640",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202606161823604640.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-06-05",
+          "title": "中国移动:月报表",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600941",
+          "art_code": "AN202606041823248741",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202606041823248741.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-05-29",
+          "title": "中国移动:2025年末期利润分派A股实施公告",
+          "cat": "其他",
+          "cols": [
+            "分配方案实施"
+          ],
+          "code": "600941",
+          "art_code": "AN202605281822951440",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202605281822951440.html",
+          "summary": ""
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-10-22",
+          "title": "算力服务增势强劲，红利价值凸显",
+          "org": "太平洋",
+          "rating": "买入",
+          "rating_change": 3,
+          "researcher": "宋辰超,崔家旭",
+          "eps": "6.06",
+          "pe": "15.9",
+          "aim": "",
+          "industry": "通信服务",
+          "info_code": "AP202610221830805558",
+          "url": "https://data.eastmoney.com/report/info/AP202610221830805558.html",
+          "summary": "2026年前三季度，营收7802.95亿元（-1.81%），归母净利润1061.98亿元（-7.94%），销售毛利率29.10%，同比下降1.99个百分点。"
+        },
+        {
+          "date": "2026-10-21",
+          "title": "经营业绩韧性强，加速科技转型",
+          "org": "国金证券",
+          "rating": "买入",
+          "rating_change": 3,
+          "researcher": "张真桢",
+          "eps": "6.06",
+          "pe": "16.8",
+          "aim": "",
+          "industry": "通信服务",
+          "info_code": "AP202610211830761662",
+          "url": "https://data.eastmoney.com/report/info/AP202610211830761662.html",
+          "summary": "我们预计2026/2027/2028年公司营业收入分别为10399.18/10759.68/11142.82亿元，归母净利润为1314.01/1345.52/1415.39亿元，公司股票现价对应PE估值为16.80/16.41/15.60倍，维持“买入”评级。"
+        },
+        {
+          "date": "2026-08-15",
+          "title": "收入利润正增长，算力服务全面加速",
+          "org": "国金证券",
+          "rating": "买入",
+          "rating_change": 3,
+          "researcher": "张真桢",
+          "eps": "6.22",
+          "pe": "15.4",
+          "aim": "",
+          "industry": "通信服务",
+          "info_code": "AP202608151828019024",
+          "url": "https://data.eastmoney.com/report/info/AP202608151828019024.html",
+          "summary": "我们预计2026/2027/2028年公司营业收入分别为10,422.15/10,782.89/11,166.26亿元，归母净利润为1,349.39/1,363.57/1,434.68亿元，公司股票现价对应PE估值为PE为15.45/15.29/14.53倍，维持“买入”评级。"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "code": "600938",
+      "name": "中国海油",
+      "ann": [
+        {
+          "date": "2026-12-12",
+          "title": "中国海油:北京市金杜律师事务所关于中国海洋石油有限公司实际控制人增持公司股份之法律意见书",
+          "cat": "重大事项",
+          "cols": [
+            "法律意见书"
+          ],
+          "code": "600938",
+          "art_code": "AN202612111832631825",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202612111832631825.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-12-12",
+          "title": "中国海油:中国海洋石油有限公司关于实际控制人增持公司股份计划实施完毕暨增持结果的公告",
+          "cat": "重大事项",
+          "cols": [
+            "股东/实际控制人股份增持"
+          ],
+          "code": "600938",
+          "art_code": "AN202612111832631824",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202612111832631824.html",
+          "summary": "中国海油集团合计增持金额人民币 2,010,359,210.11 元（不含税费），已超过本次增持计划的金额下限，本次增持计划实施完毕。"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "中国海油:中国海洋石油有限公司2026年第八次董事会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "高管人员任职变动",
+            "董事会决议公告"
+          ],
+          "code": "600938",
+          "art_code": "AN202612021832302602",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202612021832302602.html",
+          "summary": "议方式召开 2026 年第八次董事会。"
+        },
+        {
+          "date": "2026-10-31",
+          "title": "中国海油:中国海洋石油有限公司2026年第七次董事会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "董事会决议公告"
+          ],
+          "code": "600938",
+          "art_code": "AN202610301831241525",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610301831241525.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "中国海油:中国海洋石油有限公司关于开展套期保值业务的可行性分析报告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600938",
+          "art_code": "AN202610301831241537",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610301831241537.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "中国海油:中国海洋石油有限公司关于开展套期保值业务的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600938",
+          "art_code": "AN202610301831241530",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610301831241530.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "中国海油:中国海洋石油有限公司关于2026年度“提质增效重回报”2.0行动方案的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600938",
+          "art_code": "AN202610301831241532",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610301831241532.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "中国海油:中国海洋石油有限公司2026年第三季度报告",
+          "cat": "财报",
+          "cols": [
+            "三季度报告全文"
+          ],
+          "code": "600938",
+          "art_code": "AN202610301831241524",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610301831241524.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-24",
+          "title": "中国海油:中国海洋石油有限公司关于召开2026年第三季度业绩说明会的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600938",
+          "art_code": "AN202610231830842957",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610231830842957.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-23",
+          "title": "中国海油:中国海洋石油有限公司2026年第六次董事会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "高管人员任职变动",
+            "董事会决议公告"
+          ],
+          "code": "600938",
+          "art_code": "AN202610221830800263",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610221830800263.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-09",
+          "title": "中国海油:中国海洋石油有限公司关于实际控制人增持公司股份进展的公告",
+          "cat": "重大事项",
+          "cols": [
+            "股东/实际控制人股份增持"
+          ],
+          "code": "600938",
+          "art_code": "AN202610081830210633",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610081830210633.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-09",
+          "title": "中国海油:中国海洋石油有限公司2026年A股中期股息分派实施公告",
+          "cat": "其他",
+          "cols": [
+            "分配方案实施"
+          ],
+          "code": "600938",
+          "art_code": "AN202610081830210632",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610081830210632.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-12",
+          "title": "中国海油:中国海洋石油有限公司关于非执行董事和高级管理人员变更及调整董事会下属委员会组成的公告",
+          "cat": "其他",
+          "cols": [
+            "高管人员任职变动"
+          ],
+          "code": "600938",
+          "art_code": "AN202609111829273103",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202609111829273103.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-12",
+          "title": "中国海油:港股公告:董事名单与其角色和职能",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600938",
+          "art_code": "AN202609111829273099",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202609111829273099.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-27",
+          "title": "中国海油:中国海洋石油有限公司2026年第四次董事会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "分配预案",
+            "董事会决议公告"
+          ],
+          "code": "600938",
+          "art_code": "AN202608261828491091",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608261828491091.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-27",
+          "title": "中国海油:中国海洋石油有限公司2026年中期股息分配方案的公告",
+          "cat": "其他",
+          "cols": [
+            "分配预案"
+          ],
+          "code": "600938",
+          "art_code": "AN202608261828491080",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608261828491080.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-27",
+          "title": "中国海油:中国海洋石油有限公司2026年半年度报告摘要",
+          "cat": "财报",
+          "cols": [
+            "半年度报告摘要"
+          ],
+          "code": "600938",
+          "art_code": "AN202608261828491087",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608261828491087.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-27",
+          "title": "中国海油:中国海洋石油有限公司关于2026年半年度募集资金存放、管理与实际使用情况的专项报告",
+          "cat": "其他",
+          "cols": [
+            "募集资金使用情况报告"
+          ],
+          "code": "600938",
+          "art_code": "AN202608261828491085",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608261828491085.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-27",
+          "title": "中国海油:中国海洋石油有限公司2026年半年度报告",
+          "cat": "财报",
+          "cols": [
+            "半年度报告全文"
+          ],
+          "code": "600938",
+          "art_code": "AN202608261828491081",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608261828491081.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-27",
+          "title": "中国海油:中国海洋石油有限公司关于对中海石油财务有限责任公司的风险持续评估报告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600938",
+          "art_code": "AN202608261828491082",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608261828491082.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-19",
+          "title": "中国海油:中国海洋石油有限公司关于召开2026年半年度业绩说明会的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600938",
+          "art_code": "AN202608181828108820",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608181828108820.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-29",
+          "title": "中国海油:中国海洋石油有限公司关于募集资金专户销户完成的公告",
+          "cat": "其他",
+          "cols": [
+            "募集资金使用情况报告"
+          ],
+          "code": "600938",
+          "art_code": "AN202607281827421865",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202607281827421865.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-03",
+          "title": "中国海油:中国海洋石油有限公司2025年A股末期股息分派实施公告",
+          "cat": "其他",
+          "cols": [
+            "分配方案实施"
+          ],
+          "code": "600938",
+          "art_code": "AN202607021826663227",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202607021826663227.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-06-08",
+          "title": "中国海油:中国海洋石油有限公司投资者关系活动记录表2026",
+          "cat": "其他",
+          "cols": [
+            "调研活动"
+          ],
+          "code": "600938",
+          "art_code": "AN202606081823363175",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202606081823363175.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-06-04",
+          "title": "中国海油:中国海洋石油有限公司2025年度股东周年大会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "股东大会决议公告",
+            "高管人员任职变动"
+          ],
+          "code": "600938",
+          "art_code": "AN202606031823214721",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202606031823214721.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-06-04",
+          "title": "中国海油:北京市金杜律师事务所关于中国海洋石油有限公司2025年度股东周年大会之法律意见书",
+          "cat": "其他",
+          "cols": [
+            "法律意见书"
+          ],
+          "code": "600938",
+          "art_code": "AN202606031823214713",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202606031823214713.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-05-08",
+          "title": "中国海油:中国海洋石油有限公司2025年度股东周年大会会议材料",
+          "cat": "重大事项",
+          "cols": [
+            "股东大会资料"
+          ],
+          "code": "600938",
+          "art_code": "AN202605071822030106",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202605071822030106.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-05-08",
+          "title": "中国海油:中国海洋石油有限公司关于召开2025年度股东周年大会的通知",
+          "cat": "重大事项",
+          "cols": [
+            "召开股东大会通知"
+          ],
+          "code": "600938",
+          "art_code": "AN202605071822030104",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202605071822030104.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-04-29",
+          "title": "中国海油:中国海洋石油有限公司2026年第三次董事会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "高管人员任职变动",
+            "董事会决议公告"
+          ],
+          "code": "600938",
+          "art_code": "AN202604281821681106",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202604281821681106.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-04-29",
+          "title": "中国海油:独立董事提名人声明(李淑贤)",
+          "cat": "其他",
+          "cols": [
+            "独立董事提名人声明"
+          ],
+          "code": "600938",
+          "art_code": "AN202604281821681104",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202604281821681104.html",
+          "summary": ""
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-11-05",
+          "title": "量价齐升，前三季度业绩再创新高",
+          "org": "华安证券",
+          "rating": "买入",
+          "rating_change": 3,
+          "researcher": "王强峰,潘宁馨",
+          "eps": "3.31",
+          "pe": "9.4",
+          "aim": "",
+          "industry": "油气开采Ⅱ",
+          "info_code": "AP202611051831457353",
+          "url": "https://data.eastmoney.com/report/info/AP202611051831457353.html",
+          "summary": "2026-2028年归母净利润分别为1571.87、1579.34、1588.31亿元（原值1616.93、1701.54、1805.81亿元），对应PE分别为9、9、9倍，维持“买入”评级。"
+        },
+        {
+          "date": "2026-11-04",
+          "title": "油气增产增效，长期价值明确",
+          "org": "山西证券",
+          "rating": "买入",
+          "rating_change": 2,
+          "researcher": "胡博,程俊杰",
+          "eps": "3.43",
+          "pe": "10.0",
+          "aim": "",
+          "industry": "油气开采Ⅱ",
+          "info_code": "AP202611041831410624",
+          "url": "https://data.eastmoney.com/report/info/AP202611041831410624.html",
+          "summary": "实现归母净利润333.00亿元，同比增长2.7%。"
+        },
+        {
+          "date": "2026-11-02",
+          "title": "油气净产量同比稳步增长，资产减值影响第三季度利润",
+          "org": "国信证券",
+          "rating": "增持",
+          "rating_change": 3,
+          "researcher": "杨林,薛聪",
+          "eps": "3.48",
+          "pe": "9.6",
+          "aim": "",
+          "industry": "油气开采Ⅱ",
+          "info_code": "AP202611021831303773",
+          "url": "https://data.eastmoney.com/report/info/AP202611021831303773.html",
+          "summary": "原油价格大幅上涨，公司油气产量稳健增长，前三季度归母净利润同比增长17%。"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "code": "600036",
+      "name": "招商银行",
+      "ann": [
+        {
+          "date": "2026-12-18",
+          "title": "招商银行:招商银行股份有限公司董事会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "高管人员任职变动",
+            "董事会决议公告"
+          ],
+          "code": "600036",
+          "art_code": "AN202612171832830649",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202612171832830649.html",
+          "summary": "（一）招银金融租赁有限公司（简称招银金租）将人民币 40 亿元未分配利润转增至注册资本，注册资本由原人民币 180 亿元增至人民币 220 亿元。"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "招商银行:招商银行股份有限公司关于聘任董事会秘书的公告",
+          "cat": "其他",
+          "cols": [
+            "高管人员任职变动"
+          ],
+          "code": "600036",
+          "art_code": "AN202612171832830651",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202612171832830651.html",
+          "summary": "就本公司所知，截至本公告日期，杨盛先生持有本公司 197,700 股 A 股。"
+        },
+        {
+          "date": "2026-12-09",
+          "title": "招商银行:招商银行股份有限公司关于对2021年无固定期限资本债券行使赎回选择权的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600036",
+          "art_code": "AN202612081832487816",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202612081832487816.html",
+          "summary": "根据本期债券募集说明书相关条款的规定，债券设有发行人有条件赎回权，发行人有权在本期债券第5年末，即2026年12月7日赎回本期债券。"
+        },
+        {
+          "date": "2026-12-08",
+          "title": "招商银行:招商银行股份有限公司关于无固定期限资本债券发行完毕的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600036",
+          "art_code": "AN202612071832451905",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202612071832451905.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-12-05",
+          "title": "招商银行:招商银行股份有限公司2026年半年度利润分配方案公告",
+          "cat": "财报",
+          "cols": [
+            "分配预案"
+          ],
+          "code": "600036",
+          "art_code": "AN202612041832390987",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202612041832390987.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-12-05",
+          "title": "招商银行:招商银行董事和高级管理人员所持本行股份及其变动管理办法",
+          "cat": "其他",
+          "cols": [
+            "管理办法/制度"
+          ],
+          "code": "600036",
+          "art_code": "AN202612041832390982",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202612041832390982.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-12-05",
+          "title": "招商银行:招商银行股份有限公司董事会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "分配预案",
+            "董事会决议公告"
+          ],
+          "code": "600036",
+          "art_code": "AN202612041832390986",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202612041832390986.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-28",
+          "title": "招商银行:招商银行股份有限公司董事会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "董事会决议公告"
+          ],
+          "code": "600036",
+          "art_code": "AN202611271832112084",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202611271832112084.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-11",
+          "title": "招商银行:2026年11月2日投资者调研报告",
+          "cat": "其他",
+          "cols": [
+            "调研活动"
+          ],
+          "code": "600036",
+          "art_code": "AN202611111831628879",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202611111831628879.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "招商银行:[H股公告]招商银行股份有限公司更换联席公司秘书",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600036",
+          "art_code": "AN202610301831242230",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610301831242230.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "招商银行:招商银行股份有限公司董事会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "高管人员任职变动",
+            "董事会决议公告"
+          ],
+          "code": "600036",
+          "art_code": "AN202610301831241533",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610301831241533.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "招商银行:招商银行股份有限公司日常关联交易公告",
+          "cat": "重大事项",
+          "cols": [
+            "关联交易"
+          ],
+          "code": "600036",
+          "art_code": "AN202610301831241534",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610301831241534.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "招商银行:招商银行内部审计章程(第六版)",
+          "cat": "其他",
+          "cols": [
+            "公司章程"
+          ],
+          "code": "600036",
+          "art_code": "AN202610301831241520",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610301831241520.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "招商银行:招商银行股份有限公司2026年第三季度报告",
+          "cat": "财报",
+          "cols": [
+            "三季度报告全文"
+          ],
+          "code": "600036",
+          "art_code": "AN202610301831241531",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610301831241531.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "招商银行:招商银行股份有限公司2026年第三季度第三支柱报告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600036",
+          "art_code": "AN202610301831241529",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610301831241529.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-24",
+          "title": "招商银行:招商银行股份有限公司关于召开2026年第三季度业绩说明会的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600036",
+          "art_code": "AN202610231830844845",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610231830844845.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-21",
+          "title": "招商银行:[H股公告]招商银行股份有限公司董事会会议召开日期",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600036",
+          "art_code": "AN202610201830720752",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610201830720752.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-01",
+          "title": "招商银行:招商银行股份有限公司关于非执行董事离任的公告",
+          "cat": "其他",
+          "cols": [
+            "高管人员任职变动"
+          ],
+          "code": "600036",
+          "art_code": "AN202609301830050201",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202609301830050201.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-30",
+          "title": "招商银行:招商银行股份有限公司董事会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "高管人员任职变动",
+            "董事会决议公告"
+          ],
+          "code": "600036",
+          "art_code": "AN202609291830000315",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202609291830000315.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-23",
+          "title": "招商银行:招商银行股份有限公司关于董事任职资格核准及董事会专门委员会成员调整的公告",
+          "cat": "其他",
+          "cols": [
+            "高管人员任职变动"
+          ],
+          "code": "600036",
+          "art_code": "AN202609221829763391",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202609221829763391.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-09",
+          "title": "招商银行:招商银行股份有限公司关于独立董事任职资格核准及董事会专门委员会成员调整的公告",
+          "cat": "其他",
+          "cols": [
+            "高管人员任职变动"
+          ],
+          "code": "600036",
+          "art_code": "AN202609081829136261",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202609081829136261.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-08",
+          "title": "招商银行:招商银行股份有限公司关于高级管理人员离任的公告",
+          "cat": "其他",
+          "cols": [
+            "高管人员任职变动"
+          ],
+          "code": "600036",
+          "art_code": "AN202609071829103079",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202609071829103079.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-29",
+          "title": "招商银行:招商银行股份有限公司董事会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "董事会决议公告"
+          ],
+          "code": "600036",
+          "art_code": "AN202608281828637733",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608281828637733.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-29",
+          "title": "招商银行:招商银行股份有限公司2026年半年度报告",
+          "cat": "财报",
+          "cols": [
+            "半年度报告全文"
+          ],
+          "code": "600036",
+          "art_code": "AN202608281828637732",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608281828637732.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-29",
+          "title": "招商银行:招商银行股份有限公司2026年半年度第三支柱报告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600036",
+          "art_code": "AN202608281828637734",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608281828637734.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-29",
+          "title": "招商银行:招商银行股份有限公司2026年半年度报告摘要",
+          "cat": "财报",
+          "cols": [
+            "半年度报告摘要"
+          ],
+          "code": "600036",
+          "art_code": "AN202608281828637735",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608281828637735.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-27",
+          "title": "招商银行:招商银行股份有限公司董事会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "高管人员任职变动",
+            "董事会决议公告"
+          ],
+          "code": "600036",
+          "art_code": "AN202608261828489156",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608261828489156.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-22",
+          "title": "招商银行:招商银行股份有限公司关于召开2026年中期业绩说明会的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600036",
+          "art_code": "AN202608211828271246",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608211828271246.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-21",
+          "title": "招商银行:招商银行股份有限公司关于董事任职资格核准的公告",
+          "cat": "其他",
+          "cols": [
+            "高管人员任职变动"
+          ],
+          "code": "600036",
+          "art_code": "AN202608201828212053",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608201828212053.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-19",
+          "title": "招商银行:[H股公告]招商银行股份有限公司董事会会议召开日期",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600036",
+          "art_code": "AN202608181828112030",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608181828112030.html",
+          "summary": ""
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-11-03",
+          "title": "公司简评报告：息差企稳延续，资产质量稳健",
+          "org": "东海证券",
+          "rating": "买入",
+          "rating_change": 3,
+          "researcher": "王鸿行",
+          "eps": "6.13",
+          "pe": "7.0",
+          "aim": "",
+          "industry": "银行Ⅱ",
+          "info_code": "AP202611031831378259",
+          "url": "https://data.eastmoney.com/report/info/AP202611031831378259.html",
+          "summary": "归母净利润400.31亿元，同比增长3.06%。"
+        },
+        {
+          "date": "2026-11-01",
+          "title": "2026年三季报点评：净息差企稳，业绩增速逐季回升",
+          "org": "国信证券",
+          "rating": "增持",
+          "rating_change": 3,
+          "researcher": "田维韦,王剑",
+          "eps": "5.89",
+          "pe": "7.4",
+          "aim": "",
+          "industry": "银行Ⅱ",
+          "info_code": "AP202611011831293589",
+          "url": "https://data.eastmoney.com/report/info/AP202611011831293589.html",
+          "summary": "实现归母净利润1165亿元，同比增长2.3%。"
+        },
+        {
+          "date": "2026-09-28",
+          "title": "招商银行2026年中报点评：财富管理带动中收提速，息差降幅收窄",
+          "org": "太平洋",
+          "rating": "买入",
+          "rating_change": 3,
+          "researcher": "夏芈卬,何振涛",
+          "eps": "6.00",
+          "pe": "6.8",
+          "aim": "",
+          "industry": "银行Ⅱ",
+          "info_code": "AP202609281829964281",
+          "url": "https://data.eastmoney.com/report/info/AP202609281829964281.html",
+          "summary": "预计公司2026-2028年营业收入为3,473.46、3,629.53、3,801.97亿元，归母净利润为1,532.63、1,597.44、1,669.08亿元，每股净资产为47.45、51.64、56.02元，对应9月22日收盘价的PB估值为0.86、0.79、0.73倍。"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "code": "600900",
+      "name": "长江电力",
+      "ann": [
+        {
+          "date": "2026-12-10",
+          "title": "长江电力:长江电力2026年第二次股东会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "股东大会决议公告"
+          ],
+          "code": "600900",
+          "art_code": "AN202612091832527757",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202612091832527757.html",
+          "summary": "公司本次股东会的召集、召开程序符合法律、行政法规、《上市公司股东会规则》和《中国长江电力股份有限公司章程》的规定。"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "长江电力:北京市天元律师事务所关于中国长江电力股份有限公司2026年第二次临时股东会的法律意见",
+          "cat": "其他",
+          "cols": [
+            "法律意见书"
+          ],
+          "code": "600900",
+          "art_code": "AN202612091832527756",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202612091832527756.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-24",
+          "title": "长江电力:长江电力2026年第二次临时股东会资料",
+          "cat": "重大事项",
+          "cols": [
+            "股东大会资料"
+          ],
+          "code": "600900",
+          "art_code": "AN202611231831955926",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202611231831955926.html",
+          "summary": "过计划募集资金金额的部分。"
+        },
+        {
+          "date": "2026-11-24",
+          "title": "长江电力:长江电力关于聘任总法律顾问的公告",
+          "cat": "其他",
+          "cols": [
+            "高管人员任职变动"
+          ],
+          "code": "600900",
+          "art_code": "AN202611231831955927",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202611231831955927.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-24",
+          "title": "长江电力:长江电力关于召开2026年第二次临时股东会的通知",
+          "cat": "重大事项",
+          "cols": [
+            "召开股东大会通知"
+          ],
+          "code": "600900",
+          "art_code": "AN202611231831955928",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202611231831955928.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-24",
+          "title": "长江电力:长江电力第七届董事会第五次会议决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "高管人员任职变动",
+            "董事会决议公告"
+          ],
+          "code": "600900",
+          "art_code": "AN202611231831955925",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202611231831955925.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-03",
+          "title": "长江电力:长江电力关于控股股东可交换债券换股进展暨换股导致权益变动超过1%的提示性公告",
+          "cat": "其他",
+          "cols": [
+            "权益变动报告书"
+          ],
+          "code": "600900",
+          "art_code": "AN202611021831317245",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202611021831317245.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "长江电力:长江电力2026年第三季度报告",
+          "cat": "财报",
+          "cols": [
+            "三季度报告全文"
+          ],
+          "code": "600900",
+          "art_code": "AN202610301831239290",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610301831239290.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "长江电力:中国长江电力股份有限公司募集资金管理制度(修订稿)",
+          "cat": "其他",
+          "cols": [
+            "管理办法/制度"
+          ],
+          "code": "600900",
+          "art_code": "AN202610301831239291",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610301831239291.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "长江电力:中国长江电力股份有限公司高级管理人员经营业绩考核管理办法",
+          "cat": "其他",
+          "cols": [
+            "管理办法/制度"
+          ],
+          "code": "600900",
+          "art_code": "AN202610301831239292",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610301831239292.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "长江电力:长江电力关于参与设立三峡(新疆)能源投资有限公司暨关联交易的公告",
+          "cat": "重大事项",
+          "cols": [
+            "投资设立公司",
+            "关联交易"
+          ],
+          "code": "600900",
+          "art_code": "AN202610301831239288",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610301831239288.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "长江电力:长江电力关于召开2026年三季度业绩说明会的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600900",
+          "art_code": "AN202610301831239289",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610301831239289.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "长江电力:长江电力第七届董事会第四次会议决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "董事会决议公告"
+          ],
+          "code": "600900",
+          "art_code": "AN202610301831239293",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610301831239293.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-13",
+          "title": "长江电力:长江电力2026年三季度发电量完成情况公告",
+          "cat": "其他",
+          "cols": [
+            "月度经营情况"
+          ],
+          "code": "600900",
+          "art_code": "AN202610121830355812",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610121830355812.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-31",
+          "title": "长江电力:长江电力2026年半年度报告摘要",
+          "cat": "财报",
+          "cols": [
+            "半年度报告摘要"
+          ],
+          "code": "600900",
+          "art_code": "AN202608301828733966",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608301828733966.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-31",
+          "title": "长江电力:长江电力关于三峡财务有限责任公司的风险持续评估报告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600900",
+          "art_code": "AN202608301828734474",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608301828734474.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-31",
+          "title": "长江电力:长江电力2026年半年度报告",
+          "cat": "财报",
+          "cols": [
+            "半年度报告全文"
+          ],
+          "code": "600900",
+          "art_code": "AN202608301828734088",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608301828734088.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-31",
+          "title": "长江电力:长江电力关于召开2026年半年度业绩说明会的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600900",
+          "art_code": "AN202608301828734281",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608301828734281.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-31",
+          "title": "长江电力:长江电力第七届董事会第三次会议决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "高管人员任职变动",
+            "董事会决议公告"
+          ],
+          "code": "600900",
+          "art_code": "AN202608301828734174",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608301828734174.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-25",
+          "title": "长江电力:北京市天元律师事务所关于中国长江电力股份有限公司控股股东增持公司股份的专项核查意见",
+          "cat": "重大事项",
+          "cols": [
+            "保荐/核查意见"
+          ],
+          "code": "600900",
+          "art_code": "AN202608241828359848",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608241828359848.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-25",
+          "title": "长江电力:长江电力关于控股股东增持股份结果的公告",
+          "cat": "重大事项",
+          "cols": [
+            "股东/实际控制人股份增持"
+          ],
+          "code": "600900",
+          "art_code": "AN202608241828359847",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608241828359847.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-06",
+          "title": "长江电力:长江电力关于公司总法律顾问辞职的公告",
+          "cat": "其他",
+          "cols": [
+            "高管人员任职变动"
+          ],
+          "code": "600900",
+          "art_code": "AN202608051827667227",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608051827667227.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-18",
+          "title": "长江电力:长江电力关于公司控股股东发行可交换公司债券对持有的部分本公司A股股票办理补充担保及信托登记的公告",
+          "cat": "其他",
+          "cols": [
+            "提供/对外担保公告"
+          ],
+          "code": "600900",
+          "art_code": "AN202607171827055006",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202607171827055006.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-10",
+          "title": "长江电力:长江电力2025年年度权益分派实施公告",
+          "cat": "其他",
+          "cols": [
+            "分配方案实施"
+          ],
+          "code": "600900",
+          "art_code": "AN202607091826845795",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202607091826845795.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-07",
+          "title": "长江电力:长江电力第七届董事会第二次会议决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "董事会决议公告"
+          ],
+          "code": "600900",
+          "art_code": "AN202607061826746377",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202607061826746377.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-07",
+          "title": "长江电力:长江电力2026年半年度发电量完成情况公告",
+          "cat": "其他",
+          "cols": [
+            "月度经营情况"
+          ],
+          "code": "600900",
+          "art_code": "AN202607061826746376",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202607061826746376.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-06-25",
+          "title": "长江电力:长江电力第七届董事会第一次会议决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "高管人员任职变动",
+            "董事会决议公告"
+          ],
+          "code": "600900",
+          "art_code": "AN202606241823808740",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202606241823808740.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-06-24",
+          "title": "长江电力:长江电力2026年第一次临时股东会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "股东大会决议公告",
+            "高管人员任职变动"
+          ],
+          "code": "600900",
+          "art_code": "AN202606231823775513",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202606231823775513.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-06-24",
+          "title": "长江电力:北京市天元律师事务所关于中国长江电力股份有限公司2026年第一次临时股东会的法律意见",
+          "cat": "其他",
+          "cols": [
+            "法律意见书"
+          ],
+          "code": "600900",
+          "art_code": "AN202606231823775514",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202606231823775514.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-06-06",
+          "title": "长江电力:长江电力2026年第一次临时股东会资料",
+          "cat": "重大事项",
+          "cols": [
+            "股东大会资料"
+          ],
+          "code": "600900",
+          "art_code": "AN202606051823294671",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202606051823294671.html",
+          "summary": ""
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-11-10",
+          "title": "来水偏枯拖累三季度业绩，三峡水库完成2026年度蓄水任务",
+          "org": "国信证券",
+          "rating": "增持",
+          "rating_change": 3,
+          "researcher": "黄秀杰,刘汉轩,崔佳诚",
+          "eps": "1.34",
+          "pe": "22.4",
+          "aim": "",
+          "industry": "电力",
+          "info_code": "AP202611101831570582",
+          "url": "https://data.eastmoney.com/report/info/AP202611101831570582.html",
+          "summary": "现金流方面，前三季度经营活动现金流净额达到403.43亿元，同比仅下降5.95%，降幅小于归母净利润降幅，为后续债务偿还及股东分红提供了有力支撑。"
+        },
+        {
+          "date": "2026-11-03",
+          "title": "2026年三季报点评：来水偏枯影响三季度业绩，现金流表现良好财务费用持续优化",
+          "org": "东吴证券",
+          "rating": "买入",
+          "rating_change": 3,
+          "researcher": "袁理,任逸轩",
+          "eps": "1.47",
+          "pe": "20.1",
+          "aim": "",
+          "industry": "电力",
+          "info_code": "AP202611031831339920",
+          "url": "https://data.eastmoney.com/report/info/AP202611031831339920.html",
+          "summary": "盈利预测与投资评级：我们维持2026-2028年公司归母净利润预测358.7/364.3/366.4亿元，对应PE为20.1/19.8/19.7倍（估值日2026/11/2），维持“买入”评级。"
+        },
+        {
+          "date": "2026-11-02",
+          "title": "公司信息更新报告：来水偏枯拖累Q3业绩，蓄水完成支撑枯水期盈利",
+          "org": "开源证券",
+          "rating": "买入",
+          "rating_change": 3,
+          "researcher": "王高展,王君泽",
+          "eps": "1.41",
+          "pe": "21.1",
+          "aim": "",
+          "industry": "电力",
+          "info_code": "AP202611021831303202",
+          "url": "https://data.eastmoney.com/report/info/AP202611021831303202.html",
+          "summary": "归母净利润115.88亿元，同比下降23.44%、环比增长44.95%。"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "code": "000858",
+      "name": "五粮液",
+      "ann": [
+        {
+          "date": "2026-12-05",
+          "title": "五粮液:第七届董事会2026年第14次会议决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "董事会决议公告"
+          ],
+          "code": "000858",
+          "art_code": "AN202612041832387663",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202612041832387663.html",
+          "summary": "公司 2026 年投资计划 31 个项目，计划投资金额 13.39 亿元。"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "五粮液:关于变更签字注册会计师的公告",
+          "cat": "其他",
+          "cols": [
+            "公司关联方基本资料变更"
+          ],
+          "code": "000858",
+          "art_code": "AN202612021832306706",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202612021832306706.html",
+          "summary": "天职国际出具的《关于变更 2026 年度财务报表审计及内部控制审计项目签字注册会计师的函》。"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "五粮液:关于回购公司股份进展的公告",
+          "cat": "重大事项",
+          "cols": [
+            "回购进展情况"
+          ],
+          "code": "000858",
+          "art_code": "AN202612021832306701",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202612021832306701.html",
+          "summary": "本次回购价格为不超过153.59元/股（含），回购金额不低于800,000万元（含）且不超过1,000,000万元（含），实施期限为自股东会审议通过本次回购方案之日起不超过12个月。"
+        },
+        {
+          "date": "2026-11-07",
+          "title": "五粮液:关于四川省宜宾五粮液集团有限公司增持公司股票计划实施结果的公告",
+          "cat": "重大事项",
+          "cols": [
+            "股东/实际控制人股份增持"
+          ],
+          "code": "000858",
+          "art_code": "AN202611061831502993",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202611061831502993.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-07",
+          "title": "五粮液:北京中伦(成都)律师事务所关于四川省宜宾五粮液集团有限公司增持宜宾五粮液股份有限公司股份的法律意见书",
+          "cat": "重大事项",
+          "cols": [
+            "法律意见书"
+          ],
+          "code": "000858",
+          "art_code": "AN202611061831502992",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202611061831502992.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-07",
+          "title": "五粮液:2026年第三季度报告(英文版)",
+          "cat": "财报",
+          "cols": [
+            "三季度报告全文（英文）"
+          ],
+          "code": "000858",
+          "art_code": "AN202611061831502991",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202611061831502991.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-04",
+          "title": "五粮液:关于回购公司股份进展的公告",
+          "cat": "重大事项",
+          "cols": [
+            "回购进展情况"
+          ],
+          "code": "000858",
+          "art_code": "AN202611031831367195",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202611031831367195.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-30",
+          "title": "五粮液:关于控股股东及其一致行动人增持股份触及1%整数倍的公告",
+          "cat": "重大事项",
+          "cols": [
+            "股东/实际控制人股份增持"
+          ],
+          "code": "000858",
+          "art_code": "AN202610291831186176",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202610291831186176.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-29",
+          "title": "五粮液:关于回购公司股份进展情况的自愿性信息披露公告",
+          "cat": "重大事项",
+          "cols": [
+            "回购进展情况"
+          ],
+          "code": "000858",
+          "art_code": "AN202610281831129055",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202610281831129055.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-28",
+          "title": "五粮液:2026年三季度报告",
+          "cat": "财报",
+          "cols": [
+            "三季度报告全文"
+          ],
+          "code": "000858",
+          "art_code": "AN202610271831037454",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202610271831037454.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-10",
+          "title": "五粮液:关于回购公司股份进展的公告",
+          "cat": "重大事项",
+          "cols": [
+            "回购进展情况"
+          ],
+          "code": "000858",
+          "art_code": "AN202610091830270252",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202610091830270252.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-12",
+          "title": "五粮液:2026年半年度报告(英文版)",
+          "cat": "财报",
+          "cols": [
+            "半年度报告全文(英文)"
+          ],
+          "code": "000858",
+          "art_code": "AN202609111829278393",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202609111829278393.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-03",
+          "title": "五粮液:关于回购公司股份进展的公告",
+          "cat": "重大事项",
+          "cols": [
+            "回购进展情况"
+          ],
+          "code": "000858",
+          "art_code": "AN202609021828929718",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202609021828929718.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-29",
+          "title": "五粮液:第七届董事会2026年第11次会议决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "董事会决议公告"
+          ],
+          "code": "000858",
+          "art_code": "AN202608281828643704",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608281828643704.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-29",
+          "title": "五粮液:四川省宜宾五粮液集团财务有限公司风险持续评估审核报告",
+          "cat": "其他",
+          "cols": [
+            "保荐/核查意见"
+          ],
+          "code": "000858",
+          "art_code": "AN202608281828643703",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608281828643703.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-29",
+          "title": "五粮液:2026年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+          "cat": "其他",
+          "cols": [
+            "资金占用"
+          ],
+          "code": "000858",
+          "art_code": "AN202608281828643699",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608281828643699.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-29",
+          "title": "五粮液:2026年半年度报告摘要",
+          "cat": "财报",
+          "cols": [
+            "半年度报告摘要"
+          ],
+          "code": "000858",
+          "art_code": "AN202608281828643701",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608281828643701.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-29",
+          "title": "五粮液:2026年半年度报告",
+          "cat": "财报",
+          "cols": [
+            "半年度报告全文"
+          ],
+          "code": "000858",
+          "art_code": "AN202608281828643700",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608281828643700.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-07",
+          "title": "五粮液:关于四川省宜宾五粮液集团有限公司增持公司股票的进展公告",
+          "cat": "重大事项",
+          "cols": [
+            "股东/实际控制人股份增持"
+          ],
+          "code": "000858",
+          "art_code": "AN202608061827714630",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608061827714630.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-04",
+          "title": "五粮液:关于回购公司股份进展的公告",
+          "cat": "重大事项",
+          "cols": [
+            "回购进展情况"
+          ],
+          "code": "000858",
+          "art_code": "AN202608031827590547",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608031827590547.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-29",
+          "title": "五粮液:关于董事辞职的公告",
+          "cat": "其他",
+          "cols": [
+            "高管人员任职变动"
+          ],
+          "code": "000858",
+          "art_code": "AN202607281827426073",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607281827426073.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-29",
+          "title": "五粮液:第七届董事会2026年第10次会议决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "高管人员任职变动",
+            "董事会决议公告"
+          ],
+          "code": "000858",
+          "art_code": "AN202607281827426071",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607281827426071.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-29",
+          "title": "五粮液:关于变更董事会秘书的公告",
+          "cat": "其他",
+          "cols": [
+            "高管人员任职变动"
+          ],
+          "code": "000858",
+          "art_code": "AN202607281827426072",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607281827426072.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-28",
+          "title": "五粮液:第七届董事会2026年第9次会议决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "高管人员任职变动",
+            "董事会决议公告"
+          ],
+          "code": "000858",
+          "art_code": "AN202607271827388876",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607271827388876.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-18",
+          "title": "五粮液:关于董事辞职的公告",
+          "cat": "其他",
+          "cols": [
+            "高管人员任职变动"
+          ],
+          "code": "000858",
+          "art_code": "AN202607171827057259",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607171827057259.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-16",
+          "title": "五粮液:关于2025年度分红派息实施后调整回购股份价格上限的公告",
+          "cat": "财报",
+          "cols": [
+            "回购方案修订"
+          ],
+          "code": "000858",
+          "art_code": "AN202607151826995006",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607151826995006.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-15",
+          "title": "五粮液:2026年半年度业绩预告",
+          "cat": "财报",
+          "cols": [
+            "业绩预告"
+          ],
+          "code": "000858",
+          "art_code": "AN202607141826963195",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607141826963195.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-10",
+          "title": "五粮液:2025年度分红派息实施公告",
+          "cat": "财报",
+          "cols": [
+            "分配方案实施"
+          ],
+          "code": "000858",
+          "art_code": "AN202607091826850562",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607091826850562.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-03",
+          "title": "五粮液:关于回购公司股份进展的公告",
+          "cat": "重大事项",
+          "cols": [
+            "回购进展情况"
+          ],
+          "code": "000858",
+          "art_code": "AN202607021826662721",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607021826662721.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-06-30",
+          "title": "五粮液:2026年6月26日投资者关系活动记录表",
+          "cat": "其他",
+          "cols": [
+            "调研活动"
+          ],
+          "code": "000858",
+          "art_code": "AN202606301826601270",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202606301826601270.html",
+          "summary": ""
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-12-02",
+          "title": "收入利润短期承压，持续推进股份回购",
+          "org": "国信证券",
+          "rating": "增持",
+          "rating_change": 3,
+          "researcher": "张向伟,王新雨",
+          "eps": "2.91",
+          "pe": "25.3",
+          "aim": "",
+          "industry": "白酒Ⅱ",
+          "info_code": "AP202612021832278485",
+          "url": "https://data.eastmoney.com/report/info/AP202612021832278485.html",
+          "summary": "实现归母净利润9.58亿元，同比下降48.25%。"
+        },
+        {
+          "date": "2026-10-29",
+          "title": "点评报告：主动控货挺价以减负蓄能，调整期仍重视股东回报",
+          "org": "万联证券",
+          "rating": "增持",
+          "rating_change": 3,
+          "researcher": "陈雯",
+          "eps": "3.46",
+          "pe": "20.9",
+          "aim": "",
+          "industry": "白酒Ⅱ",
+          "info_code": "AP202610291831152878",
+          "url": "https://data.eastmoney.com/report/info/AP202610291831152878.html",
+          "summary": "归母净利润预测至134.21/146.97/159.30亿元（原2026-2027年为306.39/334.23亿元），对应EPS3.46/3.79/4.10元/股，按10月28日收盘价计算，对应PE20.94/19.12/17.64倍，维持“增持”评级。"
+        },
+        {
+          "date": "2026-10-28",
+          "title": "2026年三季报点评：高质量发展为先，控货挺价修复渠道生态",
+          "org": "东吴证券",
+          "rating": "买入",
+          "rating_change": 3,
+          "researcher": "苏铖,周源",
+          "eps": "3.21",
+          "pe": "23.5",
+          "aim": "",
+          "industry": "白酒Ⅱ",
+          "info_code": "AP202610281831091421",
+          "url": "https://data.eastmoney.com/report/info/AP202610281831091421.html",
+          "summary": "其中26Q3营收/归母净利润分别为44.4亿元/9.6亿元，同比-37.7%/-48.3%。"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "code": "601899",
+      "name": "紫金矿业",
+      "ann": [
+        {
+          "date": "2026-12-15",
+          "title": "紫金矿业:紫金矿业集团股份有限公司关于召开2026年第一次临时股东会的通知",
+          "cat": "重大事项",
+          "cols": [
+            "召开股东大会通知"
+          ],
+          "code": "601899",
+          "art_code": "AN202612141832699353",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202612141832699353.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-12-03",
+          "title": "紫金矿业:紫金矿业集团股份有限公司关于2023年股票期权激励计划第二个行权期自主行权实施公告",
+          "cat": "重大事项",
+          "cols": [
+            "股权激励进展公告"
+          ],
+          "code": "601899",
+          "art_code": "AN202612021832305687",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202612021832305687.html",
+          "summary": "期权益分派（每 10 股派发现金红利 4.2 元），本激励计划第二个行权期的行权价格由 11.15 元/股调整为 10.35 元/股。"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "紫金矿业:紫金矿业集团股份有限公司关于以集中竞价交易方式回购公司A股股份的进展公告",
+          "cat": "重大事项",
+          "cols": [
+            "回购进展情况"
+          ],
+          "code": "601899",
+          "art_code": "AN202612011832266995",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202612011832266995.html",
+          "summary": "元/股（含），本次回购实施期限为自董事会审议通过回购股份方案后 12 个月内，具体内容详见公司在上海证券交易所网站及公司网站披露的《关于以集中竞价方式回购 A 股股份方案的公告暨回购报告书》（编号：临 2026-064）。"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "紫金矿业:紫金矿业H股市场公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "601899",
+          "art_code": "AN202612011832259301",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202612011832259301.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-24",
+          "title": "紫金矿业:紫金矿业集团股份有限公司关于回购A股股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+          "cat": "重大事项",
+          "cols": [
+            "回购进展情况"
+          ],
+          "code": "601899",
+          "art_code": "AN202611231831958984",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611231831958984.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-21",
+          "title": "紫金矿业:紫金矿业集团股份有限公司关于以集中竞价交易方式首次回购公司A股股份的公告",
+          "cat": "重大事项",
+          "cols": [
+            "回购实施公告"
+          ],
+          "code": "601899",
+          "art_code": "AN202611201831898666",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611201831898666.html",
+          "summary": "股，回购最低价格 22.58 元/股，已支付的总金额为 100,129,523.7 元（不含交易费用）。"
+        },
+        {
+          "date": "2026-11-20",
+          "title": "紫金矿业:紫金矿业集团股份有限公司关于以集中竞价方式回购A股股份方案的公告暨回购报告书",
+          "cat": "重大事项",
+          "cols": [
+            "回购预案",
+            "回购报告书"
+          ],
+          "code": "601899",
+          "art_code": "AN202611191831868962",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611191831868962.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-14",
+          "title": "紫金矿业:紫金矿业集团股份有限公司关于为参股公司提供担保的进展公告",
+          "cat": "其他",
+          "cols": [
+            "提供/对外担保公告"
+          ],
+          "code": "601899",
+          "art_code": "AN202611131831699502",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699502.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-14",
+          "title": "紫金矿业:紫金矿业集团股份有限公司董事会提名与薪酬委员会关于独立董事候选人任职资格的审查意见",
+          "cat": "其他",
+          "cols": [
+            "专项说明/独立意见"
+          ],
+          "code": "601899",
+          "art_code": "AN202611131831699501",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699501.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-14",
+          "title": "紫金矿业:紫金矿业集团股份有限公司独立董事提名人和候选人声明公告",
+          "cat": "其他",
+          "cols": [
+            "独立董事候选人声明",
+            "独立董事提名人声明"
+          ],
+          "code": "601899",
+          "art_code": "AN202611131831699503",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699503.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-14",
+          "title": "紫金矿业:紫金矿业集团股份有限公司章程(2026年11月12日)",
+          "cat": "其他",
+          "cols": [
+            "公司章程"
+          ],
+          "code": "601899",
+          "art_code": "AN202611131831699504",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699504.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-14",
+          "title": "紫金矿业:紫金矿业集团股份有限公司关于2023年股票期权激励计划第二个行权期行权条件成就的公告",
+          "cat": "重大事项",
+          "cols": [
+            "股权激励进展公告"
+          ],
+          "code": "601899",
+          "art_code": "AN202611131831699498",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699498.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-14",
+          "title": "紫金矿业:紫金矿业集团股份有限公司第九届董事会临时会议决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "高管人员任职变动",
+            "董事会决议公告"
+          ],
+          "code": "601899",
+          "art_code": "AN202611131831699497",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699497.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-14",
+          "title": "紫金矿业:紫金矿业集团股份有限公司关于变更注册资本并修订《公司章程》的公告",
+          "cat": "其他",
+          "cols": [
+            "公司注册资本变更",
+            "公司章程修订"
+          ],
+          "code": "601899",
+          "art_code": "AN202611131831699499",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699499.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-14",
+          "title": "紫金矿业:福建至理律师事务所关于紫金矿业集团股份有限公司2023年股票期权激励计划第二个行权期行权条件成就及调整行权价格的法律意见书",
+          "cat": "其他",
+          "cols": [
+            "法律意见书"
+          ],
+          "code": "601899",
+          "art_code": "AN202611131831699500",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699500.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-14",
+          "title": "紫金矿业:紫金矿业集团股份有限公司关于调整2023年股票期权激励计划行权价格的公告",
+          "cat": "重大事项",
+          "cols": [
+            "股权激励行权价（数量）调整"
+          ],
+          "code": "601899",
+          "art_code": "AN202611131831699496",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699496.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-06",
+          "title": "紫金矿业:紫金矿业集团股份有限公司关于2026年员工持股计划第一次持有人会议决议公告",
+          "cat": "其他",
+          "cols": [
+            "员工持股计划"
+          ],
+          "code": "601899",
+          "art_code": "AN202611051831458770",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611051831458770.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-04",
+          "title": "紫金矿业:紫金矿业H股市场公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "601899",
+          "art_code": "AN202611031831375921",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611031831375921.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-30",
+          "title": "紫金矿业:紫金矿业集团股份有限公司关于2026年员工持股计划非交易过户完成的公告",
+          "cat": "其他",
+          "cols": [
+            "员工持股计划"
+          ],
+          "code": "601899",
+          "art_code": "AN202610291831178844",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202610291831178844.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-24",
+          "title": "紫金矿业:紫金矿业集团股份有限公司第九届董事会第五次会议决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "董事会决议公告"
+          ],
+          "code": "601899",
+          "art_code": "AN202610231830848118",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202610231830848118.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-24",
+          "title": "紫金矿业:紫金矿业集团股份有限公司关于向西藏那曲市巴青县地震灾区捐赠的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "601899",
+          "art_code": "AN202610231830848117",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202610231830848117.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-24",
+          "title": "紫金矿业:紫金矿业集团股份有限公司2026年第三季度报告",
+          "cat": "财报",
+          "cols": [
+            "三季度报告全文"
+          ],
+          "code": "601899",
+          "art_code": "AN202610231830848116",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202610231830848116.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-23",
+          "title": "紫金矿业:紫金矿业集团股份有限公司关于协议受让赤峰吉隆黄金矿业集团股份有限公司A股及认购其定向增发H股完成交割的公告",
+          "cat": "其他",
+          "cols": [
+            "股权转让",
+            "其他"
+          ],
+          "code": "601899",
+          "art_code": "AN202610221830806850",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202610221830806850.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-21",
+          "title": "紫金矿业:紫金矿业集团股份有限公司关于召开2026年第三季度业绩说明会的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "601899",
+          "art_code": "AN202610201830721527",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202610201830721527.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-01",
+          "title": "紫金矿业:紫金矿业H股市场公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "601899",
+          "art_code": "AN202609301830047528",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202609301830047528.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-29",
+          "title": "紫金矿业:紫金矿业集团股份有限公司关于就获得赤峰吉隆黄金矿业集团股份有限公司控制权事宜签署补充协议的公告",
+          "cat": "其他",
+          "cols": [
+            "签订协议"
+          ],
+          "code": "601899",
+          "art_code": "AN202609281829962969",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202609281829962969.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-17",
+          "title": "紫金矿业:紫金矿业集团股份有限公司第九届董事会独立董事专门会议第一次会议决议",
+          "cat": "重大事项",
+          "cols": [
+            "董事会决议公告"
+          ],
+          "code": "601899",
+          "art_code": "AN202609161829472321",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202609161829472321.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-17",
+          "title": "紫金矿业:紫金矿业集团股份有限公司第九届董事会临时会议决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "董事会决议公告"
+          ],
+          "code": "601899",
+          "art_code": "AN202609161829472322",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202609161829472322.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-17",
+          "title": "紫金矿业:紫金矿业集团股份有限公司关于向参股公司提供财务资助的公告",
+          "cat": "其他",
+          "cols": [
+            "获得补贴（资助）"
+          ],
+          "code": "601899",
+          "art_code": "AN202609161829472318",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202609161829472318.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-17",
+          "title": "紫金矿业:紫金矿业集团股份有限公司关于为参股公司提供担保的公告",
+          "cat": "其他",
+          "cols": [
+            "提供/对外担保公告"
+          ],
+          "code": "601899",
+          "art_code": "AN202609161829472319",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202609161829472319.html",
+          "summary": ""
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-11-03",
+          "title": "2026年三季度报点评：成本环增盈利短期承压，三大板块产能释放可期",
+          "org": "东吴证券",
+          "rating": "买入",
+          "rating_change": 3,
+          "researcher": "刘奕町,莫骁雄",
+          "eps": "2.81",
+          "pe": "12.0",
+          "aim": "",
+          "industry": "工业金属",
+          "info_code": "AP202611031831373091",
+          "url": "https://data.eastmoney.com/report/info/AP202611031831373091.html",
+          "summary": "归母净利润183.56亿元，同比+25.97%、环比-3.85%。"
+        },
+        {
+          "date": "2026-10-30",
+          "title": "公司事件点评报告：铜业务量价齐升，金矿并购落地铜矿增储夯实资源基础",
+          "org": "华鑫证券",
+          "rating": "买入",
+          "rating_change": 3,
+          "researcher": "杜飞",
+          "eps": "3.00",
+          "pe": "9.4",
+          "aim": "",
+          "industry": "工业金属",
+          "info_code": "AP202610301831238738",
+          "url": "https://data.eastmoney.com/report/info/AP202610301831238738.html",
+          "summary": "预测公司2026-2028年营业收入分别为4299.48、4608.65、4778.75亿元，归母净利润分别为796.57、865.16、929.74亿元，当前股价对应PE分别为9.4、8.6、8.0倍。"
+        },
+        {
+          "date": "2026-10-30",
+          "title": "价格上涨提振业绩，金铜锂持续成长",
+          "org": "太平洋",
+          "rating": "买入",
+          "rating_change": 3,
+          "researcher": "梁必果,刘强",
+          "eps": "2.87",
+          "pe": "9.8",
+          "aim": "",
+          "industry": "工业金属",
+          "info_code": "AP202610301831217274",
+          "url": "https://data.eastmoney.com/report/info/AP202610301831217274.html",
+          "summary": "投资建议：基于2026年金、铜销量预期下调、以及金属价格波动，我们下调公司2026-2028年盈利预测，预计2026-2028年公司归母净利润分别为762/911/1101亿元（前值801/1012/1275亿元），对应PE分别15/13/11X，维持“买入”评级。"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "code": "601088",
+      "name": "中国神华",
+      "ann": [
+        {
+          "date": "2026-12-16",
+          "title": "中国神华:中国神华2026年11月份主要运营数据公告",
+          "cat": "其他",
+          "cols": [
+            "月度经营情况"
+          ],
+          "code": "601088",
+          "art_code": "AN202612151832740351",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202612151832740351.html",
+          "summary": "品、乙二醇销售量同比下降。"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "中国神华:中国神华2026年第四次临时股东会会议资料",
+          "cat": "重大事项",
+          "cols": [
+            "股东大会资料"
+          ],
+          "code": "601088",
+          "art_code": "AN202612011832260411",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202612011832260411.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-12-02",
+          "title": "中国神华:H股市场公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "601088",
+          "art_code": "AN202612011832259854",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202612011832259854.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-12-02",
+          "title": "中国神华:中国神华关于召开2026年第四次临时股东会的通知",
+          "cat": "重大事项",
+          "cols": [
+            "召开股东大会通知"
+          ],
+          "code": "601088",
+          "art_code": "AN202612011832259777",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202612011832259777.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-12-02",
+          "title": "中国神华:中国神华关于完成根据一般性授权配售新H股的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "601088",
+          "art_code": "AN202612011832259781",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202612011832259781.html",
+          "summary": "11,593,528 股 A 股。"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "中国神华:中国神华关于博州项目1号机组通过168小时试运行的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "601088",
+          "art_code": "AN202611301832215271",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611301832215271.html",
+          "summary": "目前，博州项目 2 号发电机组建设工作稳步推进，计划于 2026 年 12 月投运。"
+        },
+        {
+          "date": "2026-11-27",
+          "title": "中国神华:中国神华关于根据一般性授权配售新H股的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "601088",
+          "art_code": "AN202611271832088854",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611271832088854.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-27",
+          "title": "中国神华:中国神华关于第六届董事会第二十四次会议决议的公告",
+          "cat": "重大事项",
+          "cols": [
+            "高管人员任职变动",
+            "董事会决议公告"
+          ],
+          "code": "601088",
+          "art_code": "AN202611261832078960",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611261832078960.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-27",
+          "title": "中国神华:中国神华关于选举董事长、变更法定代表人及总经理离任的公告",
+          "cat": "其他",
+          "cols": [
+            "法定代表人变更",
+            "高管人员任职变动"
+          ],
+          "code": "601088",
+          "art_code": "AN202611261832078959",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611261832078959.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-17",
+          "title": "中国神华:中国神华关于收购国能新疆煤制气有限公司50%股权暨关联交易进展的公告",
+          "cat": "重大事项",
+          "cols": [
+            "收购出售资产/股权",
+            "关联交易"
+          ],
+          "code": "601088",
+          "art_code": "AN202611161831753079",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611161831753079.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-14",
+          "title": "中国神华:中国神华2026年10月份主要运营数据公告",
+          "cat": "其他",
+          "cols": [
+            "月度经营情况"
+          ],
+          "code": "601088",
+          "art_code": "AN202611131831696517",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611131831696517.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-10",
+          "title": "中国神华:投资者关系活动记录表(2026年第三季度业绩说明会)",
+          "cat": "其他",
+          "cols": [
+            "调研活动"
+          ],
+          "code": "601088",
+          "art_code": "AN202611101831591711",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611101831591711.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-04",
+          "title": "中国神华:H股市场公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "601088",
+          "art_code": "AN202611031831368999",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611031831368999.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-24",
+          "title": "中国神华:中国神华关于第六届董事会第二十三次会议决议的公告",
+          "cat": "重大事项",
+          "cols": [
+            "董事会决议公告"
+          ],
+          "code": "601088",
+          "art_code": "AN202610231830847619",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610231830847619.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-24",
+          "title": "中国神华:中国神华关于拟注册发行债务融资工具和公司债券的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "601088",
+          "art_code": "AN202610231830847618",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610231830847618.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-24",
+          "title": "中国神华:中国神华2026年第三季度报告",
+          "cat": "财报",
+          "cols": [
+            "三季度报告全文"
+          ],
+          "code": "601088",
+          "art_code": "AN202610231830847616",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610231830847616.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-24",
+          "title": "中国神华:关于收购国能新疆煤制气有限公司50%股权暨关联交易的公告",
+          "cat": "重大事项",
+          "cols": [
+            "收购出售资产/股权",
+            "关联交易"
+          ],
+          "code": "601088",
+          "art_code": "AN202610231830847617",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610231830847617.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-23",
+          "title": "中国神华:中国神华关于举办2026年第三季度业绩说明会的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "601088",
+          "art_code": "AN202610221830803628",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610221830803628.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-16",
+          "title": "中国神华:中国神华2026年半年度权益分派实施公告",
+          "cat": "其他",
+          "cols": [
+            "分配方案实施"
+          ],
+          "code": "601088",
+          "art_code": "AN202610151830516830",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610151830516830.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-15",
+          "title": "中国神华:中国神华2026年9月份主要运营数据公告",
+          "cat": "其他",
+          "cols": [
+            "月度经营情况"
+          ],
+          "code": "601088",
+          "art_code": "AN202610141830465337",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610141830465337.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-10",
+          "title": "中国神华:中国神华关于总会计师、董事会秘书离任的公告",
+          "cat": "其他",
+          "cols": [
+            "高管人员任职变动"
+          ],
+          "code": "601088",
+          "art_code": "AN202610091830267828",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610091830267828.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-24",
+          "title": "中国神华:中国神华2026年第三次临时股东会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "分配方案决议公告",
+            "股东大会决议公告",
+            "高管人员任职变动"
+          ],
+          "code": "601088",
+          "art_code": "AN202609231829808557",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609231829808557.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-24",
+          "title": "中国神华:中国神华关于第六届董事会第二十二次会议决议的公告",
+          "cat": "重大事项",
+          "cols": [
+            "高管人员任职变动",
+            "董事会决议公告"
+          ],
+          "code": "601088",
+          "art_code": "AN202609231829808556",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609231829808556.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-24",
+          "title": "中国神华:北京市金杜律师事务所关于中国神华能源股份有限公司2026年第三次临时股东会的法律意见书",
+          "cat": "其他",
+          "cols": [
+            "法律意见书"
+          ],
+          "code": "601088",
+          "art_code": "AN202609231829808555",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609231829808555.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-24",
+          "title": "中国神华:中信证券股份有限公司关于中国神华能源股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易之部分限售股份解除限售上市流通的核查意见",
+          "cat": "重大事项",
+          "cols": [
+            "保荐/核查意见"
+          ],
+          "code": "601088",
+          "art_code": "AN202609231829808380",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609231829808380.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-24",
+          "title": "中国神华:中国神华关于发行股份及支付现金购买资产并募集配套资金暨关联交易之部分限售股解除限售上市流通的公告",
+          "cat": "重大事项",
+          "cols": [
+            "限售股份上市流通",
+            "关联交易"
+          ],
+          "code": "601088",
+          "art_code": "AN202609231829808381",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609231829808381.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-21",
+          "title": "中国神华:投资者关系活动记录表(2026年半年度业绩说明会)",
+          "cat": "其他",
+          "cols": [
+            "调研活动"
+          ],
+          "code": "601088",
+          "art_code": "AN202609211829718898",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609211829718898.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-17",
+          "title": "中国神华:中国神华关于变更办公地址的公告",
+          "cat": "其他",
+          "cols": [
+            "公司办公地址变更"
+          ],
+          "code": "601088",
+          "art_code": "AN202609161829464840",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609161829464840.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-16",
+          "title": "中国神华:中国神华2026年8月份主要运营数据公告",
+          "cat": "其他",
+          "cols": [
+            "月度经营情况"
+          ],
+          "code": "601088",
+          "art_code": "AN202609151829415987",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609151829415987.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-04",
+          "title": "中国神华:中国神华2026年第三次临时股东会会议资料",
+          "cat": "重大事项",
+          "cols": [
+            "股东大会资料"
+          ],
+          "code": "601088",
+          "art_code": "AN202609031828964734",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609031828964734.html",
+          "summary": ""
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-10-28",
+          "title": "公司信息更新报告：煤炭主业盈利稳定、煤化工业务弹性释放",
+          "org": "开源证券",
+          "rating": "买入",
+          "rating_change": 3,
+          "researcher": "王高展,王奕欣",
+          "eps": "2.87",
+          "pe": "17.2",
+          "aim": "",
+          "industry": "煤炭开采",
+          "info_code": "AP202610281831057580",
+          "url": "https://data.eastmoney.com/report/info/AP202610281831057580.html",
+          "summary": "归母净利润156.88亿元，同比+3.2%。"
+        },
+        {
+          "date": "2026-10-26",
+          "title": "营收净利双增，煤化工毛利改善",
+          "org": "山西证券",
+          "rating": "买入",
+          "rating_change": 3,
+          "researcher": "胡博,程俊杰",
+          "eps": "2.87",
+          "pe": "17.5",
+          "aim": "",
+          "industry": "煤炭开采",
+          "info_code": "AP202610261830922889",
+          "url": "https://data.eastmoney.com/report/info/AP202610261830922889.html",
+          "summary": "公司发布2026年三季报，前三季度实现营收2960.31亿元，同比增长9.0%，净利润444.03亿元，同比增长3.8%。"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "公司深度报告：煤炭航母并购加码，盈利向上高股息红利龙头",
+          "org": "开源证券",
+          "rating": "买入",
+          "rating_change": 3,
+          "researcher": "王高展,王奕欣",
+          "eps": "3.20",
+          "pe": "14.9",
+          "aim": "",
+          "industry": "煤炭开采",
+          "info_code": "AP202609231829780296",
+          "url": "https://data.eastmoney.com/report/info/AP202609231829780296.html",
+          "summary": "公司自产煤中电煤中长期合同销量占比84.69%，平滑煤价周期波动。"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "code": "600111",
+      "name": "北方稀土",
+      "ann": [
+        {
+          "date": "2026-11-05",
+          "title": "北方稀土:投资者关系活动记录表(2026年10月)",
+          "cat": "其他",
+          "cols": [
+            "调研活动"
+          ],
+          "code": "600111",
+          "art_code": "AN202611051831463259",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202611051831463259.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-30",
+          "title": "北方稀土:投资者关系活动记录表(2026年10月26日)",
+          "cat": "其他",
+          "cols": [
+            "调研活动"
+          ],
+          "code": "600111",
+          "art_code": "AN202610301831223141",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610301831223141.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-24",
+          "title": "北方稀土:北方稀土2026年第三季度报告",
+          "cat": "财报",
+          "cols": [
+            "三季度报告全文"
+          ],
+          "code": "600111",
+          "art_code": "AN202610231830838460",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610231830838460.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-24",
+          "title": "北方稀土:北方稀土第九届董事会第十七次会议决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "董事会决议公告"
+          ],
+          "code": "600111",
+          "art_code": "AN202610231830838458",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610231830838458.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-24",
+          "title": "北方稀土:北方稀土会计政策变更公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600111",
+          "art_code": "AN202610231830838459",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610231830838459.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-17",
+          "title": "北方稀土:北方稀土关于召开2026年第三季度业绩说明会的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600111",
+          "art_code": "AN202610161830607243",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610161830607243.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-13",
+          "title": "北方稀土:北方稀土2026年前三季度业绩预增公告",
+          "cat": "财报",
+          "cols": [
+            "业绩预告"
+          ],
+          "code": "600111",
+          "art_code": "AN202610121830365585",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610121830365585.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-10",
+          "title": "北方稀土:北方稀土关于2026年第四季度稀土精矿交易价格的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600111",
+          "art_code": "AN202610091830268016",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610091830268016.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-19",
+          "title": "北方稀土:北方稀土第九届董事会第十六次会议决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "高管人员任职变动",
+            "董事会决议公告"
+          ],
+          "code": "600111",
+          "art_code": "AN202609181829614726",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202609181829614726.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-08",
+          "title": "北方稀土:投资者关系活动记录表(2026年8月)",
+          "cat": "其他",
+          "cols": [
+            "调研活动"
+          ],
+          "code": "600111",
+          "art_code": "AN202609081829127922",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202609081829127922.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-04",
+          "title": "北方稀土:投资者关系活动记录表(2026年8月28日)",
+          "cat": "其他",
+          "cols": [
+            "调研活动"
+          ],
+          "code": "600111",
+          "art_code": "AN202609041829016078",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202609041829016078.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-20",
+          "title": "北方稀土:包钢集团财务有限责任公司风险持续评估报告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600111",
+          "art_code": "AN202608191828159806",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159806.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-20",
+          "title": "北方稀土:北方稀土2026年半年度报告摘要",
+          "cat": "财报",
+          "cols": [
+            "半年度报告摘要"
+          ],
+          "code": "600111",
+          "art_code": "AN202608191828159804",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159804.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-20",
+          "title": "北方稀土:北方稀土第九届董事会第十五次会议决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "高管人员任职变动",
+            "董事会决议公告"
+          ],
+          "code": "600111",
+          "art_code": "AN202608191828159808",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159808.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-20",
+          "title": "北方稀土:北方稀土董事会秘书工作规则(2026年8月修订)",
+          "cat": "其他",
+          "cols": [
+            "议事规则/实施细则"
+          ],
+          "code": "600111",
+          "art_code": "AN202608191828159807",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159807.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-20",
+          "title": "北方稀土:北方稀土关于召开2026年半年度业绩说明会的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600111",
+          "art_code": "AN202608191828159818",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159818.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-20",
+          "title": "北方稀土:北方稀土2026年半年度报告全文",
+          "cat": "财报",
+          "cols": [
+            "半年度报告全文"
+          ],
+          "code": "600111",
+          "art_code": "AN202608191828159811",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159811.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-20",
+          "title": "北方稀土:北方稀土独立董事2026年第二次专门会议决议",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600111",
+          "art_code": "AN202608191828159814",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159814.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-08-10",
+          "title": "北方稀土:投资者关系活动记录表(2026年7月)",
+          "cat": "其他",
+          "cols": [
+            "调研活动"
+          ],
+          "code": "600111",
+          "art_code": "AN202608101827805298",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608101827805298.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-21",
+          "title": "北方稀土:投资者关系活动记录表(2026年6月)",
+          "cat": "其他",
+          "cols": [
+            "调研活动"
+          ],
+          "code": "600111",
+          "art_code": "AN202607211827206885",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202607211827206885.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-15",
+          "title": "北方稀土:北方稀土2026年半年度业绩预增公告",
+          "cat": "财报",
+          "cols": [
+            "业绩预告"
+          ],
+          "code": "600111",
+          "art_code": "AN202607141826956359",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202607141826956359.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-10",
+          "title": "北方稀土:北方稀土关于2026年第三季度稀土精矿交易价格的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600111",
+          "art_code": "AN202607091826843576",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202607091826843576.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-10",
+          "title": "北方稀土:北方稀土高级管理人员离任公告",
+          "cat": "其他",
+          "cols": [
+            "高管人员任职变动"
+          ],
+          "code": "600111",
+          "art_code": "AN202607091826843580",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202607091826843580.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-09",
+          "title": "北方稀土:北方稀土2026年第一次临时股东会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "股东大会决议公告"
+          ],
+          "code": "600111",
+          "art_code": "AN202607081826820833",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202607081826820833.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-09",
+          "title": "北方稀土:北方稀土董事及高级管理人员薪酬管理办法",
+          "cat": "其他",
+          "cols": [
+            "管理办法/制度"
+          ],
+          "code": "600111",
+          "art_code": "AN202607081826820830",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202607081826820830.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-07-09",
+          "title": "北方稀土:北方稀土2026年第一次临时股东会法律意见书",
+          "cat": "其他",
+          "cols": [
+            "法律意见书"
+          ],
+          "code": "600111",
+          "art_code": "AN202607081826820832",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202607081826820832.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-06-24",
+          "title": "北方稀土:北方稀土2026年第一次临时股东会会议资料",
+          "cat": "重大事项",
+          "cols": [
+            "股东大会资料"
+          ],
+          "code": "600111",
+          "art_code": "AN202606231823776932",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202606231823776932.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-06-23",
+          "title": "北方稀土:北方稀土第九届董事会第十四次会议决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "高管人员任职变动",
+            "董事会决议公告"
+          ],
+          "code": "600111",
+          "art_code": "AN202606221823743600",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202606221823743600.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-06-23",
+          "title": "北方稀土:北方稀土关于召开2026年第一次临时股东会的通知",
+          "cat": "重大事项",
+          "cols": [
+            "召开股东大会通知"
+          ],
+          "code": "600111",
+          "art_code": "AN202606221823743602",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202606221823743602.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-06-23",
+          "title": "北方稀土:北方稀土2025年度可持续发展报告(英文版)",
+          "cat": "其他",
+          "cols": [
+            "ESG公告"
+          ],
+          "code": "600111",
+          "art_code": "AN202606221823743331",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202606221823743331.html",
+          "summary": ""
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-10-25",
+          "title": "业绩超预期，看好稀土景气延续",
+          "org": "国金证券",
+          "rating": "买入",
+          "rating_change": 3,
+          "researcher": "吴晋恺,王钦扬",
+          "eps": "1.48",
+          "pe": "24.7",
+          "aim": "",
+          "industry": "小金属",
+          "info_code": "AP202610251830892643",
+          "url": "https://data.eastmoney.com/report/info/AP202610251830892643.html",
+          "summary": "预计公司2026-2028年营收分别为562.9/640.8/719.3亿元，实现归母净利润分别为53.5/65.7/72.4亿元，EPS分别为1.48/1.82/2.00元，对应PE分别为25/20/18倍，维持“买入”评级。"
+        },
+        {
+          "date": "2026-10-07",
+          "title": "北方稀土深度研究报告：依托白云鄂博资源禀赋的轻稀土龙头，量价齐升业绩再创新高",
+          "org": "北京智研科信咨询",
+          "rating": "",
+          "rating_change": "",
+          "researcher": "",
+          "eps": "",
+          "pe": "",
+          "aim": "",
+          "industry": "小金属",
+          "info_code": "AP202610061830166259",
+          "url": "https://data.eastmoney.com/report/info/AP202610061830166259.html",
+          "summary": "包钢（集团）公司自2021年以来持股比例稳定在36.84%—38.03%区间，股权结构清晰稳定。"
+        },
+        {
+          "date": "2026-08-20",
+          "title": "业绩符合预期，看好价格中枢上行",
+          "org": "国金证券",
+          "rating": "买入",
+          "rating_change": 3,
+          "researcher": "吴晋恺,王钦扬",
+          "eps": "1.44",
+          "pe": "28.6",
+          "aim": "",
+          "industry": "小金属",
+          "info_code": "AP202608201828191946",
+          "url": "https://data.eastmoney.com/report/info/AP202608201828191946.html",
+          "summary": "预计公司2026-2028年营收分别为537.3/615.7/702.8亿元，实现归母净利润分别为51.9/64.1/71.4亿元，EPS分别为1.44/1.77/1.98元，对应PE分别为28.6/23.1/20.8倍，维持“买入”评级。"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "code": "688825",
+      "name": "长鑫科技",
+      "ann": [
+        {
+          "date": "2026-12-16",
+          "title": "长鑫科技:关于以集中竞价交易方式回购公司股份的回购报告书",
+          "cat": "重大事项",
+          "cols": [
+            "回购报告书"
+          ],
+          "code": "688825",
+          "art_code": "AN202612151832749741",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202612151832749741.html",
+          "summary": "● 相关股东是否存在减持计划：截至董事会做出回购股份决议之日，公司董事、高级管理人员、本次回购提议人、持股 5%以上股东及其一致行动人在未来 3 个月、未来 6 个月内均不存在减持公司股份计划。"
+        },
+        {
+          "date": "2026-12-16",
+          "title": "长鑫科技:关于回购股份部分用于注销并减少注册资本暨通知债权人的公告",
+          "cat": "重大事项",
+          "cols": [
+            "公司注册资本变更",
+            "通知债权人公告"
+          ],
+          "code": "688825",
+          "art_code": "AN202612151832749740",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202612151832749740.html",
+          "summary": "其中，用于股权激励或员工持股计划的回购金额不低于人民币50,000万元（含），不超过人民币100,000万元（含）。"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "长鑫科技:2026年第三次临时股东会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "股东大会决议公告"
+          ],
+          "code": "688825",
+          "art_code": "AN202612091832530760",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202612091832530760.html",
+          "summary": "1、 公司在任董事11人，列席11人。"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "长鑫科技:上海市锦天城律师事务所关于长鑫科技集团股份有限公司2026年第三次临时股东会之法律意见书",
+          "cat": "其他",
+          "cols": [
+            "法律意见书"
+          ],
+          "code": "688825",
+          "art_code": "AN202612091832530759",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202612091832530759.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-12-05",
+          "title": "长鑫科技:关于回购股份事项前十名股东和前十名无限售条件股东持股情况公告",
+          "cat": "重大事项",
+          "cols": [
+            "回购进展情况"
+          ],
+          "code": "688825",
+          "art_code": "AN202612041832390056",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202612041832390056.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-25",
+          "title": "长鑫科技:关于回购股份事项前十名股东和前十名无限售条件股东持股情况公告",
+          "cat": "重大事项",
+          "cols": [
+            "回购进展情况"
+          ],
+          "code": "688825",
+          "art_code": "AN202611241831998054",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202611241831998054.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-20",
+          "title": "长鑫科技:2026年第三次临时股东会会议资料",
+          "cat": "重大事项",
+          "cols": [
+            "股东大会资料"
+          ],
+          "code": "688825",
+          "art_code": "AN202611191831865696",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202611191831865696.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-20",
+          "title": "长鑫科技:第二届董事会第九次会议决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "董事会决议公告"
+          ],
+          "code": "688825",
+          "art_code": "AN202611191831865690",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202611191831865690.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-20",
+          "title": "长鑫科技:关于调整以集中竞价交易方式回购公司股份方案的公告",
+          "cat": "重大事项",
+          "cols": [
+            "回购方案修订"
+          ],
+          "code": "688825",
+          "art_code": "AN202611191831865688",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202611191831865688.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-20",
+          "title": "长鑫科技:关于召开2026年第三次临时股东会的通知",
+          "cat": "重大事项",
+          "cols": [
+            "召开股东大会通知"
+          ],
+          "code": "688825",
+          "art_code": "AN202611191831865687",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202611191831865687.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-11-04",
+          "title": "长鑫科技:关于收到公司董事长提议增加回购股份金额的提示性公告",
+          "cat": "重大事项",
+          "cols": [
+            "回购预案"
+          ],
+          "code": "688825",
+          "art_code": "AN202611041831390148",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202611041831390148.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "长鑫科技:长鑫科技集团股份有限公司2026年10月30日投资者关系活动记录表",
+          "cat": "其他",
+          "cols": [
+            "调研活动"
+          ],
+          "code": "688825",
+          "art_code": "AN202610311831279285",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610311831279285.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "长鑫科技:关于开立及调整募集资金专户并签署募集资金专户存储三方监管协议及补充协议的公告",
+          "cat": "其他",
+          "cols": [
+            "签订协议",
+            "募集资金使用情况报告"
+          ],
+          "code": "688825",
+          "art_code": "AN202610301831244651",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610301831244651.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "长鑫科技:2026年第三季度报告",
+          "cat": "财报",
+          "cols": [
+            "三季度报告全文"
+          ],
+          "code": "688825",
+          "art_code": "AN202610301831244648",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610301831244648.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "长鑫科技:第二届董事会第八次会议决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "董事会决议公告"
+          ],
+          "code": "688825",
+          "art_code": "AN202610301831244650",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610301831244650.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "长鑫科技:关于召开2026年第三季度业绩说明会的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "688825",
+          "art_code": "AN202610301831244652",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610301831244652.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "长鑫科技:关于2026年前三季度计提资产减值准备的公告",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "688825",
+          "art_code": "AN202610301831244653",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610301831244653.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-31",
+          "title": "长鑫科技:关于以集中竞价交易方式回购公司股份方案的公告",
+          "cat": "重大事项",
+          "cols": [
+            "回购预案"
+          ],
+          "code": "688825",
+          "art_code": "AN202610301831244649",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610301831244649.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-20",
+          "title": "长鑫科技:上海市锦天城律师事务所关于长鑫科技集团股份有限公司2026年第二次临时股东会之法律意见书",
+          "cat": "其他",
+          "cols": [
+            "法律意见书"
+          ],
+          "code": "688825",
+          "art_code": "AN202610191830690170",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610191830690170.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-20",
+          "title": "长鑫科技:2026年第二次临时股东会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "股东大会决议公告"
+          ],
+          "code": "688825",
+          "art_code": "AN202610191830690169",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610191830690169.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-17",
+          "title": "长鑫科技:2026年前三季度业绩预告的自愿性披露公告",
+          "cat": "财报",
+          "cols": [
+            "业绩预告"
+          ],
+          "code": "688825",
+          "art_code": "AN202610161830624059",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610161830624059.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-17",
+          "title": "长鑫科技:关于收到公司董事长提议回购公司股份的提示性公告",
+          "cat": "重大事项",
+          "cols": [
+            "回购预案"
+          ],
+          "code": "688825",
+          "art_code": "AN202610161830624058",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610161830624058.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-10-13",
+          "title": "长鑫科技:2026年第二次临时股东会会议资料",
+          "cat": "重大事项",
+          "cols": [
+            "股东大会资料"
+          ],
+          "code": "688825",
+          "art_code": "AN202610121830369185",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610121830369185.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-29",
+          "title": "长鑫科技:长鑫科技集团股份有限公司章程",
+          "cat": "其他",
+          "cols": [
+            "公司章程"
+          ],
+          "code": "688825",
+          "art_code": "AN202609281829967650",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967650.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-29",
+          "title": "长鑫科技:防范控股股东、实际控制人及其关联方资金占用管理制度",
+          "cat": "其他",
+          "cols": [
+            "管理办法/制度"
+          ],
+          "code": "688825",
+          "art_code": "AN202609281829967668",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967668.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-29",
+          "title": "长鑫科技:关于使用募集资金置换预先投入募投项目及已支付发行费用的自筹资金的公告",
+          "cat": "其他",
+          "cols": [
+            "募集资金使用情况报告"
+          ],
+          "code": "688825",
+          "art_code": "AN202609281829967665",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967665.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-29",
+          "title": "长鑫科技:关于召开2026年第二次临时股东会的通知",
+          "cat": "重大事项",
+          "cols": [
+            "召开股东大会通知"
+          ],
+          "code": "688825",
+          "art_code": "AN202609281829967654",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967654.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-29",
+          "title": "长鑫科技:中国国际金融股份有限公司、中信建投证券股份有限公司关于长鑫科技集团股份有限公司使用部分超募资金投资建设新项目的核查意见",
+          "cat": "其他",
+          "cols": [
+            "保荐/核查意见"
+          ],
+          "code": "688825",
+          "art_code": "AN202609281829967656",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967656.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-29",
+          "title": "长鑫科技:对外投资管理制度",
+          "cat": "其他",
+          "cols": [
+            "管理办法/制度"
+          ],
+          "code": "688825",
+          "art_code": "AN202609281829967651",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967651.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-09-29",
+          "title": "长鑫科技:独立董事工作制度",
+          "cat": "其他",
+          "cols": [
+            "管理办法/制度"
+          ],
+          "code": "688825",
+          "art_code": "AN202609281829967657",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967657.html",
+          "summary": ""
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-11-26",
+          "title": "4F2架构进展显著，高端存储产品持续迭代",
+          "org": "太平洋",
+          "rating": "买入",
+          "rating_change": 2,
+          "researcher": "张世杰,李珏晗",
+          "eps": "2.95",
+          "pe": "12.2",
+          "aim": "",
+          "industry": "半导体",
+          "info_code": "AP202611261832054151",
+          "url": "https://data.eastmoney.com/report/info/AP202611261832054151.html",
+          "summary": "归母净利润544.35亿元，环比增长19.38%。"
+        },
+        {
+          "date": "2026-11-13",
+          "title": "长鑫科技：业绩持续提升，中国芯闪耀存储超级周期",
+          "org": "华安证券",
+          "rating": "买入",
+          "rating_change": 3,
+          "researcher": "李美贤,李元晨",
+          "eps": "2.89",
+          "pe": "14.2",
+          "aim": "",
+          "industry": "半导体",
+          "info_code": "AP202611131831683611",
+          "url": "https://data.eastmoney.com/report/info/AP202611131831683611.html",
+          "summary": "归母净利润1611.84、1936.47、2053.24亿元有所上调，对应的EPS分别为2.89、3.19、3.51元，对应2026年11月12日收盘价PE分别为14.20、12.85、11.68倍。"
+        },
+        {
+          "date": "2026-11-09",
+          "title": "制程节点及产品结构优化，国产替代空间广阔",
+          "org": "山西证券",
+          "rating": "增持",
+          "rating_change": 2,
+          "researcher": "张天,李明阳",
+          "eps": "3.04",
+          "pe": "14.5",
+          "aim": "",
+          "industry": "半导体",
+          "info_code": "AP202611091831547377",
+          "url": "https://data.eastmoney.com/report/info/AP202611091831547377.html",
+          "summary": "其中26Q3单季度实现营业收入约1187.14亿元，同比增长613.18%，归母净利润544.35亿元，同比扭亏，环比增长3.01%。"
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "commodities": [
+    {
+      "sym": "BZ=F",
+      "name": "Brent原油",
+      "unit": "USD/桶",
+      "rel": "600938",
+      "price": 87.44,
+      "day": -2.48,
+      "week": 3.15,
+      "month": -4.9,
+      "rank": 8.3,
+      "trend": "下行",
+      "source": "network",
+      "data_date": ""
+    },
+    {
+      "sym": "GC=F",
+      "name": "COMEX黄金",
+      "unit": "USD/盎司",
+      "rel": "601899",
+      "price": 3692.5,
+      "day": -1.13,
+      "week": -1.37,
+      "month": -1.32,
+      "rank": 20.0,
+      "trend": "上行",
+      "source": "network",
+      "data_date": ""
+    },
+    {
+      "sym": "HG=F",
+      "name": "COMEX铜",
+      "unit": "USD/磅",
+      "rel": "601899",
+      "price": 5.455,
+      "day": 0.81,
+      "week": 1.22,
+      "month": -3.62,
+      "rank": 13.3,
+      "trend": "上行",
+      "source": "network",
+      "data_date": ""
+    },
+    {
+      "sym": "NG=F",
+      "name": "NYMEX天然气",
+      "unit": "USD/MMBtu",
+      "rel": "600900",
+      "price": 3.63,
+      "day": 0.64,
+      "week": -8.59,
+      "month": 7.65,
+      "rank": 88.3,
+      "trend": "上行",
+      "source": "network",
+      "data_date": ""
+    },
+    {
+      "sym": "CSI-COAL",
+      "name": "中证煤炭指数",
+      "unit": "点",
+      "rel": "601088",
+      "price": 2293.66,
+      "day": -0.55,
+      "week": 3.69,
+      "month": 3.04,
+      "rank": 61.7,
+      "trend": "上行",
+      "source": "新浪财经",
+      "data_date": "2026-12-17"
+    }
+  ],
+  "news": [
+    {
+      "time": "2026-12-18 13:56",
+      "title": "花旗：将华润啤酒加入30天短期上行观察 目标价30.5港元",
+      "summary": "",
+      "matched": [
+        "白酒"
+      ],
+      "url": "https://finance.eastmoney.com/a/202612183958945163.html"
+    },
+    {
+      "time": "2026-12-18 13:46",
+      "title": "大摩：A股情绪指标回升 料周期谷底已过 更持久升势料由明年次季起出现",
+      "summary": "加权MSASI一个月移动平均上升1个百分点至17%。",
+      "matched": [
+        "A股"
+      ],
+      "url": "https://finance.eastmoney.com/a/202612183958937915.html"
+    },
+    {
+      "time": "2026-12-18 13:29",
+      "title": "创业板指跌逾1% 下跌个股近4000只",
+      "summary": "算力硬件、机器人、房地产、光伏等方向跌幅居前，沪深京三市下跌个股近4000只。",
+      "matched": [
+        "沪指"
+      ],
+      "url": "https://finance.eastmoney.com/a/202612183958922335.html"
+    },
+    {
+      "time": "2026-12-18 13:19",
+      "title": "胜科工业与美光科技签署至多700兆瓦供电协议",
+      "summary": "",
+      "matched": [
+        "电力"
+      ],
+      "url": "https://finance.eastmoney.com/a/202612183958917196.html"
+    },
+    {
+      "time": "2026-12-18 13:17",
+      "title": "中新网评：WPS，对诈骗不设防？",
+      "summary": "【中新网评：WPS，对诈骗不设防？",
+      "matched": [
+        "银行"
+      ],
+      "url": "https://finance.eastmoney.com/a/202612183958911926.html"
+    },
+    {
+      "time": "2026-12-18 13:07",
+      "title": "摩根大通、美国银行将加入日本国有贷款机构 共同为纽约州格芯半导体工厂建设项目提供融资",
+      "summary": "",
+      "matched": [
+        "银行"
+      ],
+      "url": "https://finance.eastmoney.com/a/202612183958909392.html"
+    },
+    {
+      "time": "2026-12-18 13:02",
+      "title": "AI加剧加密安全风险 摩根大通力争2027年7月前推进后量子加密落地",
+      "summary": "",
+      "matched": [
+        "银行"
+      ],
+      "url": "https://finance.eastmoney.com/a/202612183958906925.html"
+    },
+    {
+      "time": "2026-12-18 12:43",
+      "title": "“3个月定存年化2.2%”？高息揽储再现社交平台",
+      "summary": "【“3个月定存年化2.2%”？",
+      "matched": [
+        "银行"
+      ],
+      "url": "https://bank.eastmoney.com/a/202612183958595675.html"
+    },
+    {
+      "time": "2026-12-18 12:39",
+      "title": "花旗：降三星电子目标价至30万韩元 仍维持“买入”评级",
+      "summary": "该行将2027年经营溢利预测下调10%，并把目标价由35万韩元降至30万韩元。",
+      "matched": [
+        "存储"
+      ],
+      "url": "https://stock.eastmoney.com/a/202612183958903829.html"
+    },
+    {
+      "time": "2026-12-18 12:31",
+      "title": "五粮液重点处理好三大关系：厂商协同、投放动销、产品结构",
+      "summary": "二是处理好投放动销的关系，加力统筹量价平衡，动态调整投放计划，让认真做好市场的商家获得合理回报。",
+      "matched": [
+        "五粮液"
+      ],
+      "url": "https://finance.eastmoney.com/a/202612183958902673.html"
+    }
+  ],
+  "errors": [],
+  "qinhuangdao_coal": {
+    "name": "秦皇岛Q5500动力煤",
+    "price": 1036.0,
+    "unit": "元/吨",
+    "date": "2026-12-16",
+    "summary": "12月16日秦皇岛市场5500大卡动力煤（S0.4、Mt15）港口平仓价现汇含税报1036元/吨，价格持稳运行。12月以来煤价延续小幅上行态势，由12月1日的1016元/吨逐步升至1036元/吨，期间12月4日至8日持平于1016元/吨，此后连续走高。11月下旬价格在1004至1023元/吨区间波动，11月24日触及阶段低点1004元/吨后震荡回升。整体来看，秦皇岛5500动力煤价格近期保持稳中偏强走势。",
+    "source": "Mysteel公开智能摘要",
+    "url": "https://list1.m.mysteel.com/zhishi/qhd5500dlmjgzxxqyd.html",
+    "history": [
+      {
+        "date": "2026-11-24",
+        "price": 1004.0
+      },
+      {
+        "date": "2026-12-01",
+        "price": 1016.0
+      },
+      {
+        "date": "2026-12-04",
+        "price": 1016.0
+      },
+      {
+        "date": "2026-12-05",
+        "price": 1016.0
+      },
+      {
+        "date": "2026-12-06",
+        "price": 1016.0
+      },
+      {
+        "date": "2026-12-07",
+        "price": 1016.0
+      },
+      {
+        "date": "2026-12-08",
+        "price": 1016.0
+      },
+      {
+        "date": "2026-12-16",
+        "price": 1036.0
+      }
+    ]
+  },
+  "news_total": 60
+}
