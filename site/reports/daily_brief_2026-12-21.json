@@ -1,11 +1,35 @@
 {
-  "date": "2026-12-14",
-  "generated": "2026-12-14 14:07",
+  "date": "2026-12-21",
+  "generated": "2026-12-21 06:20",
   "stocks": [
     {
       "code": "600941",
       "name": "中国移动",
       "ann": [
+        {
+          "date": "2026-12-19",
+          "title": "中国移动:关于中国移动通信集团财务有限公司签署《金融服务协议之补充协议》并调整关联交易预计金额上限的公告",
+          "cat": "重大事项",
+          "cols": [
+            "签订协议"
+          ],
+          "code": "600941",
+          "art_code": "AN202612181832879640",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202612181832879640.html",
+          "summary": "整中国移动通信集团财务有限公司金融服务交易上限的议案》，批准中移财务公司与中国移动通信集团签署补充协议，调整 2026 年度、2027 年度存款业务的日常关联交易预计金额上限。"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "中国移动:独立非执行董事的独立意见",
+          "cat": "其他",
+          "cols": [
+            "专项说明/独立意见"
+          ],
+          "code": "600941",
+          "art_code": "AN202612181832879641",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202612181832879641.html",
+          "summary": ""
+        },
         {
           "date": "2026-12-05",
           "title": "中国移动:翌日披露报表",
@@ -13,7 +37,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202612041832386498.html"
+          "code": "600941",
+          "art_code": "AN202612041832386498",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202612041832386498.html",
+          "summary": ""
         },
         {
           "date": "2026-12-05",
@@ -22,7 +49,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202612041832386499.html"
+          "code": "600941",
+          "art_code": "AN202612041832386499",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202612041832386499.html",
+          "summary": ""
         },
         {
           "date": "2026-12-05",
@@ -31,7 +61,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202612041832386492.html"
+          "code": "600941",
+          "art_code": "AN202612041832386492",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202612041832386492.html",
+          "summary": "公司 2026 年第三季度报告。"
         },
         {
           "date": "2026-11-21",
@@ -40,7 +73,10 @@
           "cols": [
             "专项说明/独立意见"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902679.html"
+          "code": "600941",
+          "art_code": "AN202611201831902679",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902679.html",
+          "summary": ""
         },
         {
           "date": "2026-11-21",
@@ -49,7 +85,10 @@
           "cols": [
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902677.html"
+          "code": "600941",
+          "art_code": "AN202611201831902677",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902677.html",
+          "summary": "具体内容详见公司同日于上海证券交易所网站（www.sse.com.cn）披露的《中国移动有限公司关于调整日常关联交易预计金额上限并预计 2027 年度日常关联交易上限的公告》。"
         },
         {
           "date": "2026-11-21",
@@ -58,7 +97,10 @@
           "cols": [
             "关联交易"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902680.html"
+          "code": "600941",
+          "art_code": "AN202611201831902680",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902680.html",
+          "summary": ""
         },
         {
           "date": "2026-11-21",
@@ -67,7 +109,10 @@
           "cols": [
             "专项说明/独立意见"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902678.html"
+          "code": "600941",
+          "art_code": "AN202611201831902678",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902678.html",
+          "summary": ""
         },
         {
           "date": "2026-11-21",
@@ -76,7 +121,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902676.html"
+          "code": "600941",
+          "art_code": "AN202611201831902676",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202611201831902676.html",
+          "summary": ""
         },
         {
           "date": "2026-11-06",
@@ -85,7 +133,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202611051831454359.html"
+          "code": "600941",
+          "art_code": "AN202611051831454359",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202611051831454359.html",
+          "summary": ""
         },
         {
           "date": "2026-10-21",
@@ -94,7 +145,10 @@
           "cols": [
             "三季度报告全文"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202610201830723567.html"
+          "code": "600941",
+          "art_code": "AN202610201830723567",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202610201830723567.html",
+          "summary": ""
         },
         {
           "date": "2026-10-21",
@@ -103,7 +157,10 @@
           "cols": [
             "月度经营情况"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202610201830723568.html"
+          "code": "600941",
+          "art_code": "AN202610201830723568",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202610201830723568.html",
+          "summary": ""
         },
         {
           "date": "2026-10-08",
@@ -112,7 +169,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202610071830186438.html"
+          "code": "600941",
+          "art_code": "AN202610071830186438",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202610071830186438.html",
+          "summary": ""
         },
         {
           "date": "2026-09-21",
@@ -121,7 +181,10 @@
           "cols": [
             "分配方案实施"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202609201829667502.html"
+          "code": "600941",
+          "art_code": "AN202609201829667502",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202609201829667502.html",
+          "summary": ""
         },
         {
           "date": "2026-09-03",
@@ -130,7 +193,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202609021828927611.html"
+          "code": "600941",
+          "art_code": "AN202609021828927611",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202609021828927611.html",
+          "summary": ""
         },
         {
           "date": "2026-08-14",
@@ -139,7 +205,10 @@
           "cols": [
             "分配预案"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608131827943228.html"
+          "code": "600941",
+          "art_code": "AN202608131827943228",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608131827943228.html",
+          "summary": ""
         },
         {
           "date": "2026-08-14",
@@ -148,7 +217,10 @@
           "cols": [
             "半年度报告全文"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608131827943229.html"
+          "code": "600941",
+          "art_code": "AN202608131827943229",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608131827943229.html",
+          "summary": ""
         },
         {
           "date": "2026-08-14",
@@ -157,7 +229,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608131827943227.html"
+          "code": "600941",
+          "art_code": "AN202608131827943227",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608131827943227.html",
+          "summary": ""
         },
         {
           "date": "2026-08-14",
@@ -166,7 +241,10 @@
           "cols": [
             "半年度报告摘要"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608131827943232.html"
+          "code": "600941",
+          "art_code": "AN202608131827943232",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608131827943232.html",
+          "summary": ""
         },
         {
           "date": "2026-08-14",
@@ -176,7 +254,10 @@
             "分配预案",
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608131827943231.html"
+          "code": "600941",
+          "art_code": "AN202608131827943231",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608131827943231.html",
+          "summary": ""
         },
         {
           "date": "2026-08-14",
@@ -185,7 +266,10 @@
           "cols": [
             "月度经营情况"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608131827943230.html"
+          "code": "600941",
+          "art_code": "AN202608131827943230",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608131827943230.html",
+          "summary": ""
         },
         {
           "date": "2026-08-05",
@@ -194,7 +278,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608041827623034.html"
+          "code": "600941",
+          "art_code": "AN202608041827623034",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608041827623034.html",
+          "summary": ""
         },
         {
           "date": "2026-08-04",
@@ -203,7 +290,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608031827586188.html"
+          "code": "600941",
+          "art_code": "AN202608031827586188",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608031827586188.html",
+          "summary": ""
         },
         {
           "date": "2026-08-04",
@@ -212,7 +302,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608031827585715.html"
+          "code": "600941",
+          "art_code": "AN202608031827585715",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202608031827585715.html",
+          "summary": ""
         },
         {
           "date": "2026-07-04",
@@ -221,7 +314,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202607031826699552.html"
+          "code": "600941",
+          "art_code": "AN202607031826699552",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202607031826699552.html",
+          "summary": ""
         },
         {
           "date": "2026-06-25",
@@ -230,7 +326,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202606241823813986.html"
+          "code": "600941",
+          "art_code": "AN202606241823813986",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202606241823813986.html",
+          "summary": ""
         },
         {
           "date": "2026-06-25",
@@ -239,7 +338,10 @@
           "cols": [
             "高管人员任职变动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202606241823810696.html"
+          "code": "600941",
+          "art_code": "AN202606241823810696",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202606241823810696.html",
+          "summary": ""
         },
         {
           "date": "2026-06-17",
@@ -248,7 +350,10 @@
           "cols": [
             "高管人员任职变动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202606161823604643.html"
+          "code": "600941",
+          "art_code": "AN202606161823604643",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202606161823604643.html",
+          "summary": ""
         },
         {
           "date": "2026-06-17",
@@ -257,25 +362,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202606161823604640.html"
-        },
-        {
-          "date": "2026-06-05",
-          "title": "中国移动:月报表",
-          "cat": "其他",
-          "cols": [
-            "其他"
-          ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202606041823248741.html"
-        },
-        {
-          "date": "2026-05-29",
-          "title": "中国移动:2025年末期利润分派A股实施公告",
-          "cat": "其他",
-          "cols": [
-            "分配方案实施"
-          ],
-          "url": "https://data.eastmoney.com/notices/detail/600941/AN202605281822951440.html"
+          "code": "600941",
+          "art_code": "AN202606161823604640",
+          "url": "https://data.eastmoney.com/notices/detail/600941/AN202606161823604640.html",
+          "summary": ""
         }
       ],
       "reports": [
@@ -290,7 +380,9 @@
           "pe": "15.9",
           "aim": "",
           "industry": "通信服务",
-          "url": "https://data.eastmoney.com/report/info/AP202610221830805558.html"
+          "info_code": "AP202610221830805558",
+          "url": "https://data.eastmoney.com/report/info/AP202610221830805558.html",
+          "summary": "2026年前三季度，营收7802.95亿元（-1.81%），归母净利润1061.98亿元（-7.94%），销售毛利率29.10%，同比下降1.99个百分点。"
         },
         {
           "date": "2026-10-21",
@@ -303,7 +395,9 @@
           "pe": "16.8",
           "aim": "",
           "industry": "通信服务",
-          "url": "https://data.eastmoney.com/report/info/AP202610211830761662.html"
+          "info_code": "AP202610211830761662",
+          "url": "https://data.eastmoney.com/report/info/AP202610211830761662.html",
+          "summary": "我们预计2026/2027/2028年公司营业收入分别为10399.18/10759.68/11142.82亿元，归母净利润为1314.01/1345.52/1415.39亿元，公司股票现价对应PE估值为16.80/16.41/15.60倍，维持“买入”评级。"
         },
         {
           "date": "2026-08-15",
@@ -316,7 +410,9 @@
           "pe": "15.4",
           "aim": "",
           "industry": "通信服务",
-          "url": "https://data.eastmoney.com/report/info/AP202608151828019024.html"
+          "info_code": "AP202608151828019024",
+          "url": "https://data.eastmoney.com/report/info/AP202608151828019024.html",
+          "summary": "我们预计2026/2027/2028年公司营业收入分别为10,422.15/10,782.89/11,166.26亿元，归母净利润为1,349.39/1,363.57/1,434.68亿元，公司股票现价对应PE估值为PE为15.45/15.29/14.53倍，维持“买入”评级。"
         }
       ],
       "errors": []
@@ -332,7 +428,10 @@
           "cols": [
             "法律意见书"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202612111832631825.html"
+          "code": "600938",
+          "art_code": "AN202612111832631825",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202612111832631825.html",
+          "summary": ""
         },
         {
           "date": "2026-12-12",
@@ -341,7 +440,10 @@
           "cols": [
             "股东/实际控制人股份增持"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202612111832631824.html"
+          "code": "600938",
+          "art_code": "AN202612111832631824",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202612111832631824.html",
+          "summary": "中国海油集团合计增持金额人民币 2,010,359,210.11 元（不含税费），已超过本次增持计划的金额下限，本次增持计划实施完毕。"
         },
         {
           "date": "2026-12-03",
@@ -351,7 +453,10 @@
             "高管人员任职变动",
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202612021832302602.html"
+          "code": "600938",
+          "art_code": "AN202612021832302602",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202612021832302602.html",
+          "summary": "议方式召开 2026 年第八次董事会。"
         },
         {
           "date": "2026-10-31",
@@ -360,7 +465,10 @@
           "cols": [
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610301831241525.html"
+          "code": "600938",
+          "art_code": "AN202610301831241525",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610301831241525.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -369,7 +477,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610301831241537.html"
+          "code": "600938",
+          "art_code": "AN202610301831241537",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610301831241537.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -378,7 +489,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610301831241530.html"
+          "code": "600938",
+          "art_code": "AN202610301831241530",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610301831241530.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -387,7 +501,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610301831241532.html"
+          "code": "600938",
+          "art_code": "AN202610301831241532",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610301831241532.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -396,7 +513,10 @@
           "cols": [
             "三季度报告全文"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610301831241524.html"
+          "code": "600938",
+          "art_code": "AN202610301831241524",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610301831241524.html",
+          "summary": ""
         },
         {
           "date": "2026-10-24",
@@ -405,7 +525,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610231830842957.html"
+          "code": "600938",
+          "art_code": "AN202610231830842957",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610231830842957.html",
+          "summary": ""
         },
         {
           "date": "2026-10-23",
@@ -415,7 +538,10 @@
             "高管人员任职变动",
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610221830800263.html"
+          "code": "600938",
+          "art_code": "AN202610221830800263",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610221830800263.html",
+          "summary": ""
         },
         {
           "date": "2026-10-09",
@@ -424,7 +550,10 @@
           "cols": [
             "股东/实际控制人股份增持"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610081830210633.html"
+          "code": "600938",
+          "art_code": "AN202610081830210633",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610081830210633.html",
+          "summary": ""
         },
         {
           "date": "2026-10-09",
@@ -433,7 +562,10 @@
           "cols": [
             "分配方案实施"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610081830210632.html"
+          "code": "600938",
+          "art_code": "AN202610081830210632",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202610081830210632.html",
+          "summary": ""
         },
         {
           "date": "2026-09-12",
@@ -442,7 +574,10 @@
           "cols": [
             "高管人员任职变动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202609111829273103.html"
+          "code": "600938",
+          "art_code": "AN202609111829273103",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202609111829273103.html",
+          "summary": ""
         },
         {
           "date": "2026-09-12",
@@ -451,7 +586,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202609111829273099.html"
+          "code": "600938",
+          "art_code": "AN202609111829273099",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202609111829273099.html",
+          "summary": ""
         },
         {
           "date": "2026-08-27",
@@ -461,7 +599,10 @@
             "分配预案",
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608261828491091.html"
+          "code": "600938",
+          "art_code": "AN202608261828491091",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608261828491091.html",
+          "summary": ""
         },
         {
           "date": "2026-08-27",
@@ -470,7 +611,10 @@
           "cols": [
             "分配预案"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608261828491080.html"
+          "code": "600938",
+          "art_code": "AN202608261828491080",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608261828491080.html",
+          "summary": ""
         },
         {
           "date": "2026-08-27",
@@ -479,7 +623,10 @@
           "cols": [
             "半年度报告摘要"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608261828491087.html"
+          "code": "600938",
+          "art_code": "AN202608261828491087",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608261828491087.html",
+          "summary": ""
         },
         {
           "date": "2026-08-27",
@@ -488,7 +635,10 @@
           "cols": [
             "募集资金使用情况报告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608261828491085.html"
+          "code": "600938",
+          "art_code": "AN202608261828491085",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608261828491085.html",
+          "summary": ""
         },
         {
           "date": "2026-08-27",
@@ -497,7 +647,10 @@
           "cols": [
             "半年度报告全文"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608261828491081.html"
+          "code": "600938",
+          "art_code": "AN202608261828491081",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608261828491081.html",
+          "summary": ""
         },
         {
           "date": "2026-08-27",
@@ -506,7 +659,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608261828491082.html"
+          "code": "600938",
+          "art_code": "AN202608261828491082",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608261828491082.html",
+          "summary": ""
         },
         {
           "date": "2026-08-19",
@@ -515,7 +671,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608181828108820.html"
+          "code": "600938",
+          "art_code": "AN202608181828108820",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202608181828108820.html",
+          "summary": ""
         },
         {
           "date": "2026-07-29",
@@ -524,7 +683,10 @@
           "cols": [
             "募集资金使用情况报告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202607281827421865.html"
+          "code": "600938",
+          "art_code": "AN202607281827421865",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202607281827421865.html",
+          "summary": ""
         },
         {
           "date": "2026-07-03",
@@ -533,7 +695,10 @@
           "cols": [
             "分配方案实施"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202607021826663227.html"
+          "code": "600938",
+          "art_code": "AN202607021826663227",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202607021826663227.html",
+          "summary": ""
         },
         {
           "date": "2026-06-08",
@@ -542,7 +707,10 @@
           "cols": [
             "调研活动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202606081823363175.html"
+          "code": "600938",
+          "art_code": "AN202606081823363175",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202606081823363175.html",
+          "summary": ""
         },
         {
           "date": "2026-06-04",
@@ -552,7 +720,10 @@
             "股东大会决议公告",
             "高管人员任职变动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202606031823214721.html"
+          "code": "600938",
+          "art_code": "AN202606031823214721",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202606031823214721.html",
+          "summary": ""
         },
         {
           "date": "2026-06-04",
@@ -561,7 +732,10 @@
           "cols": [
             "法律意见书"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202606031823214713.html"
+          "code": "600938",
+          "art_code": "AN202606031823214713",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202606031823214713.html",
+          "summary": ""
         },
         {
           "date": "2026-05-08",
@@ -570,7 +744,10 @@
           "cols": [
             "股东大会资料"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202605071822030106.html"
+          "code": "600938",
+          "art_code": "AN202605071822030106",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202605071822030106.html",
+          "summary": ""
         },
         {
           "date": "2026-05-08",
@@ -579,7 +756,10 @@
           "cols": [
             "召开股东大会通知"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202605071822030104.html"
+          "code": "600938",
+          "art_code": "AN202605071822030104",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202605071822030104.html",
+          "summary": ""
         },
         {
           "date": "2026-04-29",
@@ -589,7 +769,10 @@
             "高管人员任职变动",
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202604281821681106.html"
+          "code": "600938",
+          "art_code": "AN202604281821681106",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202604281821681106.html",
+          "summary": ""
         },
         {
           "date": "2026-04-29",
@@ -598,7 +781,10 @@
           "cols": [
             "独立董事提名人声明"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600938/AN202604281821681104.html"
+          "code": "600938",
+          "art_code": "AN202604281821681104",
+          "url": "https://data.eastmoney.com/notices/detail/600938/AN202604281821681104.html",
+          "summary": ""
         }
       ],
       "reports": [
@@ -613,7 +799,9 @@
           "pe": "9.4",
           "aim": "",
           "industry": "油气开采Ⅱ",
-          "url": "https://data.eastmoney.com/report/info/AP202611051831457353.html"
+          "info_code": "AP202611051831457353",
+          "url": "https://data.eastmoney.com/report/info/AP202611051831457353.html",
+          "summary": "2026-2028年归母净利润分别为1571.87、1579.34、1588.31亿元（原值1616.93、1701.54、1805.81亿元），对应PE分别为9、9、9倍，维持“买入”评级。"
         },
         {
           "date": "2026-11-04",
@@ -626,7 +814,9 @@
           "pe": "10.0",
           "aim": "",
           "industry": "油气开采Ⅱ",
-          "url": "https://data.eastmoney.com/report/info/AP202611041831410624.html"
+          "info_code": "AP202611041831410624",
+          "url": "https://data.eastmoney.com/report/info/AP202611041831410624.html",
+          "summary": "实现归母净利润333.00亿元，同比增长2.7%。"
         },
         {
           "date": "2026-11-02",
@@ -639,7 +829,9 @@
           "pe": "9.6",
           "aim": "",
           "industry": "油气开采Ⅱ",
-          "url": "https://data.eastmoney.com/report/info/AP202611021831303773.html"
+          "info_code": "AP202611021831303773",
+          "url": "https://data.eastmoney.com/report/info/AP202611021831303773.html",
+          "summary": "原油价格大幅上涨，公司油气产量稳健增长，前三季度归母净利润同比增长17%。"
         }
       ],
       "errors": []
@@ -649,13 +841,41 @@
       "name": "招商银行",
       "ann": [
         {
+          "date": "2026-12-18",
+          "title": "招商银行:招商银行股份有限公司董事会决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "高管人员任职变动",
+            "董事会决议公告"
+          ],
+          "code": "600036",
+          "art_code": "AN202612171832830649",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202612171832830649.html",
+          "summary": "（一）招银金融租赁有限公司（简称招银金租）将人民币 40 亿元未分配利润转增至注册资本，注册资本由原人民币 180 亿元增至人民币 220 亿元。"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "招商银行:招商银行股份有限公司关于聘任董事会秘书的公告",
+          "cat": "其他",
+          "cols": [
+            "高管人员任职变动"
+          ],
+          "code": "600036",
+          "art_code": "AN202612171832830651",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202612171832830651.html",
+          "summary": "就本公司所知，截至本公告日期，杨盛先生持有本公司 197,700 股 A 股。"
+        },
+        {
           "date": "2026-12-09",
           "title": "招商银行:招商银行股份有限公司关于对2021年无固定期限资本债券行使赎回选择权的公告",
           "cat": "其他",
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202612081832487816.html"
+          "code": "600036",
+          "art_code": "AN202612081832487816",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202612081832487816.html",
+          "summary": "根据本期债券募集说明书相关条款的规定，债券设有发行人有条件赎回权，发行人有权在本期债券第5年末，即2026年12月7日赎回本期债券。"
         },
         {
           "date": "2026-12-08",
@@ -664,7 +884,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202612071832451905.html"
+          "code": "600036",
+          "art_code": "AN202612071832451905",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202612071832451905.html",
+          "summary": ""
         },
         {
           "date": "2026-12-05",
@@ -673,7 +896,10 @@
           "cols": [
             "分配预案"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202612041832390987.html"
+          "code": "600036",
+          "art_code": "AN202612041832390987",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202612041832390987.html",
+          "summary": ""
         },
         {
           "date": "2026-12-05",
@@ -682,7 +908,10 @@
           "cols": [
             "管理办法/制度"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202612041832390982.html"
+          "code": "600036",
+          "art_code": "AN202612041832390982",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202612041832390982.html",
+          "summary": ""
         },
         {
           "date": "2026-12-05",
@@ -692,7 +921,10 @@
             "分配预案",
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202612041832390986.html"
+          "code": "600036",
+          "art_code": "AN202612041832390986",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202612041832390986.html",
+          "summary": ""
         },
         {
           "date": "2026-11-28",
@@ -701,7 +933,10 @@
           "cols": [
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202611271832112084.html"
+          "code": "600036",
+          "art_code": "AN202611271832112084",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202611271832112084.html",
+          "summary": ""
         },
         {
           "date": "2026-11-11",
@@ -710,7 +945,10 @@
           "cols": [
             "调研活动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202611111831628879.html"
+          "code": "600036",
+          "art_code": "AN202611111831628879",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202611111831628879.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -719,7 +957,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610301831242230.html"
+          "code": "600036",
+          "art_code": "AN202610301831242230",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610301831242230.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -729,7 +970,10 @@
             "高管人员任职变动",
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610301831241533.html"
+          "code": "600036",
+          "art_code": "AN202610301831241533",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610301831241533.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -738,7 +982,10 @@
           "cols": [
             "关联交易"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610301831241534.html"
+          "code": "600036",
+          "art_code": "AN202610301831241534",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610301831241534.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -747,7 +994,10 @@
           "cols": [
             "公司章程"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610301831241520.html"
+          "code": "600036",
+          "art_code": "AN202610301831241520",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610301831241520.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -756,7 +1006,10 @@
           "cols": [
             "三季度报告全文"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610301831241531.html"
+          "code": "600036",
+          "art_code": "AN202610301831241531",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610301831241531.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -765,7 +1018,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610301831241529.html"
+          "code": "600036",
+          "art_code": "AN202610301831241529",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610301831241529.html",
+          "summary": ""
         },
         {
           "date": "2026-10-24",
@@ -774,7 +1030,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610231830844845.html"
+          "code": "600036",
+          "art_code": "AN202610231830844845",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610231830844845.html",
+          "summary": ""
         },
         {
           "date": "2026-10-21",
@@ -783,7 +1042,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610201830720752.html"
+          "code": "600036",
+          "art_code": "AN202610201830720752",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202610201830720752.html",
+          "summary": ""
         },
         {
           "date": "2026-10-01",
@@ -792,7 +1054,10 @@
           "cols": [
             "高管人员任职变动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202609301830050201.html"
+          "code": "600036",
+          "art_code": "AN202609301830050201",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202609301830050201.html",
+          "summary": ""
         },
         {
           "date": "2026-09-30",
@@ -802,7 +1067,10 @@
             "高管人员任职变动",
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202609291830000315.html"
+          "code": "600036",
+          "art_code": "AN202609291830000315",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202609291830000315.html",
+          "summary": ""
         },
         {
           "date": "2026-09-23",
@@ -811,7 +1079,10 @@
           "cols": [
             "高管人员任职变动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202609221829763391.html"
+          "code": "600036",
+          "art_code": "AN202609221829763391",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202609221829763391.html",
+          "summary": ""
         },
         {
           "date": "2026-09-09",
@@ -820,7 +1091,10 @@
           "cols": [
             "高管人员任职变动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202609081829136261.html"
+          "code": "600036",
+          "art_code": "AN202609081829136261",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202609081829136261.html",
+          "summary": ""
         },
         {
           "date": "2026-09-08",
@@ -829,7 +1103,10 @@
           "cols": [
             "高管人员任职变动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202609071829103079.html"
+          "code": "600036",
+          "art_code": "AN202609071829103079",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202609071829103079.html",
+          "summary": ""
         },
         {
           "date": "2026-08-29",
@@ -838,7 +1115,10 @@
           "cols": [
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608281828637733.html"
+          "code": "600036",
+          "art_code": "AN202608281828637733",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608281828637733.html",
+          "summary": ""
         },
         {
           "date": "2026-08-29",
@@ -847,7 +1127,10 @@
           "cols": [
             "半年度报告全文"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608281828637732.html"
+          "code": "600036",
+          "art_code": "AN202608281828637732",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608281828637732.html",
+          "summary": ""
         },
         {
           "date": "2026-08-29",
@@ -856,7 +1139,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608281828637734.html"
+          "code": "600036",
+          "art_code": "AN202608281828637734",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608281828637734.html",
+          "summary": ""
         },
         {
           "date": "2026-08-29",
@@ -865,7 +1151,10 @@
           "cols": [
             "半年度报告摘要"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608281828637735.html"
+          "code": "600036",
+          "art_code": "AN202608281828637735",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608281828637735.html",
+          "summary": ""
         },
         {
           "date": "2026-08-27",
@@ -875,7 +1164,10 @@
             "高管人员任职变动",
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608261828489156.html"
+          "code": "600036",
+          "art_code": "AN202608261828489156",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608261828489156.html",
+          "summary": ""
         },
         {
           "date": "2026-08-22",
@@ -884,7 +1176,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608211828271246.html"
+          "code": "600036",
+          "art_code": "AN202608211828271246",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608211828271246.html",
+          "summary": ""
         },
         {
           "date": "2026-08-21",
@@ -893,7 +1188,10 @@
           "cols": [
             "高管人员任职变动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608201828212053.html"
+          "code": "600036",
+          "art_code": "AN202608201828212053",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608201828212053.html",
+          "summary": ""
         },
         {
           "date": "2026-08-19",
@@ -902,25 +1200,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608181828112030.html"
-        },
-        {
-          "date": "2026-07-29",
-          "title": "招商银行:招商银行股份有限公司关于行长任职资格核准的公告",
-          "cat": "其他",
-          "cols": [
-            "高管人员任职变动"
-          ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202607281827419248.html"
-        },
-        {
-          "date": "2026-07-11",
-          "title": "招商银行:[H股公告]招商银行股份有限公司更换联席公司秘书",
-          "cat": "其他",
-          "cols": [
-            "其他"
-          ],
-          "url": "https://data.eastmoney.com/notices/detail/600036/AN202607101826877136.html"
+          "code": "600036",
+          "art_code": "AN202608181828112030",
+          "url": "https://data.eastmoney.com/notices/detail/600036/AN202608181828112030.html",
+          "summary": ""
         }
       ],
       "reports": [
@@ -935,7 +1218,9 @@
           "pe": "7.0",
           "aim": "",
           "industry": "银行Ⅱ",
-          "url": "https://data.eastmoney.com/report/info/AP202611031831378259.html"
+          "info_code": "AP202611031831378259",
+          "url": "https://data.eastmoney.com/report/info/AP202611031831378259.html",
+          "summary": "归母净利润400.31亿元，同比增长3.06%。"
         },
         {
           "date": "2026-11-01",
@@ -948,7 +1233,9 @@
           "pe": "7.4",
           "aim": "",
           "industry": "银行Ⅱ",
-          "url": "https://data.eastmoney.com/report/info/AP202611011831293589.html"
+          "info_code": "AP202611011831293589",
+          "url": "https://data.eastmoney.com/report/info/AP202611011831293589.html",
+          "summary": "实现归母净利润1165亿元，同比增长2.3%。"
         },
         {
           "date": "2026-09-28",
@@ -961,7 +1248,9 @@
           "pe": "6.8",
           "aim": "",
           "industry": "银行Ⅱ",
-          "url": "https://data.eastmoney.com/report/info/AP202609281829964281.html"
+          "info_code": "AP202609281829964281",
+          "url": "https://data.eastmoney.com/report/info/AP202609281829964281.html",
+          "summary": "预计公司2026-2028年营业收入为3,473.46、3,629.53、3,801.97亿元，归母净利润为1,532.63、1,597.44、1,669.08亿元，每股净资产为47.45、51.64、56.02元，对应9月22日收盘价的PB估值为0.86、0.79、0.73倍。"
         }
       ],
       "errors": []
@@ -977,7 +1266,10 @@
           "cols": [
             "股东大会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202612091832527757.html"
+          "code": "600900",
+          "art_code": "AN202612091832527757",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202612091832527757.html",
+          "summary": "公司本次股东会的召集、召开程序符合法律、行政法规、《上市公司股东会规则》和《中国长江电力股份有限公司章程》的规定。"
         },
         {
           "date": "2026-12-10",
@@ -986,7 +1278,10 @@
           "cols": [
             "法律意见书"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202612091832527756.html"
+          "code": "600900",
+          "art_code": "AN202612091832527756",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202612091832527756.html",
+          "summary": "用户应基于自己的独立判断，自行决定证券投资并承担相应风险。"
         },
         {
           "date": "2026-11-24",
@@ -995,7 +1290,10 @@
           "cols": [
             "股东大会资料"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202611231831955926.html"
+          "code": "600900",
+          "art_code": "AN202611231831955926",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202611231831955926.html",
+          "summary": "过计划募集资金金额的部分。"
         },
         {
           "date": "2026-11-24",
@@ -1004,7 +1302,10 @@
           "cols": [
             "高管人员任职变动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202611231831955927.html"
+          "code": "600900",
+          "art_code": "AN202611231831955927",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202611231831955927.html",
+          "summary": ""
         },
         {
           "date": "2026-11-24",
@@ -1013,7 +1314,10 @@
           "cols": [
             "召开股东大会通知"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202611231831955928.html"
+          "code": "600900",
+          "art_code": "AN202611231831955928",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202611231831955928.html",
+          "summary": ""
         },
         {
           "date": "2026-11-24",
@@ -1023,7 +1327,10 @@
             "高管人员任职变动",
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202611231831955925.html"
+          "code": "600900",
+          "art_code": "AN202611231831955925",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202611231831955925.html",
+          "summary": ""
         },
         {
           "date": "2026-11-03",
@@ -1032,7 +1339,10 @@
           "cols": [
             "权益变动报告书"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202611021831317245.html"
+          "code": "600900",
+          "art_code": "AN202611021831317245",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202611021831317245.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -1041,7 +1351,10 @@
           "cols": [
             "三季度报告全文"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610301831239290.html"
+          "code": "600900",
+          "art_code": "AN202610301831239290",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610301831239290.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -1050,7 +1363,10 @@
           "cols": [
             "管理办法/制度"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610301831239291.html"
+          "code": "600900",
+          "art_code": "AN202610301831239291",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610301831239291.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -1059,7 +1375,10 @@
           "cols": [
             "管理办法/制度"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610301831239292.html"
+          "code": "600900",
+          "art_code": "AN202610301831239292",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610301831239292.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -1069,7 +1388,10 @@
             "投资设立公司",
             "关联交易"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610301831239288.html"
+          "code": "600900",
+          "art_code": "AN202610301831239288",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610301831239288.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -1078,7 +1400,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610301831239289.html"
+          "code": "600900",
+          "art_code": "AN202610301831239289",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610301831239289.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -1087,7 +1412,10 @@
           "cols": [
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610301831239293.html"
+          "code": "600900",
+          "art_code": "AN202610301831239293",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610301831239293.html",
+          "summary": ""
         },
         {
           "date": "2026-10-13",
@@ -1096,7 +1424,10 @@
           "cols": [
             "月度经营情况"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610121830355812.html"
+          "code": "600900",
+          "art_code": "AN202610121830355812",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202610121830355812.html",
+          "summary": ""
         },
         {
           "date": "2026-08-31",
@@ -1105,7 +1436,10 @@
           "cols": [
             "半年度报告摘要"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608301828733966.html"
+          "code": "600900",
+          "art_code": "AN202608301828733966",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608301828733966.html",
+          "summary": ""
         },
         {
           "date": "2026-08-31",
@@ -1114,7 +1448,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608301828734474.html"
+          "code": "600900",
+          "art_code": "AN202608301828734474",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608301828734474.html",
+          "summary": ""
         },
         {
           "date": "2026-08-31",
@@ -1123,7 +1460,10 @@
           "cols": [
             "半年度报告全文"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608301828734088.html"
+          "code": "600900",
+          "art_code": "AN202608301828734088",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608301828734088.html",
+          "summary": ""
         },
         {
           "date": "2026-08-31",
@@ -1132,7 +1472,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608301828734281.html"
+          "code": "600900",
+          "art_code": "AN202608301828734281",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608301828734281.html",
+          "summary": ""
         },
         {
           "date": "2026-08-31",
@@ -1142,7 +1485,10 @@
             "高管人员任职变动",
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608301828734174.html"
+          "code": "600900",
+          "art_code": "AN202608301828734174",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608301828734174.html",
+          "summary": ""
         },
         {
           "date": "2026-08-25",
@@ -1151,7 +1497,10 @@
           "cols": [
             "保荐/核查意见"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608241828359848.html"
+          "code": "600900",
+          "art_code": "AN202608241828359848",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608241828359848.html",
+          "summary": ""
         },
         {
           "date": "2026-08-25",
@@ -1160,7 +1509,10 @@
           "cols": [
             "股东/实际控制人股份增持"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608241828359847.html"
+          "code": "600900",
+          "art_code": "AN202608241828359847",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608241828359847.html",
+          "summary": ""
         },
         {
           "date": "2026-08-06",
@@ -1169,7 +1521,10 @@
           "cols": [
             "高管人员任职变动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608051827667227.html"
+          "code": "600900",
+          "art_code": "AN202608051827667227",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202608051827667227.html",
+          "summary": ""
         },
         {
           "date": "2026-07-18",
@@ -1178,7 +1533,10 @@
           "cols": [
             "提供/对外担保公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202607171827055006.html"
+          "code": "600900",
+          "art_code": "AN202607171827055006",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202607171827055006.html",
+          "summary": ""
         },
         {
           "date": "2026-07-10",
@@ -1187,7 +1545,10 @@
           "cols": [
             "分配方案实施"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202607091826845795.html"
+          "code": "600900",
+          "art_code": "AN202607091826845795",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202607091826845795.html",
+          "summary": ""
         },
         {
           "date": "2026-07-07",
@@ -1196,7 +1557,10 @@
           "cols": [
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202607061826746377.html"
+          "code": "600900",
+          "art_code": "AN202607061826746377",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202607061826746377.html",
+          "summary": ""
         },
         {
           "date": "2026-07-07",
@@ -1205,7 +1569,10 @@
           "cols": [
             "月度经营情况"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202607061826746376.html"
+          "code": "600900",
+          "art_code": "AN202607061826746376",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202607061826746376.html",
+          "summary": ""
         },
         {
           "date": "2026-06-25",
@@ -1215,7 +1582,10 @@
             "高管人员任职变动",
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202606241823808740.html"
+          "code": "600900",
+          "art_code": "AN202606241823808740",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202606241823808740.html",
+          "summary": ""
         },
         {
           "date": "2026-06-24",
@@ -1225,7 +1595,10 @@
             "股东大会决议公告",
             "高管人员任职变动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202606231823775513.html"
+          "code": "600900",
+          "art_code": "AN202606231823775513",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202606231823775513.html",
+          "summary": ""
         },
         {
           "date": "2026-06-24",
@@ -1234,7 +1607,10 @@
           "cols": [
             "法律意见书"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202606231823775514.html"
+          "code": "600900",
+          "art_code": "AN202606231823775514",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202606231823775514.html",
+          "summary": ""
         },
         {
           "date": "2026-06-06",
@@ -1243,7 +1619,10 @@
           "cols": [
             "股东大会资料"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600900/AN202606051823294671.html"
+          "code": "600900",
+          "art_code": "AN202606051823294671",
+          "url": "https://data.eastmoney.com/notices/detail/600900/AN202606051823294671.html",
+          "summary": ""
         }
       ],
       "reports": [
@@ -1258,7 +1637,9 @@
           "pe": "22.4",
           "aim": "",
           "industry": "电力",
-          "url": "https://data.eastmoney.com/report/info/AP202611101831570582.html"
+          "info_code": "AP202611101831570582",
+          "url": "https://data.eastmoney.com/report/info/AP202611101831570582.html",
+          "summary": "现金流方面，前三季度经营活动现金流净额达到403.43亿元，同比仅下降5.95%，降幅小于归母净利润降幅，为后续债务偿还及股东分红提供了有力支撑。"
         },
         {
           "date": "2026-11-03",
@@ -1271,7 +1652,9 @@
           "pe": "20.1",
           "aim": "",
           "industry": "电力",
-          "url": "https://data.eastmoney.com/report/info/AP202611031831339920.html"
+          "info_code": "AP202611031831339920",
+          "url": "https://data.eastmoney.com/report/info/AP202611031831339920.html",
+          "summary": "盈利预测与投资评级：我们维持2026-2028年公司归母净利润预测358.7/364.3/366.4亿元，对应PE为20.1/19.8/19.7倍（估值日2026/11/2），维持“买入”评级。"
         },
         {
           "date": "2026-11-02",
@@ -1284,7 +1667,9 @@
           "pe": "21.1",
           "aim": "",
           "industry": "电力",
-          "url": "https://data.eastmoney.com/report/info/AP202611021831303202.html"
+          "info_code": "AP202611021831303202",
+          "url": "https://data.eastmoney.com/report/info/AP202611021831303202.html",
+          "summary": "归母净利润115.88亿元，同比下降23.44%、环比增长44.95%。"
         }
       ],
       "errors": []
@@ -1300,7 +1685,10 @@
           "cols": [
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202612041832387663.html"
+          "code": "000858",
+          "art_code": "AN202612041832387663",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202612041832387663.html",
+          "summary": "公司 2026 年投资计划 31 个项目，计划投资金额 13.39 亿元。"
         },
         {
           "date": "2026-12-03",
@@ -1309,7 +1697,10 @@
           "cols": [
             "公司关联方基本资料变更"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202612021832306706.html"
+          "code": "000858",
+          "art_code": "AN202612021832306706",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202612021832306706.html",
+          "summary": "天职国际出具的《关于变更 2026 年度财务报表审计及内部控制审计项目签字注册会计师的函》。"
         },
         {
           "date": "2026-12-03",
@@ -1318,7 +1709,10 @@
           "cols": [
             "回购进展情况"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202612021832306701.html"
+          "code": "000858",
+          "art_code": "AN202612021832306701",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202612021832306701.html",
+          "summary": "本次回购价格为不超过153.59元/股（含），回购金额不低于800,000万元（含）且不超过1,000,000万元（含），实施期限为自股东会审议通过本次回购方案之日起不超过12个月。"
         },
         {
           "date": "2026-11-07",
@@ -1327,7 +1721,10 @@
           "cols": [
             "股东/实际控制人股份增持"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202611061831502993.html"
+          "code": "000858",
+          "art_code": "AN202611061831502993",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202611061831502993.html",
+          "summary": ""
         },
         {
           "date": "2026-11-07",
@@ -1336,7 +1733,10 @@
           "cols": [
             "法律意见书"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202611061831502992.html"
+          "code": "000858",
+          "art_code": "AN202611061831502992",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202611061831502992.html",
+          "summary": ""
         },
         {
           "date": "2026-11-07",
@@ -1345,7 +1745,10 @@
           "cols": [
             "三季度报告全文（英文）"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202611061831502991.html"
+          "code": "000858",
+          "art_code": "AN202611061831502991",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202611061831502991.html",
+          "summary": ""
         },
         {
           "date": "2026-11-04",
@@ -1354,7 +1757,10 @@
           "cols": [
             "回购进展情况"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202611031831367195.html"
+          "code": "000858",
+          "art_code": "AN202611031831367195",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202611031831367195.html",
+          "summary": ""
         },
         {
           "date": "2026-10-30",
@@ -1363,7 +1769,10 @@
           "cols": [
             "股东/实际控制人股份增持"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202610291831186176.html"
+          "code": "000858",
+          "art_code": "AN202610291831186176",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202610291831186176.html",
+          "summary": ""
         },
         {
           "date": "2026-10-29",
@@ -1372,7 +1781,10 @@
           "cols": [
             "回购进展情况"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202610281831129055.html"
+          "code": "000858",
+          "art_code": "AN202610281831129055",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202610281831129055.html",
+          "summary": ""
         },
         {
           "date": "2026-10-28",
@@ -1381,7 +1793,10 @@
           "cols": [
             "三季度报告全文"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202610271831037454.html"
+          "code": "000858",
+          "art_code": "AN202610271831037454",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202610271831037454.html",
+          "summary": ""
         },
         {
           "date": "2026-10-10",
@@ -1390,7 +1805,10 @@
           "cols": [
             "回购进展情况"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202610091830270252.html"
+          "code": "000858",
+          "art_code": "AN202610091830270252",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202610091830270252.html",
+          "summary": ""
         },
         {
           "date": "2026-09-12",
@@ -1399,7 +1817,10 @@
           "cols": [
             "半年度报告全文(英文)"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202609111829278393.html"
+          "code": "000858",
+          "art_code": "AN202609111829278393",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202609111829278393.html",
+          "summary": ""
         },
         {
           "date": "2026-09-03",
@@ -1408,7 +1829,10 @@
           "cols": [
             "回购进展情况"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202609021828929718.html"
+          "code": "000858",
+          "art_code": "AN202609021828929718",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202609021828929718.html",
+          "summary": ""
         },
         {
           "date": "2026-08-29",
@@ -1417,7 +1841,10 @@
           "cols": [
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608281828643704.html"
+          "code": "000858",
+          "art_code": "AN202608281828643704",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608281828643704.html",
+          "summary": ""
         },
         {
           "date": "2026-08-29",
@@ -1426,7 +1853,10 @@
           "cols": [
             "保荐/核查意见"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608281828643703.html"
+          "code": "000858",
+          "art_code": "AN202608281828643703",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608281828643703.html",
+          "summary": ""
         },
         {
           "date": "2026-08-29",
@@ -1435,7 +1865,10 @@
           "cols": [
             "资金占用"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608281828643699.html"
+          "code": "000858",
+          "art_code": "AN202608281828643699",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608281828643699.html",
+          "summary": ""
         },
         {
           "date": "2026-08-29",
@@ -1444,7 +1877,10 @@
           "cols": [
             "半年度报告摘要"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608281828643701.html"
+          "code": "000858",
+          "art_code": "AN202608281828643701",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608281828643701.html",
+          "summary": ""
         },
         {
           "date": "2026-08-29",
@@ -1453,7 +1889,10 @@
           "cols": [
             "半年度报告全文"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608281828643700.html"
+          "code": "000858",
+          "art_code": "AN202608281828643700",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608281828643700.html",
+          "summary": ""
         },
         {
           "date": "2026-08-07",
@@ -1462,7 +1901,10 @@
           "cols": [
             "股东/实际控制人股份增持"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608061827714630.html"
+          "code": "000858",
+          "art_code": "AN202608061827714630",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608061827714630.html",
+          "summary": ""
         },
         {
           "date": "2026-08-04",
@@ -1471,7 +1913,10 @@
           "cols": [
             "回购进展情况"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608031827590547.html"
+          "code": "000858",
+          "art_code": "AN202608031827590547",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202608031827590547.html",
+          "summary": ""
         },
         {
           "date": "2026-07-29",
@@ -1480,7 +1925,10 @@
           "cols": [
             "高管人员任职变动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607281827426073.html"
+          "code": "000858",
+          "art_code": "AN202607281827426073",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607281827426073.html",
+          "summary": ""
         },
         {
           "date": "2026-07-29",
@@ -1490,7 +1938,10 @@
             "高管人员任职变动",
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607281827426071.html"
+          "code": "000858",
+          "art_code": "AN202607281827426071",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607281827426071.html",
+          "summary": ""
         },
         {
           "date": "2026-07-29",
@@ -1499,7 +1950,10 @@
           "cols": [
             "高管人员任职变动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607281827426072.html"
+          "code": "000858",
+          "art_code": "AN202607281827426072",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607281827426072.html",
+          "summary": ""
         },
         {
           "date": "2026-07-28",
@@ -1509,7 +1963,10 @@
             "高管人员任职变动",
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607271827388876.html"
+          "code": "000858",
+          "art_code": "AN202607271827388876",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607271827388876.html",
+          "summary": ""
         },
         {
           "date": "2026-07-18",
@@ -1518,7 +1975,10 @@
           "cols": [
             "高管人员任职变动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607171827057259.html"
+          "code": "000858",
+          "art_code": "AN202607171827057259",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607171827057259.html",
+          "summary": ""
         },
         {
           "date": "2026-07-16",
@@ -1527,7 +1987,10 @@
           "cols": [
             "回购方案修订"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607151826995006.html"
+          "code": "000858",
+          "art_code": "AN202607151826995006",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607151826995006.html",
+          "summary": ""
         },
         {
           "date": "2026-07-15",
@@ -1536,7 +1999,10 @@
           "cols": [
             "业绩预告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607141826963195.html"
+          "code": "000858",
+          "art_code": "AN202607141826963195",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607141826963195.html",
+          "summary": ""
         },
         {
           "date": "2026-07-10",
@@ -1545,7 +2011,10 @@
           "cols": [
             "分配方案实施"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607091826850562.html"
+          "code": "000858",
+          "art_code": "AN202607091826850562",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607091826850562.html",
+          "summary": ""
         },
         {
           "date": "2026-07-03",
@@ -1554,7 +2023,10 @@
           "cols": [
             "回购进展情况"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607021826662721.html"
+          "code": "000858",
+          "art_code": "AN202607021826662721",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202607021826662721.html",
+          "summary": ""
         },
         {
           "date": "2026-06-30",
@@ -1563,7 +2035,10 @@
           "cols": [
             "调研活动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/000858/AN202606301826601270.html"
+          "code": "000858",
+          "art_code": "AN202606301826601270",
+          "url": "https://data.eastmoney.com/notices/detail/000858/AN202606301826601270.html",
+          "summary": ""
         }
       ],
       "reports": [
@@ -1578,7 +2053,9 @@
           "pe": "25.3",
           "aim": "",
           "industry": "白酒Ⅱ",
-          "url": "https://data.eastmoney.com/report/info/AP202612021832278485.html"
+          "info_code": "AP202612021832278485",
+          "url": "https://data.eastmoney.com/report/info/AP202612021832278485.html",
+          "summary": "实现归母净利润9.58亿元，同比下降48.25%。"
         },
         {
           "date": "2026-10-29",
@@ -1591,7 +2068,9 @@
           "pe": "20.9",
           "aim": "",
           "industry": "白酒Ⅱ",
-          "url": "https://data.eastmoney.com/report/info/AP202610291831152878.html"
+          "info_code": "AP202610291831152878",
+          "url": "https://data.eastmoney.com/report/info/AP202610291831152878.html",
+          "summary": "归母净利润预测至134.21/146.97/159.30亿元（原2026-2027年为306.39/334.23亿元），对应EPS3.46/3.79/4.10元/股，按10月28日收盘价计算，对应PE20.94/19.12/17.64倍，维持“增持”评级。"
         },
         {
           "date": "2026-10-28",
@@ -1604,7 +2083,9 @@
           "pe": "23.5",
           "aim": "",
           "industry": "白酒Ⅱ",
-          "url": "https://data.eastmoney.com/report/info/AP202610281831091421.html"
+          "info_code": "AP202610281831091421",
+          "url": "https://data.eastmoney.com/report/info/AP202610281831091421.html",
+          "summary": "其中26Q3营收/归母净利润分别为44.4亿元/9.6亿元，同比-37.7%/-48.3%。"
         }
       ],
       "errors": []
@@ -1614,13 +2095,28 @@
       "name": "紫金矿业",
       "ann": [
         {
+          "date": "2026-12-15",
+          "title": "紫金矿业:紫金矿业集团股份有限公司关于召开2026年第一次临时股东会的通知",
+          "cat": "重大事项",
+          "cols": [
+            "召开股东大会通知"
+          ],
+          "code": "601899",
+          "art_code": "AN202612141832699353",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202612141832699353.html",
+          "summary": ""
+        },
+        {
           "date": "2026-12-03",
           "title": "紫金矿业:紫金矿业集团股份有限公司关于2023年股票期权激励计划第二个行权期自主行权实施公告",
           "cat": "重大事项",
           "cols": [
             "股权激励进展公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202612021832305687.html"
+          "code": "601899",
+          "art_code": "AN202612021832305687",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202612021832305687.html",
+          "summary": "期权益分派（每 10 股派发现金红利 4.2 元），本激励计划第二个行权期的行权价格由 11.15 元/股调整为 10.35 元/股。"
         },
         {
           "date": "2026-12-02",
@@ -1629,7 +2125,10 @@
           "cols": [
             "回购进展情况"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202612011832266995.html"
+          "code": "601899",
+          "art_code": "AN202612011832266995",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202612011832266995.html",
+          "summary": "元/股（含），本次回购实施期限为自董事会审议通过回购股份方案后 12 个月内，具体内容详见公司在上海证券交易所网站及公司网站披露的《关于以集中竞价方式回购 A 股股份方案的公告暨回购报告书》（编号：临 2026-064）。"
         },
         {
           "date": "2026-12-02",
@@ -1638,7 +2137,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202612011832259301.html"
+          "code": "601899",
+          "art_code": "AN202612011832259301",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202612011832259301.html",
+          "summary": ""
         },
         {
           "date": "2026-11-24",
@@ -1647,7 +2149,10 @@
           "cols": [
             "回购进展情况"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611231831958984.html"
+          "code": "601899",
+          "art_code": "AN202611231831958984",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611231831958984.html",
+          "summary": ""
         },
         {
           "date": "2026-11-21",
@@ -1656,7 +2161,10 @@
           "cols": [
             "回购实施公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611201831898666.html"
+          "code": "601899",
+          "art_code": "AN202611201831898666",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611201831898666.html",
+          "summary": "股，回购最低价格 22.58 元/股，已支付的总金额为 100,129,523.7 元（不含交易费用）。"
         },
         {
           "date": "2026-11-20",
@@ -1666,7 +2174,10 @@
             "回购预案",
             "回购报告书"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611191831868962.html"
+          "code": "601899",
+          "art_code": "AN202611191831868962",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611191831868962.html",
+          "summary": ""
         },
         {
           "date": "2026-11-14",
@@ -1675,7 +2186,10 @@
           "cols": [
             "提供/对外担保公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699502.html"
+          "code": "601899",
+          "art_code": "AN202611131831699502",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699502.html",
+          "summary": ""
         },
         {
           "date": "2026-11-14",
@@ -1684,7 +2198,10 @@
           "cols": [
             "专项说明/独立意见"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699501.html"
+          "code": "601899",
+          "art_code": "AN202611131831699501",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699501.html",
+          "summary": ""
         },
         {
           "date": "2026-11-14",
@@ -1694,7 +2211,10 @@
             "独立董事候选人声明",
             "独立董事提名人声明"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699503.html"
+          "code": "601899",
+          "art_code": "AN202611131831699503",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699503.html",
+          "summary": ""
         },
         {
           "date": "2026-11-14",
@@ -1703,7 +2223,10 @@
           "cols": [
             "公司章程"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699504.html"
+          "code": "601899",
+          "art_code": "AN202611131831699504",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699504.html",
+          "summary": ""
         },
         {
           "date": "2026-11-14",
@@ -1712,7 +2235,10 @@
           "cols": [
             "股权激励进展公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699498.html"
+          "code": "601899",
+          "art_code": "AN202611131831699498",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699498.html",
+          "summary": ""
         },
         {
           "date": "2026-11-14",
@@ -1722,7 +2248,10 @@
             "高管人员任职变动",
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699497.html"
+          "code": "601899",
+          "art_code": "AN202611131831699497",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699497.html",
+          "summary": ""
         },
         {
           "date": "2026-11-14",
@@ -1732,7 +2261,10 @@
             "公司注册资本变更",
             "公司章程修订"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699499.html"
+          "code": "601899",
+          "art_code": "AN202611131831699499",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699499.html",
+          "summary": ""
         },
         {
           "date": "2026-11-14",
@@ -1741,7 +2273,10 @@
           "cols": [
             "法律意见书"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699500.html"
+          "code": "601899",
+          "art_code": "AN202611131831699500",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699500.html",
+          "summary": ""
         },
         {
           "date": "2026-11-14",
@@ -1750,7 +2285,10 @@
           "cols": [
             "股权激励行权价（数量）调整"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699496.html"
+          "code": "601899",
+          "art_code": "AN202611131831699496",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611131831699496.html",
+          "summary": ""
         },
         {
           "date": "2026-11-06",
@@ -1759,7 +2297,10 @@
           "cols": [
             "员工持股计划"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611051831458770.html"
+          "code": "601899",
+          "art_code": "AN202611051831458770",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611051831458770.html",
+          "summary": ""
         },
         {
           "date": "2026-11-04",
@@ -1768,7 +2309,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611031831375921.html"
+          "code": "601899",
+          "art_code": "AN202611031831375921",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202611031831375921.html",
+          "summary": ""
         },
         {
           "date": "2026-10-30",
@@ -1777,7 +2321,10 @@
           "cols": [
             "员工持股计划"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202610291831178844.html"
+          "code": "601899",
+          "art_code": "AN202610291831178844",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202610291831178844.html",
+          "summary": ""
         },
         {
           "date": "2026-10-24",
@@ -1786,7 +2333,10 @@
           "cols": [
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202610231830848118.html"
+          "code": "601899",
+          "art_code": "AN202610231830848118",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202610231830848118.html",
+          "summary": ""
         },
         {
           "date": "2026-10-24",
@@ -1795,7 +2345,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202610231830848117.html"
+          "code": "601899",
+          "art_code": "AN202610231830848117",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202610231830848117.html",
+          "summary": ""
         },
         {
           "date": "2026-10-24",
@@ -1804,7 +2357,10 @@
           "cols": [
             "三季度报告全文"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202610231830848116.html"
+          "code": "601899",
+          "art_code": "AN202610231830848116",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202610231830848116.html",
+          "summary": ""
         },
         {
           "date": "2026-10-23",
@@ -1814,7 +2370,10 @@
             "股权转让",
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202610221830806850.html"
+          "code": "601899",
+          "art_code": "AN202610221830806850",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202610221830806850.html",
+          "summary": ""
         },
         {
           "date": "2026-10-21",
@@ -1823,7 +2382,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202610201830721527.html"
+          "code": "601899",
+          "art_code": "AN202610201830721527",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202610201830721527.html",
+          "summary": ""
         },
         {
           "date": "2026-10-01",
@@ -1832,7 +2394,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202609301830047528.html"
+          "code": "601899",
+          "art_code": "AN202609301830047528",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202609301830047528.html",
+          "summary": ""
         },
         {
           "date": "2026-09-29",
@@ -1841,7 +2406,10 @@
           "cols": [
             "签订协议"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202609281829962969.html"
+          "code": "601899",
+          "art_code": "AN202609281829962969",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202609281829962969.html",
+          "summary": ""
         },
         {
           "date": "2026-09-17",
@@ -1850,7 +2418,10 @@
           "cols": [
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202609161829472321.html"
+          "code": "601899",
+          "art_code": "AN202609161829472321",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202609161829472321.html",
+          "summary": ""
         },
         {
           "date": "2026-09-17",
@@ -1859,7 +2430,10 @@
           "cols": [
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202609161829472322.html"
+          "code": "601899",
+          "art_code": "AN202609161829472322",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202609161829472322.html",
+          "summary": ""
         },
         {
           "date": "2026-09-17",
@@ -1868,7 +2442,10 @@
           "cols": [
             "获得补贴（资助）"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202609161829472318.html"
+          "code": "601899",
+          "art_code": "AN202609161829472318",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202609161829472318.html",
+          "summary": ""
         },
         {
           "date": "2026-09-17",
@@ -1877,16 +2454,10 @@
           "cols": [
             "提供/对外担保公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202609161829472319.html"
-        },
-        {
-          "date": "2026-09-17",
-          "title": "紫金矿业:紫金矿业集团股份有限公司关于全资子公司与关联人共同投资的公告",
-          "cat": "其他",
-          "cols": [
-            "其他"
-          ],
-          "url": "https://data.eastmoney.com/notices/detail/601899/AN202609161829472320.html"
+          "code": "601899",
+          "art_code": "AN202609161829472319",
+          "url": "https://data.eastmoney.com/notices/detail/601899/AN202609161829472319.html",
+          "summary": ""
         }
       ],
       "reports": [
@@ -1901,7 +2472,9 @@
           "pe": "12.0",
           "aim": "",
           "industry": "工业金属",
-          "url": "https://data.eastmoney.com/report/info/AP202611031831373091.html"
+          "info_code": "AP202611031831373091",
+          "url": "https://data.eastmoney.com/report/info/AP202611031831373091.html",
+          "summary": "归母净利润183.56亿元，同比+25.97%、环比-3.85%。"
         },
         {
           "date": "2026-10-30",
@@ -1914,7 +2487,9 @@
           "pe": "9.4",
           "aim": "",
           "industry": "工业金属",
-          "url": "https://data.eastmoney.com/report/info/AP202610301831238738.html"
+          "info_code": "AP202610301831238738",
+          "url": "https://data.eastmoney.com/report/info/AP202610301831238738.html",
+          "summary": "预测公司2026-2028年营业收入分别为4299.48、4608.65、4778.75亿元，归母净利润分别为796.57、865.16、929.74亿元，当前股价对应PE分别为9.4、8.6、8.0倍。"
         },
         {
           "date": "2026-10-30",
@@ -1927,7 +2502,9 @@
           "pe": "9.8",
           "aim": "",
           "industry": "工业金属",
-          "url": "https://data.eastmoney.com/report/info/AP202610301831217274.html"
+          "info_code": "AP202610301831217274",
+          "url": "https://data.eastmoney.com/report/info/AP202610301831217274.html",
+          "summary": "投资建议：基于2026年金、铜销量预期下调、以及金属价格波动，我们下调公司2026-2028年盈利预测，预计2026-2028年公司归母净利润分别为762/911/1101亿元（前值801/1012/1275亿元），对应PE分别15/13/11X，维持“买入”评级。"
         }
       ],
       "errors": []
@@ -1937,13 +2514,28 @@
       "name": "中国神华",
       "ann": [
         {
+          "date": "2026-12-16",
+          "title": "中国神华:中国神华2026年11月份主要运营数据公告",
+          "cat": "其他",
+          "cols": [
+            "月度经营情况"
+          ],
+          "code": "601088",
+          "art_code": "AN202612151832740351",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202612151832740351.html",
+          "summary": "品、乙二醇销售量同比下降。"
+        },
+        {
           "date": "2026-12-02",
           "title": "中国神华:中国神华2026年第四次临时股东会会议资料",
           "cat": "重大事项",
           "cols": [
             "股东大会资料"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202612011832260411.html"
+          "code": "601088",
+          "art_code": "AN202612011832260411",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202612011832260411.html",
+          "summary": ""
         },
         {
           "date": "2026-12-02",
@@ -1952,7 +2544,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202612011832259854.html"
+          "code": "601088",
+          "art_code": "AN202612011832259854",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202612011832259854.html",
+          "summary": ""
         },
         {
           "date": "2026-12-02",
@@ -1961,7 +2556,10 @@
           "cols": [
             "召开股东大会通知"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202612011832259777.html"
+          "code": "601088",
+          "art_code": "AN202612011832259777",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202612011832259777.html",
+          "summary": ""
         },
         {
           "date": "2026-12-02",
@@ -1970,7 +2568,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202612011832259781.html"
+          "code": "601088",
+          "art_code": "AN202612011832259781",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202612011832259781.html",
+          "summary": "11,593,528 股 A 股。"
         },
         {
           "date": "2026-12-01",
@@ -1979,7 +2580,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611301832215271.html"
+          "code": "601088",
+          "art_code": "AN202611301832215271",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611301832215271.html",
+          "summary": "目前，博州项目 2 号发电机组建设工作稳步推进，计划于 2026 年 12 月投运。"
         },
         {
           "date": "2026-11-27",
@@ -1988,7 +2592,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611271832088854.html"
+          "code": "601088",
+          "art_code": "AN202611271832088854",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611271832088854.html",
+          "summary": ""
         },
         {
           "date": "2026-11-27",
@@ -1998,7 +2605,10 @@
             "高管人员任职变动",
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611261832078960.html"
+          "code": "601088",
+          "art_code": "AN202611261832078960",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611261832078960.html",
+          "summary": ""
         },
         {
           "date": "2026-11-27",
@@ -2008,7 +2618,10 @@
             "法定代表人变更",
             "高管人员任职变动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611261832078959.html"
+          "code": "601088",
+          "art_code": "AN202611261832078959",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611261832078959.html",
+          "summary": ""
         },
         {
           "date": "2026-11-17",
@@ -2018,7 +2631,10 @@
             "收购出售资产/股权",
             "关联交易"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611161831753079.html"
+          "code": "601088",
+          "art_code": "AN202611161831753079",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611161831753079.html",
+          "summary": ""
         },
         {
           "date": "2026-11-14",
@@ -2027,7 +2643,10 @@
           "cols": [
             "月度经营情况"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611131831696517.html"
+          "code": "601088",
+          "art_code": "AN202611131831696517",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611131831696517.html",
+          "summary": ""
         },
         {
           "date": "2026-11-10",
@@ -2036,7 +2655,10 @@
           "cols": [
             "调研活动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611101831591711.html"
+          "code": "601088",
+          "art_code": "AN202611101831591711",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611101831591711.html",
+          "summary": ""
         },
         {
           "date": "2026-11-04",
@@ -2045,7 +2667,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611031831368999.html"
+          "code": "601088",
+          "art_code": "AN202611031831368999",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202611031831368999.html",
+          "summary": ""
         },
         {
           "date": "2026-10-24",
@@ -2054,7 +2679,10 @@
           "cols": [
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610231830847619.html"
+          "code": "601088",
+          "art_code": "AN202610231830847619",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610231830847619.html",
+          "summary": ""
         },
         {
           "date": "2026-10-24",
@@ -2063,7 +2691,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610231830847618.html"
+          "code": "601088",
+          "art_code": "AN202610231830847618",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610231830847618.html",
+          "summary": ""
         },
         {
           "date": "2026-10-24",
@@ -2072,7 +2703,10 @@
           "cols": [
             "三季度报告全文"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610231830847616.html"
+          "code": "601088",
+          "art_code": "AN202610231830847616",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610231830847616.html",
+          "summary": ""
         },
         {
           "date": "2026-10-24",
@@ -2082,7 +2716,10 @@
             "收购出售资产/股权",
             "关联交易"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610231830847617.html"
+          "code": "601088",
+          "art_code": "AN202610231830847617",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610231830847617.html",
+          "summary": ""
         },
         {
           "date": "2026-10-23",
@@ -2091,7 +2728,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610221830803628.html"
+          "code": "601088",
+          "art_code": "AN202610221830803628",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610221830803628.html",
+          "summary": ""
         },
         {
           "date": "2026-10-16",
@@ -2100,7 +2740,10 @@
           "cols": [
             "分配方案实施"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610151830516830.html"
+          "code": "601088",
+          "art_code": "AN202610151830516830",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610151830516830.html",
+          "summary": ""
         },
         {
           "date": "2026-10-15",
@@ -2109,7 +2752,10 @@
           "cols": [
             "月度经营情况"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610141830465337.html"
+          "code": "601088",
+          "art_code": "AN202610141830465337",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610141830465337.html",
+          "summary": ""
         },
         {
           "date": "2026-10-10",
@@ -2118,7 +2764,10 @@
           "cols": [
             "高管人员任职变动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610091830267828.html"
+          "code": "601088",
+          "art_code": "AN202610091830267828",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202610091830267828.html",
+          "summary": ""
         },
         {
           "date": "2026-09-24",
@@ -2129,7 +2778,10 @@
             "股东大会决议公告",
             "高管人员任职变动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609231829808557.html"
+          "code": "601088",
+          "art_code": "AN202609231829808557",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609231829808557.html",
+          "summary": ""
         },
         {
           "date": "2026-09-24",
@@ -2139,7 +2791,10 @@
             "高管人员任职变动",
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609231829808556.html"
+          "code": "601088",
+          "art_code": "AN202609231829808556",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609231829808556.html",
+          "summary": ""
         },
         {
           "date": "2026-09-24",
@@ -2148,7 +2803,10 @@
           "cols": [
             "法律意见书"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609231829808555.html"
+          "code": "601088",
+          "art_code": "AN202609231829808555",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609231829808555.html",
+          "summary": ""
         },
         {
           "date": "2026-09-24",
@@ -2157,7 +2815,10 @@
           "cols": [
             "保荐/核查意见"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609231829808380.html"
+          "code": "601088",
+          "art_code": "AN202609231829808380",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609231829808380.html",
+          "summary": ""
         },
         {
           "date": "2026-09-24",
@@ -2167,7 +2828,10 @@
             "限售股份上市流通",
             "关联交易"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609231829808381.html"
+          "code": "601088",
+          "art_code": "AN202609231829808381",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609231829808381.html",
+          "summary": ""
         },
         {
           "date": "2026-09-21",
@@ -2176,7 +2840,10 @@
           "cols": [
             "调研活动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609211829718898.html"
+          "code": "601088",
+          "art_code": "AN202609211829718898",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609211829718898.html",
+          "summary": ""
         },
         {
           "date": "2026-09-17",
@@ -2185,7 +2852,10 @@
           "cols": [
             "公司办公地址变更"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609161829464840.html"
+          "code": "601088",
+          "art_code": "AN202609161829464840",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609161829464840.html",
+          "summary": ""
         },
         {
           "date": "2026-09-16",
@@ -2194,7 +2864,10 @@
           "cols": [
             "月度经营情况"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609151829415987.html"
+          "code": "601088",
+          "art_code": "AN202609151829415987",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609151829415987.html",
+          "summary": ""
         },
         {
           "date": "2026-09-04",
@@ -2203,16 +2876,10 @@
           "cols": [
             "股东大会资料"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609031828964734.html"
-        },
-        {
-          "date": "2026-09-04",
-          "title": "中国神华:中国神华关于召开2026年第三次临时股东会的通知",
-          "cat": "重大事项",
-          "cols": [
-            "召开股东大会通知"
-          ],
-          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609031828964735.html"
+          "code": "601088",
+          "art_code": "AN202609031828964734",
+          "url": "https://data.eastmoney.com/notices/detail/601088/AN202609031828964734.html",
+          "summary": ""
         }
       ],
       "reports": [
@@ -2227,7 +2894,9 @@
           "pe": "17.2",
           "aim": "",
           "industry": "煤炭开采",
-          "url": "https://data.eastmoney.com/report/info/AP202610281831057580.html"
+          "info_code": "AP202610281831057580",
+          "url": "https://data.eastmoney.com/report/info/AP202610281831057580.html",
+          "summary": "归母净利润156.88亿元，同比+3.2%。"
         },
         {
           "date": "2026-10-26",
@@ -2240,7 +2909,9 @@
           "pe": "17.5",
           "aim": "",
           "industry": "煤炭开采",
-          "url": "https://data.eastmoney.com/report/info/AP202610261830922889.html"
+          "info_code": "AP202610261830922889",
+          "url": "https://data.eastmoney.com/report/info/AP202610261830922889.html",
+          "summary": "公司发布2026年三季报，前三季度实现营收2960.31亿元，同比增长9.0%，净利润444.03亿元，同比增长3.8%。"
         },
         {
           "date": "2026-09-23",
@@ -2253,7 +2924,9 @@
           "pe": "14.9",
           "aim": "",
           "industry": "煤炭开采",
-          "url": "https://data.eastmoney.com/report/info/AP202609231829780296.html"
+          "info_code": "AP202609231829780296",
+          "url": "https://data.eastmoney.com/report/info/AP202609231829780296.html",
+          "summary": "公司自产煤中电煤中长期合同销量占比84.69%，平滑煤价周期波动。"
         }
       ],
       "errors": []
@@ -2263,13 +2936,89 @@
       "name": "北方稀土",
       "ann": [
         {
+          "date": "2026-12-19",
+          "title": "北方稀土:北方稀土关于整合包头市金蒙汇磁材料有限责任公司的公告",
+          "cat": "重大事项",
+          "cols": [
+            "增资扩股",
+            "收购出售资产/股权"
+          ],
+          "code": "600111",
+          "art_code": "AN202612181832877205",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202612181832877205.html",
+          "summary": "万元，增值率 15.21%。"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "北方稀土:北方稀土第九届董事会第十八次会议决议公告",
+          "cat": "重大事项",
+          "cols": [
+            "董事会决议公告"
+          ],
+          "code": "600111",
+          "art_code": "AN202612181832877202",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202612181832877202.html",
+          "summary": "部审计管理办法》《企业内部控制基本规范》《上海证券交易所股票上市规则》《上海证券交易所上市公司自律监管指引第 1 号—规范运作》及公司《章程》《董事会审计委员会工作规则》等规定，公司对《内部审计管理办法》进行修订。"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "北方稀土:北方稀土内部审计管理办法(2026年12月修订)",
+          "cat": "其他",
+          "cols": [
+            "管理办法/制度"
+          ],
+          "code": "600111",
+          "art_code": "AN202612181832877204",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202612181832877204.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-12-19",
+          "title": "北方稀土:北方稀土关于整合江西奉兴新材料有限公司的公告",
+          "cat": "其他",
+          "cols": [
+            "增资扩股"
+          ],
+          "code": "600111",
+          "art_code": "AN202612181832877200",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202612181832877200.html",
+          "summary": "根据公司整合奉兴新材料可行性研究报告，按照 10 年经营期等因素测算，预计奉兴新材料年均营业收入约 53,671.72 万元，年均净利润约 2,279.85 万元，投资财务内部收益率约 4.10%，投资回收期约 9.24 年。"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "北方稀土:北方稀土2027年度“提质增效重回报”2.0行动方案",
+          "cat": "其他",
+          "cols": [
+            "其他"
+          ],
+          "code": "600111",
+          "art_code": "AN202612181832877203",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202612181832877203.html",
+          "summary": ""
+        },
+        {
+          "date": "2026-12-19",
+          "title": "北方稀土:北方稀土信息披露暂缓与豁免管理办法(2026年12月修订)",
+          "cat": "其他",
+          "cols": [
+            "管理办法/制度"
+          ],
+          "code": "600111",
+          "art_code": "AN202612181832877201",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202612181832877201.html",
+          "summary": ""
+        },
+        {
           "date": "2026-11-05",
           "title": "北方稀土:投资者关系活动记录表(2026年10月)",
           "cat": "其他",
           "cols": [
             "调研活动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202611051831463259.html"
+          "code": "600111",
+          "art_code": "AN202611051831463259",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202611051831463259.html",
+          "summary": ""
         },
         {
           "date": "2026-10-30",
@@ -2278,7 +3027,10 @@
           "cols": [
             "调研活动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610301831223141.html"
+          "code": "600111",
+          "art_code": "AN202610301831223141",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610301831223141.html",
+          "summary": ""
         },
         {
           "date": "2026-10-24",
@@ -2287,7 +3039,10 @@
           "cols": [
             "三季度报告全文"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610231830838460.html"
+          "code": "600111",
+          "art_code": "AN202610231830838460",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610231830838460.html",
+          "summary": ""
         },
         {
           "date": "2026-10-24",
@@ -2296,7 +3051,10 @@
           "cols": [
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610231830838458.html"
+          "code": "600111",
+          "art_code": "AN202610231830838458",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610231830838458.html",
+          "summary": ""
         },
         {
           "date": "2026-10-24",
@@ -2305,7 +3063,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610231830838459.html"
+          "code": "600111",
+          "art_code": "AN202610231830838459",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610231830838459.html",
+          "summary": ""
         },
         {
           "date": "2026-10-17",
@@ -2314,7 +3075,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610161830607243.html"
+          "code": "600111",
+          "art_code": "AN202610161830607243",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610161830607243.html",
+          "summary": ""
         },
         {
           "date": "2026-10-13",
@@ -2323,7 +3087,10 @@
           "cols": [
             "业绩预告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610121830365585.html"
+          "code": "600111",
+          "art_code": "AN202610121830365585",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610121830365585.html",
+          "summary": ""
         },
         {
           "date": "2026-10-10",
@@ -2332,7 +3099,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610091830268016.html"
+          "code": "600111",
+          "art_code": "AN202610091830268016",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202610091830268016.html",
+          "summary": ""
         },
         {
           "date": "2026-09-19",
@@ -2342,7 +3112,10 @@
             "高管人员任职变动",
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202609181829614726.html"
+          "code": "600111",
+          "art_code": "AN202609181829614726",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202609181829614726.html",
+          "summary": ""
         },
         {
           "date": "2026-09-08",
@@ -2351,7 +3124,10 @@
           "cols": [
             "调研活动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202609081829127922.html"
+          "code": "600111",
+          "art_code": "AN202609081829127922",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202609081829127922.html",
+          "summary": ""
         },
         {
           "date": "2026-09-04",
@@ -2360,7 +3136,10 @@
           "cols": [
             "调研活动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202609041829016078.html"
+          "code": "600111",
+          "art_code": "AN202609041829016078",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202609041829016078.html",
+          "summary": ""
         },
         {
           "date": "2026-08-20",
@@ -2369,7 +3148,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159806.html"
+          "code": "600111",
+          "art_code": "AN202608191828159806",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159806.html",
+          "summary": ""
         },
         {
           "date": "2026-08-20",
@@ -2378,7 +3160,10 @@
           "cols": [
             "半年度报告摘要"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159804.html"
+          "code": "600111",
+          "art_code": "AN202608191828159804",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159804.html",
+          "summary": ""
         },
         {
           "date": "2026-08-20",
@@ -2388,7 +3173,10 @@
             "高管人员任职变动",
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159808.html"
+          "code": "600111",
+          "art_code": "AN202608191828159808",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159808.html",
+          "summary": ""
         },
         {
           "date": "2026-08-20",
@@ -2397,7 +3185,10 @@
           "cols": [
             "议事规则/实施细则"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159807.html"
+          "code": "600111",
+          "art_code": "AN202608191828159807",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159807.html",
+          "summary": ""
         },
         {
           "date": "2026-08-20",
@@ -2406,7 +3197,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159818.html"
+          "code": "600111",
+          "art_code": "AN202608191828159818",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159818.html",
+          "summary": ""
         },
         {
           "date": "2026-08-20",
@@ -2415,7 +3209,10 @@
           "cols": [
             "半年度报告全文"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159811.html"
+          "code": "600111",
+          "art_code": "AN202608191828159811",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159811.html",
+          "summary": ""
         },
         {
           "date": "2026-08-20",
@@ -2424,7 +3221,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159814.html"
+          "code": "600111",
+          "art_code": "AN202608191828159814",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608191828159814.html",
+          "summary": ""
         },
         {
           "date": "2026-08-10",
@@ -2433,7 +3233,10 @@
           "cols": [
             "调研活动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608101827805298.html"
+          "code": "600111",
+          "art_code": "AN202608101827805298",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202608101827805298.html",
+          "summary": ""
         },
         {
           "date": "2026-07-21",
@@ -2442,7 +3245,10 @@
           "cols": [
             "调研活动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202607211827206885.html"
+          "code": "600111",
+          "art_code": "AN202607211827206885",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202607211827206885.html",
+          "summary": ""
         },
         {
           "date": "2026-07-15",
@@ -2451,7 +3257,10 @@
           "cols": [
             "业绩预告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202607141826956359.html"
+          "code": "600111",
+          "art_code": "AN202607141826956359",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202607141826956359.html",
+          "summary": ""
         },
         {
           "date": "2026-07-10",
@@ -2460,7 +3269,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202607091826843576.html"
+          "code": "600111",
+          "art_code": "AN202607091826843576",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202607091826843576.html",
+          "summary": ""
         },
         {
           "date": "2026-07-10",
@@ -2469,7 +3281,10 @@
           "cols": [
             "高管人员任职变动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202607091826843580.html"
+          "code": "600111",
+          "art_code": "AN202607091826843580",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202607091826843580.html",
+          "summary": ""
         },
         {
           "date": "2026-07-09",
@@ -2478,62 +3293,10 @@
           "cols": [
             "股东大会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202607081826820833.html"
-        },
-        {
-          "date": "2026-07-09",
-          "title": "北方稀土:北方稀土董事及高级管理人员薪酬管理办法",
-          "cat": "其他",
-          "cols": [
-            "管理办法/制度"
-          ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202607081826820830.html"
-        },
-        {
-          "date": "2026-07-09",
-          "title": "北方稀土:北方稀土2026年第一次临时股东会法律意见书",
-          "cat": "其他",
-          "cols": [
-            "法律意见书"
-          ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202607081826820832.html"
-        },
-        {
-          "date": "2026-06-24",
-          "title": "北方稀土:北方稀土2026年第一次临时股东会会议资料",
-          "cat": "重大事项",
-          "cols": [
-            "股东大会资料"
-          ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202606231823776932.html"
-        },
-        {
-          "date": "2026-06-23",
-          "title": "北方稀土:北方稀土第九届董事会第十四次会议决议公告",
-          "cat": "重大事项",
-          "cols": [
-            "高管人员任职变动",
-            "董事会决议公告"
-          ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202606221823743600.html"
-        },
-        {
-          "date": "2026-06-23",
-          "title": "北方稀土:北方稀土关于召开2026年第一次临时股东会的通知",
-          "cat": "重大事项",
-          "cols": [
-            "召开股东大会通知"
-          ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202606221823743602.html"
-        },
-        {
-          "date": "2026-06-23",
-          "title": "北方稀土:北方稀土2025年度可持续发展报告(英文版)",
-          "cat": "其他",
-          "cols": [
-            "ESG公告"
-          ],
-          "url": "https://data.eastmoney.com/notices/detail/600111/AN202606221823743331.html"
+          "code": "600111",
+          "art_code": "AN202607081826820833",
+          "url": "https://data.eastmoney.com/notices/detail/600111/AN202607081826820833.html",
+          "summary": ""
         }
       ],
       "reports": [
@@ -2548,7 +3311,9 @@
           "pe": "24.7",
           "aim": "",
           "industry": "小金属",
-          "url": "https://data.eastmoney.com/report/info/AP202610251830892643.html"
+          "info_code": "AP202610251830892643",
+          "url": "https://data.eastmoney.com/report/info/AP202610251830892643.html",
+          "summary": "预计公司2026-2028年营收分别为562.9/640.8/719.3亿元，实现归母净利润分别为53.5/65.7/72.4亿元，EPS分别为1.48/1.82/2.00元，对应PE分别为25/20/18倍，维持“买入”评级。"
         },
         {
           "date": "2026-10-07",
@@ -2561,7 +3326,9 @@
           "pe": "",
           "aim": "",
           "industry": "小金属",
-          "url": "https://data.eastmoney.com/report/info/AP202610061830166259.html"
+          "info_code": "AP202610061830166259",
+          "url": "https://data.eastmoney.com/report/info/AP202610061830166259.html",
+          "summary": "包钢（集团）公司自2021年以来持股比例稳定在36.84%—38.03%区间，股权结构清晰稳定。"
         },
         {
           "date": "2026-08-20",
@@ -2574,7 +3341,9 @@
           "pe": "28.6",
           "aim": "",
           "industry": "小金属",
-          "url": "https://data.eastmoney.com/report/info/AP202608201828191946.html"
+          "info_code": "AP202608201828191946",
+          "url": "https://data.eastmoney.com/report/info/AP202608201828191946.html",
+          "summary": "预计公司2026-2028年营收分别为537.3/615.7/702.8亿元，实现归母净利润分别为51.9/64.1/71.4亿元，EPS分别为1.44/1.77/1.98元，对应PE分别为28.6/23.1/20.8倍，维持“买入”评级。"
         }
       ],
       "errors": []
@@ -2584,13 +3353,41 @@
       "name": "长鑫科技",
       "ann": [
         {
+          "date": "2026-12-16",
+          "title": "长鑫科技:关于以集中竞价交易方式回购公司股份的回购报告书",
+          "cat": "重大事项",
+          "cols": [
+            "回购报告书"
+          ],
+          "code": "688825",
+          "art_code": "AN202612151832749741",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202612151832749741.html",
+          "summary": "● 相关股东是否存在减持计划：截至董事会做出回购股份决议之日，公司董事、高级管理人员、本次回购提议人、持股 5%以上股东及其一致行动人在未来 3 个月、未来 6 个月内均不存在减持公司股份计划。"
+        },
+        {
+          "date": "2026-12-16",
+          "title": "长鑫科技:关于回购股份部分用于注销并减少注册资本暨通知债权人的公告",
+          "cat": "重大事项",
+          "cols": [
+            "公司注册资本变更",
+            "通知债权人公告"
+          ],
+          "code": "688825",
+          "art_code": "AN202612151832749740",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202612151832749740.html",
+          "summary": "其中，用于股权激励或员工持股计划的回购金额不低于人民币50,000万元（含），不超过人民币100,000万元（含）。"
+        },
+        {
           "date": "2026-12-10",
           "title": "长鑫科技:2026年第三次临时股东会决议公告",
           "cat": "重大事项",
           "cols": [
             "股东大会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202612091832530760.html"
+          "code": "688825",
+          "art_code": "AN202612091832530760",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202612091832530760.html",
+          "summary": "1、 公司在任董事11人，列席11人。"
         },
         {
           "date": "2026-12-10",
@@ -2599,7 +3396,10 @@
           "cols": [
             "法律意见书"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202612091832530759.html"
+          "code": "688825",
+          "art_code": "AN202612091832530759",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202612091832530759.html",
+          "summary": ""
         },
         {
           "date": "2026-12-05",
@@ -2608,7 +3408,10 @@
           "cols": [
             "回购进展情况"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202612041832390056.html"
+          "code": "688825",
+          "art_code": "AN202612041832390056",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202612041832390056.html",
+          "summary": ""
         },
         {
           "date": "2026-11-25",
@@ -2617,7 +3420,10 @@
           "cols": [
             "回购进展情况"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202611241831998054.html"
+          "code": "688825",
+          "art_code": "AN202611241831998054",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202611241831998054.html",
+          "summary": ""
         },
         {
           "date": "2026-11-20",
@@ -2626,7 +3432,10 @@
           "cols": [
             "股东大会资料"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202611191831865696.html"
+          "code": "688825",
+          "art_code": "AN202611191831865696",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202611191831865696.html",
+          "summary": ""
         },
         {
           "date": "2026-11-20",
@@ -2635,7 +3444,10 @@
           "cols": [
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202611191831865690.html"
+          "code": "688825",
+          "art_code": "AN202611191831865690",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202611191831865690.html",
+          "summary": ""
         },
         {
           "date": "2026-11-20",
@@ -2644,7 +3456,10 @@
           "cols": [
             "回购方案修订"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202611191831865688.html"
+          "code": "688825",
+          "art_code": "AN202611191831865688",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202611191831865688.html",
+          "summary": ""
         },
         {
           "date": "2026-11-20",
@@ -2653,7 +3468,10 @@
           "cols": [
             "召开股东大会通知"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202611191831865687.html"
+          "code": "688825",
+          "art_code": "AN202611191831865687",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202611191831865687.html",
+          "summary": ""
         },
         {
           "date": "2026-11-04",
@@ -2662,7 +3480,10 @@
           "cols": [
             "回购预案"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202611041831390148.html"
+          "code": "688825",
+          "art_code": "AN202611041831390148",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202611041831390148.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -2671,7 +3492,10 @@
           "cols": [
             "调研活动"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610311831279285.html"
+          "code": "688825",
+          "art_code": "AN202610311831279285",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610311831279285.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -2681,7 +3505,10 @@
             "签订协议",
             "募集资金使用情况报告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610301831244651.html"
+          "code": "688825",
+          "art_code": "AN202610301831244651",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610301831244651.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -2690,7 +3517,10 @@
           "cols": [
             "三季度报告全文"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610301831244648.html"
+          "code": "688825",
+          "art_code": "AN202610301831244648",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610301831244648.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -2699,7 +3529,10 @@
           "cols": [
             "董事会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610301831244650.html"
+          "code": "688825",
+          "art_code": "AN202610301831244650",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610301831244650.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -2708,7 +3541,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610301831244652.html"
+          "code": "688825",
+          "art_code": "AN202610301831244652",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610301831244652.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -2717,7 +3553,10 @@
           "cols": [
             "其他"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610301831244653.html"
+          "code": "688825",
+          "art_code": "AN202610301831244653",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610301831244653.html",
+          "summary": ""
         },
         {
           "date": "2026-10-31",
@@ -2726,7 +3565,10 @@
           "cols": [
             "回购预案"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610301831244649.html"
+          "code": "688825",
+          "art_code": "AN202610301831244649",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610301831244649.html",
+          "summary": ""
         },
         {
           "date": "2026-10-20",
@@ -2735,7 +3577,10 @@
           "cols": [
             "法律意见书"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610191830690170.html"
+          "code": "688825",
+          "art_code": "AN202610191830690170",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610191830690170.html",
+          "summary": ""
         },
         {
           "date": "2026-10-20",
@@ -2744,7 +3589,10 @@
           "cols": [
             "股东大会决议公告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610191830690169.html"
+          "code": "688825",
+          "art_code": "AN202610191830690169",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610191830690169.html",
+          "summary": ""
         },
         {
           "date": "2026-10-17",
@@ -2753,7 +3601,10 @@
           "cols": [
             "业绩预告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610161830624059.html"
+          "code": "688825",
+          "art_code": "AN202610161830624059",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610161830624059.html",
+          "summary": ""
         },
         {
           "date": "2026-10-17",
@@ -2762,7 +3613,10 @@
           "cols": [
             "回购预案"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610161830624058.html"
+          "code": "688825",
+          "art_code": "AN202610161830624058",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610161830624058.html",
+          "summary": ""
         },
         {
           "date": "2026-10-13",
@@ -2771,7 +3625,10 @@
           "cols": [
             "股东大会资料"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610121830369185.html"
+          "code": "688825",
+          "art_code": "AN202610121830369185",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202610121830369185.html",
+          "summary": ""
         },
         {
           "date": "2026-09-29",
@@ -2780,7 +3637,10 @@
           "cols": [
             "公司章程"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967650.html"
+          "code": "688825",
+          "art_code": "AN202609281829967650",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967650.html",
+          "summary": ""
         },
         {
           "date": "2026-09-29",
@@ -2789,7 +3649,10 @@
           "cols": [
             "管理办法/制度"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967668.html"
+          "code": "688825",
+          "art_code": "AN202609281829967668",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967668.html",
+          "summary": ""
         },
         {
           "date": "2026-09-29",
@@ -2798,7 +3661,10 @@
           "cols": [
             "募集资金使用情况报告"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967665.html"
+          "code": "688825",
+          "art_code": "AN202609281829967665",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967665.html",
+          "summary": ""
         },
         {
           "date": "2026-09-29",
@@ -2807,7 +3673,10 @@
           "cols": [
             "召开股东大会通知"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967654.html"
+          "code": "688825",
+          "art_code": "AN202609281829967654",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967654.html",
+          "summary": ""
         },
         {
           "date": "2026-09-29",
@@ -2816,7 +3685,10 @@
           "cols": [
             "保荐/核查意见"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967656.html"
+          "code": "688825",
+          "art_code": "AN202609281829967656",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967656.html",
+          "summary": ""
         },
         {
           "date": "2026-09-29",
@@ -2825,7 +3697,10 @@
           "cols": [
             "管理办法/制度"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967651.html"
+          "code": "688825",
+          "art_code": "AN202609281829967651",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967651.html",
+          "summary": ""
         },
         {
           "date": "2026-09-29",
@@ -2834,28 +3709,28 @@
           "cols": [
             "管理办法/制度"
           ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967657.html"
-        },
-        {
-          "date": "2026-09-29",
-          "title": "长鑫科技:对外担保管理制度",
-          "cat": "其他",
-          "cols": [
-            "管理办法/制度"
-          ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967662.html"
-        },
-        {
-          "date": "2026-09-29",
-          "title": "长鑫科技:内部审计制度",
-          "cat": "其他",
-          "cols": [
-            "管理办法/制度"
-          ],
-          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967672.html"
+          "code": "688825",
+          "art_code": "AN202609281829967657",
+          "url": "https://data.eastmoney.com/notices/detail/688825/AN202609281829967657.html",
+          "summary": ""
         }
       ],
       "reports": [
+        {
+          "date": "2026-12-18",
+          "title": "HBM国产突破先锋，补强国产AI链最薄弱环节",
+          "org": "群益证券",
+          "rating": "增持",
+          "rating_change": 3,
+          "researcher": "朱吉翔",
+          "eps": "2.94",
+          "pe": "13.8",
+          "aim": "55.0000000000",
+          "industry": "半导体",
+          "info_code": "AP202612181832866062",
+          "url": "https://data.eastmoney.com/report/info/AP202612181832866062.html",
+          "summary": "我们预计公司2026-28年实现净利润1997亿元、3103亿元和3691亿元，YOY分别增长105倍、55%和19%，EPS分别为2.94元、4.57元和5.44元，目前股价对应2026-28年PE分别为14倍、9倍和8倍，给予买进的评级。"
+        },
         {
           "date": "2026-11-26",
           "title": "4F2架构进展显著，高端存储产品持续迭代",
@@ -2867,7 +3742,9 @@
           "pe": "12.2",
           "aim": "",
           "industry": "半导体",
-          "url": "https://data.eastmoney.com/report/info/AP202611261832054151.html"
+          "info_code": "AP202611261832054151",
+          "url": "https://data.eastmoney.com/report/info/AP202611261832054151.html",
+          "summary": "归母净利润544.35亿元，环比增长19.38%。"
         },
         {
           "date": "2026-11-13",
@@ -2880,20 +3757,9 @@
           "pe": "14.2",
           "aim": "",
           "industry": "半导体",
-          "url": "https://data.eastmoney.com/report/info/AP202611131831683611.html"
-        },
-        {
-          "date": "2026-11-09",
-          "title": "制程节点及产品结构优化，国产替代空间广阔",
-          "org": "山西证券",
-          "rating": "增持",
-          "rating_change": 2,
-          "researcher": "张天,李明阳",
-          "eps": "3.04",
-          "pe": "14.5",
-          "aim": "",
-          "industry": "半导体",
-          "url": "https://data.eastmoney.com/report/info/AP202611091831547377.html"
+          "info_code": "AP202611131831683611",
+          "url": "https://data.eastmoney.com/report/info/AP202611131831683611.html",
+          "summary": "归母净利润1611.84、1936.47、2053.24亿元有所上调，对应的EPS分别为2.89、3.19、3.51元，对应2026年11月12日收盘价PE分别为14.20、12.85、11.68倍。"
         }
       ],
       "errors": []
@@ -2905,164 +3771,176 @@
       "name": "Brent原油",
       "unit": "USD/桶",
       "rel": "600938",
-      "price": 83.53,
-      "day": -1.46,
-      "week": -7.08,
-      "month": -12.83,
-      "rank": 1.7,
+      "price": 87.93,
+      "day": -2.32,
+      "week": 3.72,
+      "month": -4.4,
+      "rank": 8.3,
       "trend": "下行",
-      "source": "cache"
+      "source": "network",
+      "data_date": ""
     },
     {
       "sym": "GC=F",
       "name": "COMEX黄金",
       "unit": "USD/盎司",
       "rel": "601899",
-      "price": 3744.1,
-      "day": 0.01,
-      "week": -1.08,
-      "month": -3.63,
-      "rank": 20.0,
-      "trend": "上行",
-      "source": "cache"
+      "price": 3674.1,
+      "day": -0.1,
+      "week": -0.42,
+      "month": -0.31,
+      "rank": 15.0,
+      "trend": "下行",
+      "source": "network",
+      "data_date": ""
     },
     {
       "sym": "HG=F",
       "name": "COMEX铜",
       "unit": "USD/磅",
       "rel": "601899",
-      "price": 5.47,
-      "day": 1.48,
-      "week": 0.0,
-      "month": -11.49,
-      "rank": 11.7,
-      "trend": "下行",
-      "source": "cache"
+      "price": 5.51,
+      "day": 2.36,
+      "week": 5.25,
+      "month": -2.04,
+      "rank": 25.0,
+      "trend": "上行",
+      "source": "network",
+      "data_date": ""
     },
     {
       "sym": "NG=F",
       "name": "NYMEX天然气",
       "unit": "USD/MMBtu",
       "rel": "600900",
-      "price": 3.952,
-      "day": -0.48,
-      "week": 13.66,
-      "month": 18.32,
-      "rank": 96.7,
+      "price": 3.503,
+      "day": -1.9,
+      "week": -11.07,
+      "month": 7.19,
+      "rank": 80.0,
+      "trend": "下行",
+      "source": "network",
+      "data_date": ""
+    },
+    {
+      "sym": "CSI-COAL",
+      "name": "中证煤炭指数",
+      "unit": "点",
+      "rel": "601088",
+      "price": 2298.91,
+      "day": 0.23,
+      "week": 3.15,
+      "month": 4.45,
+      "rank": 61.7,
       "trend": "上行",
-      "source": "network"
+      "source": "新浪财经",
+      "data_date": "2026-12-18"
     }
   ],
   "news": [
     {
-      "time": "2026-12-14 13:59",
-      "title": "澳新银行：因科技股遭遇抛售引发市场对广泛应用于数据中心的铜的需求担忧",
-      "matched": [
-        "铜价",
-        "银行",
-        "美联储"
-      ],
-      "url": "https://finance.eastmoney.com/a/202612143954615368.html"
-    },
-    {
-      "time": "2026-12-14 13:54",
-      "title": "德国绿电与需求错配难降用电成本 中企技术优势被消解",
-      "matched": [
-        "电价"
-      ],
-      "url": "https://finance.eastmoney.com/a/202612143954613193.html"
-    },
-    {
-      "time": "2026-12-14 13:52",
-      "title": "行云科技在横琴成立科技公司，含集成电路芯片业务",
-      "matched": [
-        "存储"
-      ],
-      "url": "https://finance.eastmoney.com/a/202612143954612824.html"
-    },
-    {
-      "time": "2026-12-14 13:37",
-      "title": "中国光大银行盘中涨超5%",
+      "time": "2026-12-21 14:05",
+      "title": "京北方中标某国内系统重要性银行新一代内部评级系统项目",
+      "summary": "【京北方中标某国内系统重要性银行新一代内部评级系统项目】据京北方消息，近日，京北方成功中标某系统重要性银行内部评级系统重构项目。",
       "matched": [
         "银行"
       ],
-      "url": "https://finance.eastmoney.com/a/202612143954600870.html"
+      "url": "https://finance.eastmoney.com/a/202612213960146693.html"
     },
     {
-      "time": "2026-12-14 13:28",
-      "title": "煤炭板块午后活跃 安泰集团涨停",
-      "matched": [
-        "煤炭"
-      ],
-      "url": "https://finance.eastmoney.com/a/202612143954597882.html"
-    },
-    {
-      "time": "2026-12-14 13:22",
-      "title": "巴克莱银行首次覆盖Anthropic 给予“增持”评级",
+      "time": "2026-12-21 14:02",
+      "title": "银行股震荡走低 南京银行、杭州银行跌超2%",
+      "summary": "银行股震荡走低，南京银行、杭州银行跌超2%，渝农商行、沪农商行、江苏银行、齐鲁银行、成都银行等跟跌。",
       "matched": [
         "银行"
       ],
-      "url": "https://finance.eastmoney.com/a/202612143954592123.html"
+      "url": "https://bank.eastmoney.com/a/202612213960145879.html"
     },
     {
-      "time": "2026-12-14 13:16",
-      "title": "电力板块持续走高 闽东电力等多股涨停",
-      "matched": [
-        "电力"
-      ],
-      "url": "https://finance.eastmoney.com/a/202612143954588415.html"
-    },
-    {
-      "time": "2026-12-14 13:14",
-      "title": "金价遭遇短期逆风 四大因素影响明年走势",
-      "matched": [
-        "黄金",
-        "金价",
-        "美联储"
-      ],
-      "url": "https://finance.eastmoney.com/a/202612143954586142.html"
-    },
-    {
-      "time": "2026-12-14 13:07",
-      "title": "“AI教父”辛顿再发警告：大型银行可能被AI攻陷 已将个人存款分散至三家银行",
+      "time": "2026-12-21 14:01",
+      "title": "香港金管局宣布成立量子金融专家小组",
+      "summary": "【香港金管局宣布成立量子金融专家小组】香港金管局12月21日宣布成立量子金融专家小组。",
       "matched": [
         "银行"
       ],
-      "url": "https://finance.eastmoney.com/a/202612143954581330.html"
+      "url": "https://forex.eastmoney.com/a/202612213960145128.html"
     },
     {
-      "time": "2026-12-14 13:00",
-      "title": "现货黄金回落至3700美元/盎司下方",
+      "time": "2026-12-21 13:43",
+      "title": "不产黄金的三亚，要做中国的“黄金海岸”",
+      "summary": "【不产黄金的三亚，要做中国的“黄金海岸”】三亚，一座以旅游闻名的城市，近年来将黄金珠宝确立为特色产业。",
       "matched": [
         "黄金"
       ],
-      "url": "https://finance.eastmoney.com/a/202612143954578255.html"
+      "url": "https://finance.eastmoney.com/a/202612213960132331.html"
     },
     {
-      "time": "2026-12-14 12:54",
-      "title": "有研硅方永义：预计明后年硅片需求较为旺盛 AI需求正向功率器件领域延伸",
+      "time": "2026-12-21 13:42",
+      "title": "Omdia：预计明年DRAM平均售价将上涨40.9%",
+      "summary": "根据该机构的预测，DRAM售价预计将在明年达到峰值，随后于2028年回落至2.21美元，2029年进一步回落至1.68美元，2030年降至1.44美元。",
       "matched": [
-        "存储"
+        "DRAM"
       ],
-      "url": "https://finance.eastmoney.com/a/202612143954574686.html"
+      "url": "https://finance.eastmoney.com/a/202612213960137174.html"
     },
     {
-      "time": "2026-12-14 12:52",
-      "title": "有研硅：Q4产品价格较前期上涨超5% 明年上半年价格正在谈判中",
+      "time": "2026-12-21 13:39",
+      "title": "主动ETF风向标 | 价值主动ETF招商调仓解读：交运、机械设备占比提升，超配医药、计算机等",
+      "summary": "截至午盘收盘，价值主动ETF招商（581080）最新价格收于1.015元，半日表现领先。",
       "matched": [
-        "存储"
+        "A股"
       ],
-      "url": "https://finance.eastmoney.com/a/202612143954574484.html"
+      "url": "https://finance.eastmoney.com/a/202612213960137465.html"
     },
     {
-      "time": "2026-12-14 12:38",
-      "title": "3年期、5年期银行定期存款利率降了",
+      "time": "2026-12-21 13:37",
+      "title": "AI短剧的创意空间有望迎来二次爆发，贺岁档票房（含预售）破14亿叠加AIGC催化，同标的规模最大传媒ETF广发（512980）标的指数涨超3%",
+      "summary": "中证传媒指数(399971.SZ)涨超3%，该指数成分股中，上海电影涨停，贵广网络上涨超8%，昆仑万维与人民网上涨超7%，芒果超媒上涨超6%。",
       "matched": [
-        "银行"
+        "沪指"
       ],
-      "url": "https://finance.eastmoney.com/a/202612143954572625.html"
+      "url": "https://finance.eastmoney.com/a/202612213960135358.html"
     }
   ],
   "errors": [],
+  "qinhuangdao_coal": {
+    "name": "秦皇岛Q5500动力煤",
+    "price": 1053.0,
+    "unit": "元/吨",
+    "date": "2026-12-18",
+    "summary": "11月30日秦皇岛港Q5500动力煤港口平仓价报1014元/吨，日环比持平，吨水泥煤价差233.43元/吨，日环比扩大0.28%。12月以来煤价持续上行，12月1日至4日持稳于1016元/吨，随后逐日攀升至12月17日的1043元/吨，12月18日进一步升至1053元/吨。煤价上涨主要受全国寒潮带动电厂日耗升至436万吨/日、港口库存快速去化及供应端偏紧支撑，沿海运费同步上涨，秦皇岛至广州港运费月环比上调22.1元/吨。",
+    "source": "Mysteel公开智能摘要",
+    "url": "https://list1.mysteel.com/zhishi/qhdgQ5500dlmjg.html",
+    "history": [
+      {
+        "date": "2026-11-30",
+        "price": 1014.0
+      },
+      {
+        "date": "2026-12-01",
+        "price": 1016.0
+      },
+      {
+        "date": "2026-12-02",
+        "price": 1016.0
+      },
+      {
+        "date": "2026-12-03",
+        "price": 1016.0
+      },
+      {
+        "date": "2026-12-04",
+        "price": 1016.0
+      },
+      {
+        "date": "2026-12-17",
+        "price": 1043.0
+      },
+      {
+        "date": "2026-12-18",
+        "price": 1053.0
+      }
+    ]
+  },
   "news_total": 60
 }
